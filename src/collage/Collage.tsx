@@ -16,6 +16,9 @@ export type Bg = {type: string; src?: string; video?: boolean; off?: number; tin
 export type Scene = {n: number; start: number; end: number; bg: Bg; tr: {type: string; dur: number}; els: El[]; light: boolean; cam?: number};
 export type Plan = {duration: number; audioEnd: number; scenes: Scene[]};
 
+// Tamaño del cuadro: 1920×1080 en el video largo, 1080×1920 en los shorts.
+const useWH = () => { const {width, height} = useVideoConfig(); return [width, height] as const; };
+
 export const useFonts = () => {
   const [h] = React.useState(() => delayRender('fuentes collage'));
   React.useEffect(() => {
@@ -29,9 +32,11 @@ export const useFonts = () => {
 };
 
 // ───────────────────────── FONDOS ─────────────────────────
-const Paper: React.FC<{color: string; id: string; grid?: string; lines?: string; crumple?: boolean}> = ({color, id, grid, lines, crumple}) => (
+const Paper: React.FC<{color: string; id: string; grid?: string; lines?: string; crumple?: boolean}> = ({color, id, grid, lines, crumple}) => {
+  const [VW, VH] = useWH();
+  return (
   <AbsoluteFill style={{background: color}}>
-    <svg width="1920" height="1080" style={{position: 'absolute', inset: 0}}>
+    <svg width={VW} height={VH} style={{position: 'absolute', inset: 0}}>
       <filter id={`n${id}`}>
         <feTurbulence type="fractalNoise" baseFrequency={crumple ? 0.006 : 0.9} numOctaves={crumple ? 4 : 2} seed={(hash(id.length * 7) * 50) | 0} />
         {crumple ? (
@@ -42,7 +47,7 @@ const Paper: React.FC<{color: string; id: string; grid?: string; lines?: string;
           <feColorMatrix type="saturate" values="0" />
         )}
       </filter>
-      <rect width="1920" height="1080" filter={`url(#n${id})`} opacity={crumple ? 0.35 : 0.13} style={{mixBlendMode: 'multiply'}} />
+      <rect width={VW} height={VH} filter={`url(#n${id})`} opacity={crumple ? 0.35 : 0.13} style={{mixBlendMode: 'multiply'}} />
     </svg>
     {grid && <AbsoluteFill style={{backgroundImage: `linear-gradient(${grid} 1.5px, transparent 1.5px), linear-gradient(90deg, ${grid} 1.5px, transparent 1.5px)`, backgroundSize: '54px 54px'}} />}
     {lines && (
@@ -53,15 +58,19 @@ const Paper: React.FC<{color: string; id: string; grid?: string; lines?: string;
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,0.32) 100%)'}} />
   </AbsoluteFill>
 );
+};
 
-const Stars: React.FC<{t: number}> = ({t}) => (
+const Stars: React.FC<{t: number}> = ({t}) => {
+  const [VW, VH] = useWH();
+  return (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #151827 0%, #07070b 75%)'}}>
     {Array.from({length: 170}).map((_, k) => {
       const tw = 0.5 + 0.5 * Math.sin(t * (1 + hash(k) * 2) + k);
-      return <div key={k} style={{position: 'absolute', left: hash(k * 3.1) * 1920, top: hash(k * 7.7) * 1080, width: 1 + hash(k) * 3, height: 1 + hash(k) * 3, borderRadius: 3, background: '#fff', opacity: 0.22 + 0.6 * tw}} />;
+      return <div key={k} style={{position: 'absolute', left: hash(k * 3.1) * VW, top: hash(k * 7.7) * VH, width: 1 + hash(k) * 3, height: 1 + hash(k) * 3, borderRadius: 3, background: '#fff', opacity: 0.22 + 0.6 * tw}} />;
     })}
   </AbsoluteFill>
-);
+  );
+};
 
 const Media: React.FC<{src: string; video?: boolean; off?: number; fit?: 'cover' | 'contain'; pos?: string}> = ({src, video, off = 0.4, fit = 'cover', pos}) => {
   const {fps} = useVideoConfig();
@@ -180,6 +189,7 @@ const Stamp: React.FC<{e: El; t: number}> = ({e, t}) => {
 
 // Trazo a mano: flecha (de x1,y1 a x2,y2 con curva), círculo (elipse), tachón, subrayado o camino libre.
 const Stroke: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const [VW, VH] = useWH();
   const p = eio(t, e.at, e.dur ?? 0.5);
   let d: string = e.d ?? '';
   let head = '';
@@ -200,7 +210,7 @@ const Stroke: React.FC<{e: El; t: number}> = ({e, t}) => {
   const color = e.color ?? C.red;
   const len = e.len ?? 2400;
   return (
-    <svg width="1920" height="1080" style={{position: 'absolute', inset: 0, overflow: 'visible', opacity: outK(t, e)}}>
+    <svg width={VW} height={VH} style={{position: 'absolute', inset: 0, overflow: 'visible', opacity: outK(t, e)}}>
       <path d={d} fill="none" stroke={color} strokeWidth={e.w ?? 8} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - p)} />
       {head && p > 0.95 && <path d={head} fill="none" stroke={color} strokeWidth={e.w ?? 8} strokeLinecap="round" strokeLinejoin="round" />}
     </svg>
@@ -208,9 +218,10 @@ const Stroke: React.FC<{e: El; t: number}> = ({e, t}) => {
 };
 
 const XMark: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const [VW, VH] = useWH();
   const r = e.size ?? 120, p1 = eo(t, e.at, 0.18), p2 = eo(t, e.at + 0.15, 0.18);
   return (
-    <svg width="1920" height="1080" style={{position: 'absolute', inset: 0, opacity: outK(t, e)}}>
+    <svg width={VW} height={VH} style={{position: 'absolute', inset: 0, opacity: outK(t, e)}}>
       <path d={`M ${e.x - r} ${e.y - r} L ${e.x - r + 2 * r * p1} ${e.y - r + 2 * r * p1}`} stroke={C.red} strokeWidth={26} strokeLinecap="round" />
       {p2 > 0 && <path d={`M ${e.x + r} ${e.y - r} L ${e.x + r - 2 * r * p2} ${e.y - r + 2 * r * p2}`} stroke={C.red} strokeWidth={26} strokeLinecap="round" />}
     </svg>
@@ -218,13 +229,14 @@ const XMark: React.FC<{e: El; t: number}> = ({e, t}) => {
 };
 
 const Chart: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const [VW, VH] = useWH();
   const pts: number[][] = e.pts;
   const dd = 'M ' + pts.map((q) => q.join(' ')).join(' L ');
   const dur = e.dur ?? 1.4;
   const color = e.color ?? '#fff';
   return (
     <div style={{position: 'absolute', inset: 0, opacity: outK(t, e)}}>
-      <svg width="1920" height="1080" style={{position: 'absolute', inset: 0}}>
+      <svg width={VW} height={VH} style={{position: 'absolute', inset: 0}}>
         <path d={dd} fill="none" stroke={color} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={3000} strokeDashoffset={3000 * (1 - eio(t, e.at, dur))} />
       </svg>
       {pts.map((q, k) => (t > e.at + (k / pts.length) * dur ? <div key={k} style={{position: 'absolute', left: q[0] - 13, top: q[1] - 13, width: 26, height: 26, borderRadius: 13, background: color, transform: `scale(${spr(t, e.at + (k / pts.length) * dur, 3, 0.5)})`}} /> : null))}
@@ -234,17 +246,18 @@ const Chart: React.FC<{e: El; t: number}> = ({e, t}) => {
 
 // Gráfica a color: línea gruesa que sube, área rellena, ejes dibujados y puntos.
 const ColorChart: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const [VW, VH] = useWH();
   const pts: number[][] = e.pts; const dur = e.dur ?? 1.6;
   const p = eio(t, e.at, dur);
   const x0 = pts[0][0] - 40, yb = Math.max(...pts.map((q) => q[1])) + 60;
   const dd = 'M ' + pts.map((q) => q.join(' ')).join(' L ');
   const area = dd + ` L ${pts[pts.length - 1][0]} ${yb} L ${pts[0][0]} ${yb} Z`;
   return (
-    <svg width="1920" height="1080" style={{position: 'absolute', inset: 0, opacity: outK(t, e)}}>
+    <svg width={VW} height={VH} style={{position: 'absolute', inset: 0, opacity: outK(t, e)}}>
       <defs>
         <linearGradient id="cg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stopColor="#ffc93c" /><stop offset="1" stopColor="#ff3d6e" /></linearGradient>
         <linearGradient id="ca" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#ff3d6e" stopOpacity="0.45" /><stop offset="1" stopColor="#ff3d6e" stopOpacity="0" /></linearGradient>
-        <clipPath id="cc"><rect x={x0} y="0" width={(pts[pts.length - 1][0] - x0 + 60) * p} height="1080" /></clipPath>
+        <clipPath id="cc"><rect x={x0} y="0" width={(pts[pts.length - 1][0] - x0 + 60) * p} height={VH} /></clipPath>
       </defs>
       <path d={`M ${x0} ${pts[0][1] - 260} L ${x0} ${yb} L ${pts[pts.length - 1][0] + 60} ${yb}`} fill="none" stroke="#f3ead8" strokeWidth="6" strokeLinecap="round" opacity={eo(t, e.at - 0.3, 0.3)} />
       <g clipPath="url(#cc)">
@@ -264,11 +277,12 @@ const Shade: React.FC<{e: El; t: number}> = ({e, t}) => {
 
 // Tira de película con varios cuadros que avanza despacio («tu película es mucho más larga»).
 const Film: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const [VW, VH] = useWH();
   const srcs: string[] = e.srcs; const fw = e.fw ?? 360, fh = e.fh ?? 230, gap = 26;
   const p = spr(t, e.at, 1.4, 0.5), dx = -(t - e.at) * (e.speed ?? 60);
   const W = srcs.length * (fw + gap) * 2;
   return (
-    <div style={{position: 'absolute', left: 0, top: e.y - (fh + 80) / 2, width: 1920, height: fh + 80, opacity: outK(t, e) * clamp(p * 1.5), transform: `rotate(${e.rot ?? -3}deg) scale(${0.9 + 0.1 * p})`, background: '#111', boxShadow: '0 30px 50px rgba(0,0,0,0.5)', overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: 0, top: e.y - (fh + 80) / 2, width: VW, height: fh + 80, opacity: outK(t, e) * clamp(p * 1.5), transform: `rotate(${e.rot ?? -3}deg) scale(${0.9 + 0.1 * p})`, background: '#111', boxShadow: '0 30px 50px rgba(0,0,0,0.5)', overflow: 'hidden'}}>
       <div style={{position: 'absolute', left: dx % (W / 2), top: 0, width: W, height: '100%'}}>
         {Array.from({length: W / 22}).map((_, k) => <div key={'a' + k} style={{position: 'absolute', left: k * 22 + 4, top: 10, width: 12, height: 18, borderRadius: 3, background: '#f3ead8'}} />)}
         {Array.from({length: W / 22}).map((_, k) => <div key={'b' + k} style={{position: 'absolute', left: k * 22 + 4, bottom: 10, width: 12, height: 18, borderRadius: 3, background: '#f3ead8'}} />)}
@@ -389,11 +403,11 @@ const SceneView: React.FC<{sc: Scene; T: number}> = ({sc, T}) => {
   );
 };
 
-const trStyle = (type: string, p: number): React.CSSProperties => {
+const trStyle = (type: string, p: number, VW = 1920, VH = 1080): React.CSSProperties => {
   switch (type) {
-    case 'slide': return {transform: `translateX(${(1 - p) * 1920}px) rotate(${(1 - p) * 3}deg)`, boxShadow: '-40px 0 60px rgba(0,0,0,0.5)'};
-    case 'whip': return {transform: `translateX(${(1 - p) * -1920}px)`, filter: `blur(${(1 - p) * 20}px)`};
-    case 'up': return {transform: `translateY(${(1 - p) * 1080}px)`, boxShadow: '0 -40px 60px rgba(0,0,0,0.5)'};
+    case 'slide': return {transform: `translateX(${(1 - p) * VW}px) rotate(${(1 - p) * 3}deg)`, boxShadow: '-40px 0 60px rgba(0,0,0,0.5)'};
+    case 'whip': return {transform: `translateX(${(1 - p) * -VW}px)`, filter: `blur(${(1 - p) * 20}px)`};
+    case 'up': return {transform: `translateY(${(1 - p) * VH}px)`, boxShadow: '0 -40px 60px rgba(0,0,0,0.5)'};
     case 'page': return {transform: `perspective(2200px) rotateY(${(1 - p) * -95}deg)`, transformOrigin: '0% 50%'};
     case 'zoom': return {transform: `scale(${0.6 + 0.4 * p})`, opacity: p};
     case 'dissolve': default: return {opacity: p};
@@ -403,7 +417,7 @@ const trStyle = (type: string, p: number): React.CSSProperties => {
 export const CollageTrack: React.FC<{plan: Plan}> = ({plan}) => {
   useFonts();
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, width: VW, height: VH} = useVideoConfig();
   const T = frame / fps;
   return (
     <AbsoluteFill style={{background: '#000'}}>
@@ -419,7 +433,7 @@ export const CollageTrack: React.FC<{plan: Plan}> = ({plan}) => {
         const flash = sc.tr.type === 'flash' && inTr ? 1 - p : 0;
         return (
           <Sequence key={i} from={from} durationInFrames={dur} layout="none">
-            <AbsoluteFill style={inTr && sc.tr.type !== 'flash' ? trStyle(sc.tr.type, p) : undefined}>
+            <AbsoluteFill style={inTr && sc.tr.type !== 'flash' ? trStyle(sc.tr.type, p, VW, VH) : undefined}>
               <SceneView sc={sc} T={T} />
               {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash}} />}
             </AbsoluteFill>

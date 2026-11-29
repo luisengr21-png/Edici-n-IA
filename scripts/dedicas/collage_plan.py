@@ -157,7 +157,8 @@ REVISION = {
                emo('👂', '@escuchen', 960, 420, 170, out='@forma-0.2'), hand('que la escuchen', '@escuchen', 960, 620, 74, out='@forma-0.2'),
                emo('👏', '@respeten', 1500, 420, 170, out='@forma-0.2'), hand('que la respeten', '@respeten', 1500, 620, 74, out='@forma-0.2'),
                card(FO('039'), '@forma', x=960, y=470, w=900, h=560, rot=-2, frm='bottom'), title('UNA FORMA DE AMOR', '@amor', acc='AMOR', y=930, size=110)]),
- 20: dict(els=[cut(CO('recorte_020.png'), '@ferrari', x=960, y=600, h=380), hand('qué tipo tan codicioso', '@qué', 960, 220, 84), strike('@codicioso+0.5', 470, 228, 1450, 222)]),
+ 20: dict(els=[emo('👀', 0.15, 960, 560, 240, out='@ferrari-0.15'), doodle('velocidad', '@ferrari', 250, 600, 300),
+               cut(CO('recorte_020.png'), '@ferrari', x=960, y=600, h=380), hand('qué tipo tan codicioso', '@qué', 960, 220, 84), strike('@codicioso+0.5', 470, 228, 1450, 222)]),
  22: dict(els=[tu(0.05, x=960, y=600, s=1.4, pose='shrug', mood='worried'),
                *[doodle('pregunta', f'@raro+{0.12 * i:.2f}', x, y, s, color=c) for i, (x, y, s, c) in enumerate(
                   [(1380, 300, 230, '#e63b2e'), (560, 280, 210, '#2b3a67'), (1620, 560, 200, '#2b3a67'), (330, 560, 190, '#e63b2e'), (1450, 840, 180, '#e63b2e'), (520, 850, 170, '#2b3a67')])]]),
