@@ -1,5 +1,43 @@
 # Pendientes · ¿A qué te dedicas? (Fase 2)
 
+## Cambios de tu revisión del collage (29 nov)
+
+Apliqué tus 28 observaciones. El video sigue durando 6:43.
+- **Alta calidad** en tu Drive, con el mismo enlace de antes (ya reemplazado): https://drive.google.com/file/d/1ZNgQRn3AK11Oz4AP_Jm-7AaW1BYsmHwO/view
+- **Volumen:** −14.2 LUFS, con picos de −2.6 dB.
+- **Notas a mano:** todas empiezan con mayúscula, en todo el video.
+- **Cambios por tiempo:**
+  - **0:20–0:40:** el sello «¡INTERESANTE!» va en rojo, con 5 signos de interrogación; «¿O fuiste tú el que se fue?» quedó centrado en el espacio libre, en varias líneas; y se agregó un elemento a la izquierda en el 0:37.
+  - **0:50–1:10:**
+    - «El problema» va en una caja de color, con buen contraste;
+    - «Trabajo», «Título» y «Puesto» van con flechas, sin «tu»;
+    - el círculo y «un solo cuadro» se quitaron;
+    - el signo de interrogación del 1:07 es tres veces más grande.
+  - **1:10–1:40:**
+    - post-it amarillo con «Gerente» tachado y las preguntas con mayúscula;
+    - un cuarto par de ojos;
+    - una imagen de miedo en el 1:34;
+    - en el 1:36 se quitaron las 4 líneas y el contenido quedó centrado.
+  - **1:45–2:30:**
+    - fondo nuevo en el 1:45;
+    - el celular centrado en el 1:55;
+    - «JEFE» en rojo en el gafete;
+    - sin la pintura del 2:12, donde ahora unos ojos 👀 esperan al auto, con líneas de velocidad;
+    - más signos de interrogación en el 2:23.
+  - **2:30–3:50:**
+    - el video «joven con ganas»;
+    - otro color en el texto del 2:55;
+    - arreglado el tramo 3:09–3:17;
+    - una balanza ⚖️ en lugar de la escalera;
+    - el noble a caballo mejor encuadrado y con un zoom lento;
+    - arreglado el tramo 3:44–3:49.
+  - **3:50–6:10:**
+    - la imagen del marco ya se ve completa;
+    - el personaje del 4:07 va sin fondo;
+    - solo «Émile Durkheim» (sin 1897), con una gráfica de colores que sube;
+    - en el 6:10, una tira de película con escenas del video, en lugar de la imagen que no iba con la narración.
+- **Shorts:** ahora los paso al estilo collage, como acordamos.
+
 ## Versión nueva en estilo collage (28 nov)
 
 `a-que-te-dedicas.mp4` ya es la **versión en estilo collage** (la anterior queda en el historial de GitHub y en tu Drive).
