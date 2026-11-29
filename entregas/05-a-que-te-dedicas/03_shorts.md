@@ -1,5 +1,23 @@
 # ¿A qué te dedicas? — 3 Shorts verticales (9:16)
 
+> **Versión en estilo collage (29 nov).** Los 3 shorts se rehicieron con el estilo del video largo: tarjetas, recortes tipo estampa, sellos, notas a mano y dibujitos. La voz, el título y la descripción son los mismos.
+> - **Short 1 «Los 3 segundos»:**
+>   - la fiesta y el cronómetro → la persona que te evalúa y «Tú» nervioso;
+>   - el cirujano con el sello «¡INTERESANTE!» → buscando trabajo con el sello «SIGUIENTE…»;
+>   - la tira de película → la mamá y «Tú» sonriendo.
+> - **Short 2 «Ferrari»:**
+>   - el auto con el «codicioso» tachado → manejando solo de noche;
+>   - billetes, auto y regalo → el reloj igual al celular;
+>   - los ojos, la oreja y los aplausos → el corazón de neón.
+> - **Short 3 «Meritocracia»:**
+>   - los de arriba y los de abajo con el sello «¿JUSTO?»;
+>   - la graduación y la balanza → el mendigo y la diosa Fortuna;
+>   - el sello «RECHAZADOS» → la entrevista y el trébol tachado → «Tú» tranquilo.
+> - **Fondos:** cambian en cada escena y nunca se repiten seguidos. Se usa un solo pizarrón azul por short, y nada amarillo ni naranja detrás de «Tú».
+> - **Textos en pantalla:** ninguno repite lo que dicen los subtítulos en ese momento.
+>
+> Las tablas de abajo son del plan original (Fase 1).
+
 **Formato:** 1080×1920 · 30 fps · de 30 a 35 s cada uno.
 
 **Voz:** la misma del canal (ElevenLabs, «BRIAN CM», `eleven_v4`), **con ritmo y emociones** (regla nueva). **Solo voz**, sin música ni efectos.

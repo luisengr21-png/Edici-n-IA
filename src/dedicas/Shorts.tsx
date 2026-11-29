@@ -22,7 +22,7 @@ const pages = (words: W[]) => {
 };
 
 // Subtítulos palabra por palabra, entre el 61 % y el 68 % de la altura (fuera de los botones de YouTube).
-const Captions: React.FC<{words: W[]; T: number}> = ({words, T}) => {
+export const Captions: React.FC<{words: W[]; T: number}> = ({words, T}) => {
   const pg = React.useMemo(() => pages(words), [words]);
   let idx = -1;
   for (let i = 0; i < pg.length; i++) if (pg[i][0][1] <= T + 0.05) idx = i;
