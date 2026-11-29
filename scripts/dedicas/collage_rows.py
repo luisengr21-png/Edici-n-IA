@@ -63,7 +63,7 @@ S('SECCIÓN 2 · "Lo que de verdad compra un Ferrari"')
 R('Dicen que vivimos en una época materialista', 'papel arrugado',
   'Tarjeta de la persona cargando bolsas de lujo. Se escribe «materialista», se tacha y debajo aparece «algo más triste».',
   [('ya', 'escena_030.mp4', 'Persona cargando bolsas de lujo')], ['tachón rojo'], [('materialista', 'mano'), ('algo más triste', 'marcador')])
-R('Vivimos en una época en la que el cariño', 'papel crema',
+R('Vivimos en una época en la que el cariño', 'pizarrón azul',
   'El recorte de una caja de regalo de lujo; un corazón dibujado queda pegado encima con cinta adhesiva.',
   [('recorte', 'Caja de regalo elegante con moño, cerrada', 'luxury gift box isolated png')], ['corazón dibujado con cinta adhesiva'], [])
 R('Piénsalo Alguien quiere un reloj carísimo', 'cuadriculado',
@@ -74,10 +74,9 @@ R('Lo que la gente busca cuando persigue dinero', 'papel oscuro',
   [('recorte', 'Fajo de billetes verdes', 'money stack isolated png'), ('recorte', 'Gafete de empleado de jefe con cordón', 'employee badge lanyard isolated png'),
    ('ya', 'escena_037.mp4', 'Persona a la que voltean a ver y le aplauden'), ('ya', 'foto_039.jpg', 'Corazón de neón')],
   ['ojos, oreja y aplausos dibujados'], [('que la miren', 'mano'), ('que la escuchen', 'mano'), ('que la respeten', 'mano'), ('UNA FORMA DE AMOR', 'titular')], '⚡')
-R('La próxima vez que veas a alguien manejando un Ferrari', 'pintura',
-  'Humor: un retrato antiguo de un noble a caballo; el caballo queda tapado por el recorte de un auto deportivo rojo. Se escribe «qué tipo tan codicioso» y se tacha.',
-  [('pintura', 'Retrato ecuestre antiguo de un noble o rey a caballo (por ejemplo, de Velázquez o de Jacques-Louis David)', 'equestrian portrait painting public domain'),
-   ('recorte', 'Auto deportivo rojo de lado, sin logos', 'red sports car side view isolated png no logo')],
+R('La próxima vez que veas a alguien manejando un Ferrari', 'papel crema',
+  'El recorte del auto deportivo rojo al centro. Se escribe «Qué tipo tan codicioso» y se tacha.',
+  [('recorte', 'Auto deportivo rojo de lado, sin logos', 'red sports car side view isolated png no logo')],
   ['tachón rojo'], [('qué tipo tan codicioso', 'mano')])
 R('Piensa ahí va alguien que necesita', 'espacio',
   'Escena lenta. La tarjeta de la persona manejando de noche flota entre las estrellas. Un corazoncito dibujado late a su lado.',
@@ -96,8 +95,8 @@ R('Pero hazte esta pregunta', 'pizarrón azul',
   [('ya', 'escena_046.mp4', 'Pasillo con puertas que se abren'), ('ya', 'foto_049.jpg', 'Cima de una montaña con bandera')],
   ['personaje «Tú» como estampa'], [('¿y si no llegas?', 'marcador')])
 R('Si tenías todo para llegar a la cima', 'papel arrugado',
-  'Tarjeta de la persona que se detiene cansada a mitad de la escalera. Un dedo dibujado la señala.',
-  [('ya', 'escena_048.mp4', 'Persona que se detiene cansada a mitad de una escalera')], ['dedo dibujado que señala'], [('¿DE QUIÉN ES LA CULPA?', 'titular')])
+  'Tarjeta del joven que mira hacia arriba con ganas. Un dedo dibujado lo señala.',
+  [('ya', 'joven_con_ganas.mp4', 'Joven que mira hacia arriba con ganas (video nuevo)')], ['dedo dibujado que señala'], [('¿DE QUIÉN ES LA CULPA?', 'titular')])
 R('Entra a la sección de autoayuda', 'papel oscuro',
   'Tarjeta de la librería. Luego caen dos recortes de libros, uno brillante y uno gris, con sus títulos escritos a mano.',
   [('ya', 'escena_050.mp4', 'Mano que toma un libro en una librería'),
@@ -108,8 +107,8 @@ R('No es casualidad', 'cuadriculado',
   'Una moneda antigua gira y muestra sus dos caras.',
   [('recorte', 'Moneda antigua de metal, vista de frente', 'old coin isolated png')], [], [('dos caras de la misma moneda', 'mano')])
 R('Una sociedad que te promete que puedes tenerlo todo', 'desenfocado',
-  'Tarjeta de la fábrica en serie. Cae un sello rojo.',
-  [('ya', 'escena_056.mp4', 'Línea de producción en serie')], ['sello de goma rojo'], [('INSATISFECHOS', 'sello')])
+  'Sobre la multitud desenfocada se escribe «Puedes tenerlo todo»; entran los tres del podio («solo unos pocos»), luego la tarjeta de la fábrica en serie, y cae un sello rojo.',
+  [('ya', 'escena_056.mp4', 'Línea de producción en serie'), ('ya', 'escena_026.mp4', 'Multitud (de fondo, desenfocada)')], ['sello de goma rojo'], [('«Puedes tenerlo todo»', 'mano'), ('Solo unos pocos', 'mano'), ('INSATISFECHOS', 'sello')])
 R('Y todavía falta la parte más cruel', 'espacio',
   'Escena lenta. «Tú» tenso entre las estrellas; se escribe la frase a mano.',
   [], ['personaje «Tú» como estampa'], [('la parte más cruel…', 'mano')], '🪝')
@@ -117,15 +116,15 @@ R('Y todavía falta la parte más cruel', 'espacio',
 # ────────────────────────────────────────────────────────────────
 S('SECCIÓN 4 · "La trampa de la meritocracia"')
 R('Nos han dicho que vivimos en meritocracias', 'papel crema',
-  'Tarjeta de la graduación. Una escalera dibujada sube al lado y se escribe la palabra.',
-  [('ya', 'escena_059.mp4', 'Graduación con birretes al aire')], ['escalera dibujada'], [('MERITOCRACIA', 'titular')])
+  'Tarjeta de la graduación. Al lado, una balanza de la justicia, y se escribe la palabra.',
+  [('ya', 'escena_059.mp4', 'Graduación con birretes al aire')], ['balanza de la justicia (emoji)'], [('MERITOCRACIA', 'titular')])
 R('Hace siglos todos sabían que el juego estaba arreglado', 'pintura',
   'La pintura de los campesinos de fondo; entra la tarjeta del noble y cae un sello.',
   [('ya', 'foto_062.jpg', 'Pintura de campesinos medievales'), ('ya', 'foto_063.jpg', 'Pintura de un noble medieval')],
   ['sello de goma'], [('ARREGLADO', 'sello')])
 R('Hoy la meritocracia suena hermosa', 'rayado',
-  'Tarjeta del niño con capa de superhéroe. Una sombra oscura dibujada crece detrás de él.',
-  [('ya', 'foto_045.jpg', 'Niño con capa de superhéroe')], ['sombra dibujada que crece'], [])
+  'Se escribe «La meritocracia» con un corazón y destellos (suena hermosa); en «pero», una sombra oscura cubre media pantalla y aparece «Su lado oscuro».',
+  [], ['corazón y destellos dibujados', 'sombra que cubre media pantalla'], [('La meritocracia', 'mano'), ('Su lado oscuro', 'marcador')])
 R('Si de verdad crees que los que están arriba', 'papel oscuro',
   'La ilustración de alguien en la cima de una montaña de dinero (como tu miniatura) arriba, y la tarjeta de la persona sin hogar abajo. Una flecha a mano los une.',
   [('ilustracion', 'Personas presumiendo en la cima de una montaña de dinero, estilo retro como tu miniatura, sin fondo', 'people on top of money mountain illustration retro'),
@@ -134,9 +133,9 @@ R('Si de verdad crees que los que están arriba', 'papel oscuro',
 R('Ahí está la trampa', 'pizarrón azul',
   'Tarjeta de la casa humilde y el titular; cae un sello rojo.',
   [('ya', 'foto_069.jpg', 'Casa humilde')], ['sello de goma rojo'], [('LA TRAMPA', 'titular'), ('¿MERECIDA?', 'sello')])
-R('Mira cómo ha cambiado el lenguaje', 'pintura',
-  'La pintura del hombre pobre medieval de fondo; entra la tarjeta de la diosa Fortuna y se escribe la palabra.',
-  [('ya', 'foto_072.jpg', 'Pintura de un hombre pobre medieval'), ('ya', 'foto_diosa_fortuna.jpg', 'Imagen de la diosa Fortuna')],
+R('Mira cómo ha cambiado el lenguaje', 'papel arrugado',
+  'El hombre pobre medieval recortado, sin fondo (se lo quito yo); entra la tarjeta de la diosa Fortuna y se escribe la palabra.',
+  [('ya', 'foto_072.jpg', 'Pintura de un hombre pobre medieval (recortado)'), ('ya', 'foto_diosa_fortuna.jpg', 'Imagen de la diosa Fortuna')],
   [], [('desafortunados', 'mano')])
 R('Hoy sobre todo en Estados Unidos', 'papel crema',
   'Tarjeta de las personas formadas, con la mirada baja. Cae un sello rojo grande.',

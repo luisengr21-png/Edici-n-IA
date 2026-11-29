@@ -63,9 +63,9 @@ const Stars: React.FC<{t: number}> = ({t}) => (
   </AbsoluteFill>
 );
 
-const Media: React.FC<{src: string; video?: boolean; off?: number; fit?: 'cover' | 'contain'}> = ({src, video, off = 0.4, fit = 'cover'}) => {
+const Media: React.FC<{src: string; video?: boolean; off?: number; fit?: 'cover' | 'contain'; pos?: string}> = ({src, video, off = 0.4, fit = 'cover', pos}) => {
   const {fps} = useVideoConfig();
-  const st: React.CSSProperties = {width: '100%', height: '100%', objectFit: fit};
+  const st: React.CSSProperties = {width: '100%', height: '100%', objectFit: fit, objectPosition: pos ?? '50% 50%'};
   return video ? <OffthreadVideo src={staticFile(src)} startFrom={Math.round(off * fps)} muted style={st} /> : <Img src={staticFile(src)} style={st} />;
 };
 
@@ -87,7 +87,7 @@ const Background: React.FC<{bg: Bg; t: number; d: number; id: string}> = ({bg, t
     case 'pintura':
       return (
         <AbsoluteFill style={{overflow: 'hidden', background: '#000'}}>
-          <AbsoluteFill style={{transform: `scale(${1.04 + 0.06 * (t / Math.max(d, 1))}) translateX(${-12 * (t / Math.max(d, 1))}px)`}}><Media src={bg.src!} /></AbsoluteFill>
+          <AbsoluteFill style={{transform: `scale(${1.02 + 0.14 * eio(t, 0, Math.max(d, 1))}) translateX(${-30 * (t / Math.max(d, 1))}px)`}}><Media src={bg.src!} /></AbsoluteFill>
           <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, transparent 50%, rgba(0,0,0,0.45) 100%)'}} />
         </AbsoluteFill>
       );
@@ -115,7 +115,7 @@ const Card: React.FC<{e: El; t: number}> = ({e, t}) => {
   return (
     <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, opacity: o, transform: `translate(${lerp(dx, 0, p)}px, ${lerp(dy, 0, p) + fl + (1 - o) * 60}px) rotate(${(e.rot ?? 0) + (1 - p) * 10}deg) scale(${0.92 + 0.08 * o})`, background: '#fff', padding: 14, borderRadius: 24, boxShadow: '0 30px 50px rgba(0,0,0,0.45)'}}>
       <div style={{width: '100%', height: '100%', borderRadius: 14, overflow: 'hidden', position: 'relative'}}>
-        <AbsoluteFill style={{transform: `scale(${1.04 + 0.04 * clamp((t - e.at) / 8)})`}}><Media src={e.src} video={e.video} off={e.off} /></AbsoluteFill>
+        <AbsoluteFill style={{transform: `scale(${1.04 + 0.04 * clamp((t - e.at) / 8)})`}}><Media src={e.src} video={e.video} off={e.off} pos={e.pos} /></AbsoluteFill>
       </div>
     </div>
   );
@@ -127,6 +127,7 @@ const Cut: React.FC<{e: El; t: number}> = ({e, t}) => {
   return (
     <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%,-50%) translateY(${fl}px) scale(${s * (e.flip ? -1 : 1)}, ${s}) rotate(${(e.rot ?? 0) + Math.sin(t * 1.1 + e.x) * 1.5}deg)`, filter: STICKER}}>
       <Img src={staticFile(e.src)} style={{height: e.h ?? 400, display: 'block'}} />
+      {e.label && <div style={{position: 'absolute', left: `${e.label.fx * 100}%`, top: `${e.label.fy * 100}%`, transform: `translate(-50%,-50%) rotate(${e.label.rot ?? 0}deg)`, fontFamily: F.anton, fontSize: (e.h ?? 400) * (e.label.size ?? 0.18), color: e.label.color ?? C.red, letterSpacing: 6, opacity: clamp((t - (e.label.at ?? e.at + 0.4)) / 0.2)}}>{e.label.text}</div>}
     </div>
   );
 };
@@ -142,7 +143,7 @@ const Write: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => {
   const font = e.k === 'marker' ? F.marker : F.hand;
   const color = e.color ?? (e.k === 'marker' ? C.red : light ? C.ink : C.cream);
   return (
-    <div style={{position: 'absolute', left: e.x, top: e.y, width: e.w, transform: `translate(-50%,-50%) rotate(${e.rot ?? 0}deg)`, opacity: outK(t, e), fontFamily: font, fontSize: (e.size ?? 72) * (e.k === 'hand' ? 1.32 : 1.12), color, whiteSpace: e.w ? 'normal' : 'pre', textAlign: 'center', lineHeight: 1.05}}>
+    <div style={{position: 'absolute', left: e.x, top: e.y, width: e.w, transform: `translate(-50%,-50%) rotate(${e.rot ?? 0}deg)`, opacity: outK(t, e), fontFamily: font, fontSize: (e.size ?? 72) * (e.k === 'hand' ? 1.32 : 1.12), color: e.box ? (e.color ?? C.ink) : color, whiteSpace: e.w ? 'normal' : 'pre', textAlign: 'center', lineHeight: 1.05, ...(e.box ? {background: e.box, padding: '10px 34px 14px', borderRadius: 10, boxShadow: '0 16px 30px rgba(0,0,0,0.4)'} : {})}}>
       {e.text.slice(0, n)}<span style={{opacity: 0}}>{e.text.slice(n)}</span>
     </div>
   );
@@ -231,6 +232,52 @@ const Chart: React.FC<{e: El; t: number}> = ({e, t}) => {
   );
 };
 
+// Gráfica a color: línea gruesa que sube, área rellena, ejes dibujados y puntos.
+const ColorChart: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const pts: number[][] = e.pts; const dur = e.dur ?? 1.6;
+  const p = eio(t, e.at, dur);
+  const x0 = pts[0][0] - 40, yb = Math.max(...pts.map((q) => q[1])) + 60;
+  const dd = 'M ' + pts.map((q) => q.join(' ')).join(' L ');
+  const area = dd + ` L ${pts[pts.length - 1][0]} ${yb} L ${pts[0][0]} ${yb} Z`;
+  return (
+    <svg width="1920" height="1080" style={{position: 'absolute', inset: 0, opacity: outK(t, e)}}>
+      <defs>
+        <linearGradient id="cg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stopColor="#ffc93c" /><stop offset="1" stopColor="#ff3d6e" /></linearGradient>
+        <linearGradient id="ca" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#ff3d6e" stopOpacity="0.45" /><stop offset="1" stopColor="#ff3d6e" stopOpacity="0" /></linearGradient>
+        <clipPath id="cc"><rect x={x0} y="0" width={(pts[pts.length - 1][0] - x0 + 60) * p} height="1080" /></clipPath>
+      </defs>
+      <path d={`M ${x0} ${pts[0][1] - 260} L ${x0} ${yb} L ${pts[pts.length - 1][0] + 60} ${yb}`} fill="none" stroke="#f3ead8" strokeWidth="6" strokeLinecap="round" opacity={eo(t, e.at - 0.3, 0.3)} />
+      <g clipPath="url(#cc)">
+        <path d={area} fill="url(#ca)" />
+        <path d={dd} fill="none" stroke="url(#cg)" strokeWidth="14" strokeLinecap="round" strokeLinejoin="round" />
+        {pts.map((q, k) => <circle key={k} cx={q[0]} cy={q[1]} r="13" fill="#fff" stroke="#ff3d6e" strokeWidth="6" />)}
+      </g>
+    </svg>
+  );
+};
+
+// Sombra que entra por un lado y oscurece parte de la escena («el lado oscuro»).
+const Shade: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const p = eio(t, e.at, e.dur ?? 1.2);
+  return <AbsoluteFill style={{background: `linear-gradient(90deg, transparent ${100 - (e.cover ?? 55) * p}%, rgba(8,8,14,0.92) ${100 - (e.cover ?? 55) * p + 12}%)`, opacity: outK(t, e)}} />;
+};
+
+// Tira de película con varios cuadros que avanza despacio («tu película es mucho más larga»).
+const Film: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const srcs: string[] = e.srcs; const fw = e.fw ?? 360, fh = e.fh ?? 230, gap = 26;
+  const p = spr(t, e.at, 1.4, 0.5), dx = -(t - e.at) * (e.speed ?? 60);
+  const W = srcs.length * (fw + gap) * 2;
+  return (
+    <div style={{position: 'absolute', left: 0, top: e.y - (fh + 80) / 2, width: 1920, height: fh + 80, opacity: outK(t, e) * clamp(p * 1.5), transform: `rotate(${e.rot ?? -3}deg) scale(${0.9 + 0.1 * p})`, background: '#111', boxShadow: '0 30px 50px rgba(0,0,0,0.5)', overflow: 'hidden'}}>
+      <div style={{position: 'absolute', left: dx % (W / 2), top: 0, width: W, height: '100%'}}>
+        {Array.from({length: W / 22}).map((_, k) => <div key={'a' + k} style={{position: 'absolute', left: k * 22 + 4, top: 10, width: 12, height: 18, borderRadius: 3, background: '#f3ead8'}} />)}
+        {Array.from({length: W / 22}).map((_, k) => <div key={'b' + k} style={{position: 'absolute', left: k * 22 + 4, bottom: 10, width: 12, height: 18, borderRadius: 3, background: '#f3ead8'}} />)}
+        {[...srcs, ...srcs].map((s, k) => <Img key={k} src={staticFile(s)} style={{position: 'absolute', left: k * (fw + gap) + 20, top: 40, width: fw, height: fh, objectFit: 'cover', borderRadius: 6}} />)}
+      </div>
+    </div>
+  );
+};
+
 // Hoja con una lista escrita a mano; cada renglón puede tacharse o palomearse en su tiempo.
 const List: React.FC<{e: El; t: number}> = ({e, t}) => {
   const p = spr(t, e.at, 1.6, 0.5), o = outK(t, e);
@@ -238,7 +285,8 @@ const List: React.FC<{e: El; t: number}> = ({e, t}) => {
   const rows: {text: string; at?: number; mark?: string; markAt?: number}[] = e.rows;
   const h = 150 + rows.length * rowH + 40;
   return (
-    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, opacity: o, background: C.paper, boxShadow: '0 30px 60px rgba(0,0,0,0.3)', transform: `rotate(${(e.rot ?? -2) + (1 - p) * 8}deg) translateY(${(1 - p) * 1000}px)`, backgroundImage: 'linear-gradient(rgba(70,110,200,0.25) 2px, transparent 2px)', backgroundSize: `100% ${rowH}px`, backgroundPosition: '0 46px'}}>
+    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, opacity: o, backgroundColor: e.postit ? '#ffe55c' : C.paper, boxShadow: e.postit ? '0 26px 40px rgba(0,0,0,0.28), inset 0 -40px 60px rgba(180,140,0,0.12)' : '0 30px 60px rgba(0,0,0,0.3)', transform: `rotate(${(e.rot ?? -2) + (1 - p) * 8}deg) translateY(${(1 - p) * 1000}px)`, backgroundImage: e.postit ? 'linear-gradient(180deg, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0) 40%, rgba(160,120,0,0.12) 100%)' : 'linear-gradient(rgba(70,110,200,0.25) 2px, transparent 2px)', backgroundSize: e.postit ? '100% 100%' : `100% ${rowH}px`, backgroundPosition: e.postit ? '0 0' : '0 46px'}}>
+      {e.postit && <div style={{position: 'absolute', left: '50%', top: -26, width: 220, height: 56, transform: 'translateX(-50%) rotate(-3deg)', background: 'rgba(255,255,255,0.55)', boxShadow: '0 2px 6px rgba(0,0,0,0.15)'}} />}
       {e.title && <div style={{position: 'absolute', left: 50, top: 34, fontFamily: F.anton, fontSize: 62, color: C.ink, letterSpacing: 3}}>{e.title}</div>}
       {rows.map((r, k) => {
         const ra = r.at ?? e.at;
@@ -316,6 +364,9 @@ const Elem: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => {
     case 'arrow': case 'circle': case 'strike': case 'underline': case 'path': return <Stroke e={e} t={t} />;
     case 'x': return <XMark e={e} t={t} />;
     case 'chart': return <Chart e={e} t={t} />;
+    case 'colorchart': return <ColorChart e={e} t={t} />;
+    case 'shade': return <Shade e={e} t={t} />;
+    case 'film': return <Film e={e} t={t} />;
     case 'list': return <List e={e} t={t} />;
     case 'bubble': return <Bubble e={e} t={t} />;
     case 'emo': return <Emo e={e} t={t} />;

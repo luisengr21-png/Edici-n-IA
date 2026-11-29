@@ -19,6 +19,14 @@ def nz(s):
     return re.findall(r'[\wáéíóúüñ]+', unicodedata.normalize('NFC', s.lower()))
 
 
+def mayuscula(s):
+    """Primera letra en mayúscula, aunque el texto empiece con ¿, ¡, comillas o un número («2. tu…» → «2. Tu…»)."""
+    for i, ch in enumerate(s):
+        if ch.isalpha():
+            return s[:i] + ch.upper() + s[i + 1:]
+    return s
+
+
 def armar(scenes, spec, audio_end, end_screen=12.0, src_bg=None):
     """scenes: salida de fase1_collage.generar; spec: {n: dict(els=[...], bg_src=..., tr=..., cam=...)}"""
     out, prev_tr, k = [], None, 0
@@ -44,6 +52,8 @@ def armar(scenes, spec, audio_end, end_screen=12.0, src_bg=None):
         els = []
         for e in sp['els']:
             e = dict(e)
+            if e.get('k') in ('hand', 'marker', 'bubble') and e.get('text'):
+                e['text'] = mayuscula(e['text'])  # regla del creador: las notas empiezan con mayúscula
             e['at'] = when(e.get('at', 0), e.get('k'))
             if 'out' in e: e['out'] = when(e['out'], 'out')
             if e.get('k') == 'list':
@@ -82,8 +92,9 @@ def armar(scenes, spec, audio_end, end_screen=12.0, src_bg=None):
 
 
 # ── atajos para describir elementos ──
-def card(src, at=0.1, x=960, y=500, w=1100, h=620, rot=-2, frm='right', out=None, off=0.4):
+def card(src, at=0.1, x=960, y=500, w=1100, h=620, rot=-2, frm='right', out=None, off=0.4, pos=None):
     e = dict(k='card', src=src, video=src.endswith('.mp4'), off=off, at=at, x=x, y=y, w=w, h=h, rot=rot, **{'from': frm})
+    if pos: e['pos'] = pos
     if out is not None: e['out'] = out
     return e
 
@@ -133,3 +144,13 @@ def bubble(text, at, x, y, size=80, out=None):
     return d
 def chart(at, pts, color='#ffffff', dur=1.4): return dict(k='chart', at=at, pts=pts, color=color, dur=dur)
 def lista(at, rows, x=640, y=540, w=820, title=None, rot=-2): return dict(k='list', at=at, rows=rows, x=x, y=y, w=w, title=title, rot=rot)
+
+def colorchart(at, pts, dur=1.6): return dict(k='colorchart', at=at, pts=pts, dur=dur)
+def shade(at, cover=55, dur=1.2, out=None):
+    d = dict(k='shade', at=at, cover=cover, dur=dur)
+    if out is not None: d['out'] = out
+    return d
+def film(at, srcs, y=520, fw=360, fh=230, speed=60, rot=-3, out=None):
+    d = dict(k='film', at=at, srcs=srcs, y=y, fw=fw, fh=fh, speed=speed, rot=rot)
+    if out is not None: d['out'] = out
+    return d

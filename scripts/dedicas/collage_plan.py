@@ -65,7 +65,7 @@ S = {
                emo('⭐', '@precioso', 300, 220, 120), emo('✨', '@precioso+0.3', 1640, 250, 120)]),
  24: dict(els=[card(V(46), 0.1, x=740, y=460, w=900, h=540, rot=-3, frm='left'), card(FO('049'), '@llegas-1.6', x=1380, y=420, w=680, h=440, rot=4),
                tu('@llegas-1.0', x=1420, y=820, s=0.75, pose='shrug', mood='worried'), marker('¿y si no llegas?', '@llegas', 700, 930, 84, color=SOFT_RED)]),
- 25: dict(els=[card(V(48), 0.1, x=820, y=460, w=1000, h=580), emo('👉', '@culpa-1.0', 1560, 460, 190, rot=180), title('¿DE QUIÉN ES LA CULPA?', '@culpa', acc='CULPA', y=930, size=100)]),
+ 25: dict(els=[card(V(48), 0.1, x=820, y=460, w=1000, h=580), emo('👈', '@culpa-1.0', 1560, 460, 190), title('¿DE QUIÉN ES LA CULPA?', '@culpa', acc='CULPA', y=930, size=100)]),
  26: dict(els=[card(V(50), 0.1, x=960, y=480, w=1100, h=620, out='@unos'), cut(CO('recorte_026_a.png'), '@triunfa', x=560, y=440, h=520, rot=-5),
                hand('Triunfa en 15 minutos', '@triunfa', 560, 800, 60, color=CREAM), hand('Hazte millonario de la noche a la mañana', '@hazte', 560, 900, 52, color=CREAM, w=620),
                cut(CO('recorte_026_b.png'), '@lidiar', x=1380, y=440, h=520, rot=4), hand('Cómo lidiar con la baja autoestima', '@lidiar', 1380, 840, 54, color=CREAM, w=620)]),
@@ -116,6 +116,75 @@ S = {
  51: dict(els=[emo('👍', '@like', 300, 300, 150), emo('↗️', '@compártelo', 300, 540, 140), emo('🔔', '@suscríbete', 300, 780, 150),
                marker('suscríbete', '@suscríbete', 620, 780, 84, color='#ffc93c'), tu('@aquí', x=640, y=480, s=0.95, pose='wave', mood='happy')]),
 }
+
+# ── Revisión del creador (29 nov): cambios por escena sobre la primera versión ──
+INK = '#1d1b22'
+YEL = '#ffc93c'
+TH = lambda n: f'dedicas/thumbs/escena_{n:03d}.jpg'
+def postit(at, rows, x=640, y=540, w=820, rot=-3):
+    d = lista(at, rows, x=x, y=y, w=w, rot=rot); d['postit'] = True; return d
+
+REVISION = {
+ 4: dict(els=[card(FO('007'), 0.1, x=780, y=520, w=880, h=600, rot=-4), stamp('¡INTERESANTE!', '@cirujano+0.3', 810, 860),
+              *[doodle('pregunta', f'@preguntas+{0.15 * i:.2f}', x, y, s, color=c) for i, (x, y, s, c) in enumerate(
+                  [(1430, 260, 230, '#e63b2e'), (1720, 430, 200, '#2b3a67'), (1480, 620, 220, '#e63b2e'), (1760, 800, 190, '#2b3a67'), (1380, 900, 170, '#e63b2e')])]]),
+ 6: dict(els=[tu(0.05, x=620, y=600, s=1.5, pose='scratch', mood='worried'), marker('¿o fuiste tú el que se fue?', '@has', 1360, 520, 88, rot=-3, w=820)]),
+ 7: dict(cam=0.08, els=[emo('😰', '@pequeña', 450, 560, 280), doodle('pregunta', 0.2, 1000, 560, 260, color=CREAM, grow=1.6, growDur=4.5),
+              doodle('nube', '@ansiedades', 1500, 300, 420)]),
+ 9: dict(bg_src=CO('pintura_009.jpg'), els=[hand('el problema:', '@nombre', 420, 170, 84, rot=-4, box=CREAM, color=INK),
+              title('ENGREÍDOS', '@engreídos', acc='ENGREÍDOS', y=900, size=130)]),
+ 10: dict(els=[cut(CO('ilustracion_010.png'), 0.2, x=560, y=560, h=520),
+               hand('Trabajo', '@trabajo', 1330, 260, 84, rot=-3), arrow('@trabajo', 1190, 285, 880, 400),
+               hand('Título', '@título', 1540, 440, 84, rot=2), arrow('@título', 1420, 450, 900, 480),
+               hand('Puesto', '@puesto', 1340, 620, 84, rot=-2), arrow('@puesto', 1220, 625, 900, 560),
+               marker('¿cuánto vales?', '@cuánto', 1400, 850, 90, rot=-5)]),
+ 11: dict(els=[card(V(20), 0.1, x=960, y=520, w=1300, h=680)]),
+ 12: dict(els=[doodle('pregunta', 0.2, 960, 520, 900, out='@tu'), card(FO('022'), '@mamá-0.3', x=960, y=480, w=1000, h=640, rot=2, frm='bottom'),
+               doodle('corazon', '@mamá+0.3', 1560, 240, 200), title('TU MAMÁ', '@mamá', acc='MAMÁ', y=930, size=110)]),
+ 13: dict(els=[card(V(24), 0.3, x=1430, y=520, w=760, h=480, rot=4),
+               postit(0.1, [dict(text='Gerente', at='@gerente', mark='strike', markAt='@despedir'), dict(text='¿Comiste?', at='@comiste', mark='check', markAt='@comiste+0.4'),
+                            dict(text='¿Dormiste?', at='@dormiste', mark='check', markAt='@dormiste+0.4'), dict(text='¿Estás bien?', at='@estás', mark='check', markAt='@bien+0.2')], x=640, y=540)]),
+ 14: dict(bg_src=V(26), els=[card(V(26), 0.1, x=960, y=480, w=1200, h=650), emo('👀', '@juzgados-1.3', 320, 220, 140), emo('👀', '@juzgados-1.0', 1620, 250, 140),
+               emo('👀', '@juzgados-0.7', 1660, 820, 140), emo('👀', '@juzgados-0.4', 300, 840, 140), stamp('JUZGADOS', '@juzgados', 960, 900)]),
+ 15: dict(els=[hand('pero aguanta…', 0.1, 960, 170, 90), tu(0.1, x=700, y=620, s=1.2, pose='handup', mood='happy', out='@ferrari-0.6'),
+               emo('😨', '@miedo', 1360, 560, 280, out='@ferrari-0.6'), card(V(29), '@ferrari-0.5', x=960, y=570, w=1150, h=640, rot=-2)]),
+ 18: dict(els=[hand('piénsalo…', 0.1, 960, 200, 90, out='@reloj'), card(FO('033'), '@reloj', x=600, y=500, w=760, h=500, rot=-4, frm='left'),
+               card(CO('foto_034_centro.jpg'), '@marca#2', x=1360, y=500, w=440, h=610, rot=3), doodle('igual', '@misma', 1040, 500, 180), hand('la misma hora', '@misma', 960, 940, 84)]),
+ 19: dict(els=[cut(CO('recorte_019_a.png'), '@dinero', x=420, y=320, h=230, rot=-6, out='@miren-0.2'),
+               dict(cut(CO('recorte_019_b.png'), '@puesto', x=960, y=330, h=360, rot=4, out='@miren-0.2'), label=dict(text='JEFE', fx=0.56, fy=0.64, rot=-12, size=0.2)),
+               cut(CO('recorte_020.png'), '@auto', x=1500, y=340, h=210, out='@miren-0.2'),
+               emo('👁️', '@miren', 420, 420, 170, out='@forma-0.2'), hand('que la miren', '@miren', 420, 620, 74, out='@forma-0.2'),
+               emo('👂', '@escuchen', 960, 420, 170, out='@forma-0.2'), hand('que la escuchen', '@escuchen', 960, 620, 74, out='@forma-0.2'),
+               emo('👏', '@respeten', 1500, 420, 170, out='@forma-0.2'), hand('que la respeten', '@respeten', 1500, 620, 74, out='@forma-0.2'),
+               card(FO('039'), '@forma', x=960, y=470, w=900, h=560, rot=-2, frm='bottom'), title('UNA FORMA DE AMOR', '@amor', acc='AMOR', y=930, size=110)]),
+ 20: dict(els=[cut(CO('recorte_020.png'), '@ferrari', x=960, y=600, h=380), hand('qué tipo tan codicioso', '@qué', 960, 220, 84), strike('@codicioso+0.5', 470, 228, 1450, 222)]),
+ 22: dict(els=[tu(0.05, x=960, y=600, s=1.4, pose='shrug', mood='worried'),
+               *[doodle('pregunta', f'@raro+{0.12 * i:.2f}', x, y, s, color=c) for i, (x, y, s, c) in enumerate(
+                  [(1380, 300, 230, '#e63b2e'), (560, 280, 210, '#2b3a67'), (1620, 560, 200, '#2b3a67'), (330, 560, 190, '#e63b2e'), (1450, 840, 180, '#e63b2e'), (520, 850, 170, '#2b3a67')])]]),
+ 25: dict(els=[card(CO('joven_con_ganas.mp4'), 0.1, x=960, y=460, w=1000, h=580), emo('👉', '@culpa-1.0', 260, 470, 190),
+               title('¿DE QUIÉN ES LA CULPA?', '@culpa', acc='CULPA', y=930, size=100)]),
+ 26: dict(els=[card(V(50), 0.1, x=960, y=480, w=1100, h=620, out='@unos'), cut(CO('recorte_026_a.png'), '@triunfa', x=560, y=440, h=520, rot=-5),
+               hand('Triunfa en 15 minutos', '@triunfa', 560, 800, 60, color=YEL), hand('Hazte millonario de la noche a la mañana', '@hazte', 560, 900, 52, color=YEL, w=620),
+               cut(CO('recorte_026_b.png'), '@lidiar', x=1380, y=440, h=520, rot=4), hand('Cómo lidiar con la baja autoestima', '@lidiar', 1380, 840, 54, color='#ff8fab', w=620)]),
+ 28: dict(bg_src=V(26), els=[hand('«puedes tenerlo todo»', '@promete', 960, 190, 84, color=YEL), emo('✨', '@promete+0.3', 1500, 170, 110),
+               cut(CO('ilustracion_033.png'), '@pocos-0.4', x=1400, y=500, h=420), hand('solo unos pocos', '@pocos', 1400, 790, 70, color=CREAM),
+               card(V(56), '@fabrica', x=640, y=560, w=820, h=480, rot=-3, frm='left'), stamp('INSATISFECHOS', '@insatisfecha', 700, 900)]),
+ 30: dict(els=[card(V(59), 0.1, x=820, y=460, w=1050, h=600, rot=2), emo('⚖️', '@justas', 1600, 480, 320), title('MERITOCRACIA', '@meritocracias', acc='MERITOCRACIA', y=930, size=110)]),
+ 31: dict(bg_src=FO('062'), els=[stamp('ARREGLADO', '@arreglado', 720, 300), card(FO('063'), '@señor-0.2', x=1450, y=470, w=460, h=600, rot=5, pos='50% 12%'),
+               hand('no era tu culpa', '@culpa', 560, 920, 80, color=CREAM), hand('ni tu mérito', '@mérito', 1420, 920, 80, color=CREAM)]),
+ 32: dict(els=[hand('la meritocracia', 0.15, 560, 440, 100), doodle('corazon', '@hermosa', 960, 400, 190), emo('✨', '@hermosa+0.2', 300, 270, 120),
+               shade('@pero', cover=48, dur=1.4), marker('su lado oscuro', '@oscuro', 1420, 700, 90, color='#ff6b6b')]),
+ 35: dict(els=[cut(CO('recorte_mendigo.png'), 0.2, x=560, y=560, h=660), hand('desafortunados', '@desafortunados', 1380, 220, 96),
+               card(FO('diosa_fortuna'), '@diosa', x=1380, y=620, w=720, h=410, rot=4)]),
+ 39: dict(bg_src=V(80), els=[card(V(80), 0.1, x=960, y=470, w=1100, h=620, out='@émile-0.2'), card(FO('081'), '@émile', x=700, y=480, w=560, h=680, rot=-3, frm='left'),
+               hand('Émile Durkheim', '@durkheim', 1420, 300, 80, color=CREAM),
+               colorchart('@tasas', [[1120, 800], [1250, 770], [1380, 720], [1510, 660], [1640, 600], [1770, 520]])]),
+ 49: dict(cam=0.06, els=[card(V(2), 0.1, x=960, y=460, w=900, h=520, out='@respira'), bubble('¿a qué te dedicas?', '@qué', 1300, 190, 74, out='@respira'),
+               tu('@respira', x=560, y=640, s=1.25, pose='hips', mood='happy', out='@película#2'), hand('respira…', '@respira+0.3', 1250, 330, 96, color=CREAM, out='@cuadro'),
+               card(V(20), '@cuadro', x=1360, y=430, w=700, h=420, rot=3, out='@película#2'),
+               film('@película#2', [TH(1), FO('022'), TH(90), TH(91), TH(44), TH(92), TH(97)], y=500), hand('tu película es mucho más larga', '@larga', 960, 950, 80, color=CREAM)]),
+}
+S.update(REVISION)
 
 if __name__ == '__main__':
     with contextlib.redirect_stdout(io.StringIO()):

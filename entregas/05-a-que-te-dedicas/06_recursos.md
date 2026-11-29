@@ -15,7 +15,7 @@ El video 5 se **rehace en el estilo collage**. La voz se queda igual. **Casi tod
 - **Sin logos ni marcas** reales, sin personajes de películas o caricaturas y sin caras de famosos. Personas comunes sí (tienes licencia).
 - Si algo no lo encuentras, mándame algo parecido o avísame.
 
-**Total nuevo:** 8 recortes · 2 ilustraciones · 2 pinturas · 0 fotos · 0 videos. Además se reutilizan 44 archivos que ya me mandaste.
+**Total nuevo:** 8 recortes · 2 ilustraciones · 1 pinturas · 0 fotos · 0 videos. Además se reutilizan 43 archivos que ya me mandaste.
 
 ---
 
@@ -43,16 +43,15 @@ En el estilo de tu miniatura (retro, plana, con textura). PNG sin fondo si es un
 | ☐ | `ilustracion_010.png` | Persona engreída con la nariz hacia arriba y brazos cruzados, estilo retro como la miniatura, sin fondo | 10 | `snob person illustration retro` |
 | ☐ | `ilustracion_033.png` | Personas presumiendo en la cima de una montaña de dinero, estilo retro como tu miniatura, sin fondo | 33 | `people on top of money mountain illustration retro` |
 
-## 3. Pinturas antiguas (dominio público) → `PINTURAS/` (2)
+## 3. Pinturas antiguas (dominio público) → `PINTURAS/` (1)
 
 Van de fondo o como recorte, para el humor visual.
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
 | ☐ | `pintura_009.jpg` | Aristócratas en un salón o baile elegante, con poses altivas (por ejemplo, del siglo XVIII o XIX) | 9 | `aristocrats ballroom painting public domain` |
-| ☐ | `pintura_020.jpg` | Retrato ecuestre antiguo de un noble o rey a caballo (por ejemplo, de Velázquez o de Jacques-Louis David) | 20 | `equestrian portrait painting public domain` |
 
-## 6. Lo que ya me mandaste y se reutiliza (44)
+## 6. Lo que ya me mandaste y se reutiliza (43)
 
 No tienes que hacer nada con estos: ya los tengo.
 
@@ -64,14 +63,13 @@ No tienes que hacer nada con estos: ya los tengo.
 | `escena_010.mp4` | Persona que saluda a lo lejos y se va | 5 |
 | `escena_020.mp4` | Tira de película en un proyector | 11, 49 |
 | `escena_024.mp4` | Manos sirviendo un plato de comida casera | 13 |
-| `escena_026.mp4` | Multitud caminando apresurada | 14 |
+| `escena_026.mp4` | Multitud caminando apresurada | 14, 28 |
 | `escena_029.mp4` | Auto deportivo rojo | 15 |
 | `escena_030.mp4` | Persona cargando bolsas de lujo | 16 |
 | `escena_037.mp4` | Persona a la que voltean a ver y le aplauden | 19 |
 | `escena_042.mp4` | Persona sola manejando de noche | 21 |
 | `escena_044.mp4` | Niños disfrazados de astronauta, doctor y bombero | 23 |
 | `escena_046.mp4` | Pasillo con puertas que se abren | 24 |
-| `escena_048.mp4` | Persona que se detiene cansada a mitad de una escalera | 25 |
 | `escena_050.mp4` | Mano que toma un libro en una librería | 26 |
 | `escena_056.mp4` | Línea de producción en serie | 28 |
 | `escena_059.mp4` | Graduación con birretes al aire | 30 |
@@ -91,17 +89,17 @@ No tienes que hacer nada con estos: ya los tengo.
 | `foto_033.jpg` | Reloj de lujo | 18 |
 | `foto_034.jpg` | Celular con la hora | 18 |
 | `foto_039.jpg` | Corazón de neón | 19 |
-| `foto_045.jpg` | Niño con capa de superhéroe | 32 |
 | `foto_049.jpg` | Cima de una montaña con bandera | 24 |
 | `foto_062.jpg` | Pintura de campesinos medievales | 31 |
 | `foto_063.jpg` | Pintura de un noble medieval | 31 |
 | `foto_069.jpg` | Casa humilde | 34 |
-| `foto_072.jpg` | Pintura de un hombre pobre medieval | 35 |
+| `foto_072.jpg` | Pintura de un hombre pobre medieval (recortado) | 35 |
 | `foto_081.jpg` | Retrato de Émile Durkheim | 39 |
 | `foto_095.jpg` | Mano entregando una tarjeta de presentación | 38 |
 | `foto_104.jpg` | Sala de cine con el proyector encendido | 49 |
 | `foto_diosa_fortuna.jpg` | Imagen de la diosa Fortuna | 35 |
 | `foto_perdedores.jpg` | Personas formadas con la mirada baja | 36 |
+| `joven_con_ganas.mp4` | Joven que mira hacia arriba con ganas (video nuevo) | 25 |
 
 ---
 
