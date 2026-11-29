@@ -36,7 +36,15 @@ Apliqué tus 28 observaciones. El video sigue durando 6:43.
     - el personaje del 4:07 va sin fondo;
     - solo «Émile Durkheim» (sin 1897), con una gráfica de colores que sube;
     - en el 6:10, una tira de película con escenas del video, en lugar de la imagen que no iba con la narración.
-- **Shorts:** ahora los paso al estilo collage, como acordamos.
+- **Shorts en estilo collage:**
+  - Los 3 shorts se rehicieron en el estilo del video largo: tarjetas, recortes con borde blanco, sellos, notas a mano, dibujitos, y subtítulos palabra por palabra. El detalle por escena está en `../03_shorts.md`.
+  - Duran lo mismo que antes, con el mismo título y la misma descripción.
+  - **Volumen:** entre −14.2 y −14.4 LUFS, con picos por debajo de −3.7 dB.
+  - **Short 3:** bajé un poco el volumen de «Hoy les decimos perdedores», que sonaba más fuerte que el resto, igual que lo corregimos en el video largo.
+  - **Miniaturas nuevas, también en collage:**
+    - **1:** el invitado de la fiesta, «Tú» nervioso, el cronómetro, «3 SEGUNDOS» y «Para juzgarte», sobre papel oscuro;
+    - **2:** el auto tachado con una X roja, un corazón y «NO ES EL AUTO», sobre papel crema;
+    - **3:** el mendigo, el trébol tachado, el dado, el sello «¿PERDEDOR?» y «…o sin suerte», sobre pizarrón azul.
 
 ## Versión nueva en estilo collage (28 nov)
 
@@ -52,7 +60,6 @@ Apliqué tus 28 observaciones. El video sigue durando 6:43.
   - Los demás son los videos y fotos que ya me habías mandado.
 - **Capítulos:** solo cambió el último, que ahora empieza en el 5:59 (ya está corregido en `05_titulos_y_descripcion.md`).
 - **Alta calidad** (138 MB), en tu Drive: https://drive.google.com/file/d/1ZNgQRn3AK11Oz4AP_Jm-7AaW1BYsmHwO/view
-- **Shorts:** siguen en el estilo anterior. Si quieres, también los paso al collage.
 
 ---
 

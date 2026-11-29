@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Une el video mudo con la narración de «¿A qué te dedicas?». Solo voz (regla del canal), a −14 LUFS y pico real −1.5 dB.
 # Largo: H.264 en dos pasadas con tamaño objetivo ≈ 90 MB (para que entre en GitHub, límite 100 MB). Shorts: CRF 20.
-# Uso: bash scripts/dedicas/mux.sh [largo|shorts|todo|audio]
+# Uso: bash scripts/dedicas/mux.sh [largo|shorts|shorts-collage|todo|audio]
+#   shorts-collage: los 3 shorts en el estilo collage (out/dedicas-cshortN-mudo.mp4).
 #   alta: versión del largo en calidad alta (CRF 18) en out/, para entregar fuera de GitHub.
 #   audio: rehace solo el audio de los videos ya entregados (copia la imagen sin recodificar).
 set -euo pipefail
@@ -70,10 +71,11 @@ if [[ $QUE == largo || $QUE == todo ]]; then
   echo "largo: $OUT/a-que-te-dedicas.mp4 (video ${VB} kbps)"
 fi
 
-if [[ $QUE == shorts || $QUE == todo ]]; then
+if [[ $QUE == shorts || $QUE == todo || $QUE == shorts-collage ]]; then
   declare -A NAME=([1]=short_01_los-3-segundos [2]=short_02_ferrari [3]=short_03_meritocracia)
   for n in 1 2 3; do
     V=out/dedicas-short$n-mudo.mp4
+    [[ $QUE == shorts-collage ]] && V=out/dedicas-cshort$n-mudo.mp4
     T=$(dur "$V")
     voz $AUD/short_0${n}_narracion.wav "$T" out/dedicas-short$n-voz.m4a
     ffmpeg -y -hide_banner -loglevel error -i "$V" -i out/dedicas-short$n-voz.m4a -map 0:v:0 -map 1:a:0 -t "$T" -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -c:a copy -movflags +faststart "$OUT/${NAME[$n]}.mp4"
