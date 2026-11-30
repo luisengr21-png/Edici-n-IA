@@ -52,6 +52,10 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 - **El video lleva únicamente la narración.** Nada de música, efectos de sonido, ambientes, risers ni firma sonora.
 - La voz se normaliza a −14 LUFS (pico real −1.5 dB) para que el volumen sea parejo de principio a fin, sin subidas bruscas.
 - Aplica al video largo y a los shorts.
+- **Excepción en el 5.º video (30 nov 2026):** el creador pidió música de fondo y efectos de sonido, todo de Epidemic Sound, en el video largo y en los shorts.
+  - Los efectos **nunca superan el volumen de la voz**: quedan al menos 5 dB por debajo de la voz normal, y `scripts/dedicas/sonido.py` lo revisa.
+  - La música baja sola cuando habla la voz.
+  - Si el creador decide usarlo en todos los videos, esta sección se actualiza.
 
 ## 3. Imágenes: no generar con ElevenLabs
 - **No usar ElevenLabs para generar imágenes** (gasta muchos créditos). ElevenLabs se sigue usando **solo para la voz**.

@@ -1,5 +1,7 @@
 # Efectos de sonido · ¿A qué te dedicas? (versión collage)
 
+> **Actualización (30 nov): ya están integrados** en el video largo y en los 3 shorts, con música de fondo; no tienes que descargarlos. Esta lista queda como referencia de qué suena en cada momento. El detalle de la mezcla está en `video/PENDIENTES.md`.
+
 Lista de efectos de **Epidemic Sound** para el video largo (6:43), con el momento exacto en que entra cada uno.
 
 **Cómo usarla:**
