@@ -1,5 +1,28 @@
 # Pendientes · ¿A qué te dedicas? (Fase 2)
 
+## Música y efectos de sonido (30 nov)
+
+El video largo y los 3 shorts ya llevan **música de fondo y efectos de sonido**, todo de Epidemic Sound.
+- **Música:** una pista por capítulo, con fundidos suaves entre ellas. Baja sola cada vez que habla la voz.
+
+  | Tramo | Pista | Por qué |
+  |---|---|---|
+  | 0:00 – 1:37 | «Breaking the Safe» (Christoffer Moe Ditlevsen) | Curiosa y juguetona, para la fiesta y los engreídos |
+  | 1:37 – 2:26 | «Längtan» (William Claeson) | Piano cálido, para el Ferrari y el cariño |
+  | 2:26 – 3:24 | «The King of Thieves» (Christoffer Moe Ditlevsen) | Pícara, para la ironía de «puedes ser lo que quieras» |
+  | 3:24 – 4:53 | «Fragment» (Lennon Hutton) | Pulso tenso, para la trampa de la meritocracia |
+  | 4:53 – 6:43 | «Best Kept Secrets» (Rue Rosa) | Cálida y esperanzadora, para las 3 salidas y el cierre |
+
+- **Shorts:** el 1 con «Breaking the Safe», el 2 con «Längtan» y el 3 con «Fragment».
+- **Efectos:** 180 en el largo (26, 21 y 18 en los shorts), colocados en el momento exacto de cada elemento:
+  - sellos de goma, transiciones de papel, swish, página y flash;
+  - pops de emojis y signos de interrogación, marcador en los tachones, palomitas y X;
+  - brillos y corazones, golpes graves solo en los titulares fuertes, el tic-tac del cronómetro, el auto que pasa, la puerta y los dados;
+  - ambientes suaves: la fiesta al inicio y al final, el proyector y un fondo en las escenas del espacio.
+- **Los efectos nunca pasan a la voz:** el más fuerte queda unos 5.4 dB por debajo de la voz normal. Lo revisa automáticamente `scripts/dedicas/sonido.py`.
+- **Volumen final:** −14.6 LUFS en el largo, con picos de −3.7 dB; entre −14.5 y −14.6 LUFS en los shorts.
+- **Alta calidad en Drive:** el archivo de Drive todavía tiene la versión sin música. Para reemplazarlo necesito una clave nueva de Google Drive; la de ayer ya caducó.
+
 ## Cambios de tu revisión del collage (29 nov)
 
 Apliqué tus 28 observaciones. El video sigue durando 6:43.
