@@ -189,6 +189,9 @@ def build_sfx(plan, total, voz_path, out_path, ambientes=(), extra=()):
         gain = np.interp(np.arange(len(buf)), np.arange(len(g)) * hop, g).astype(np.float32)
         if recort is None: recort = (gain < 0.98).mean() * 100
         buf *= gain[:, None]
+    # tope suave para los golpes muy rápidos (pops, sellos): que no pasen de la mitad del pico de la voz
+    c = float(np.abs(voz).max()) * 0.5
+    buf = (np.tanh(buf / c) * c).astype(np.float32)
     se2 = np.sqrt(mavg((buf ** 2).mean(1), W))
     write(out_path, buf)
     peor = todb(se2.max()) - todb(nivel_voz)
