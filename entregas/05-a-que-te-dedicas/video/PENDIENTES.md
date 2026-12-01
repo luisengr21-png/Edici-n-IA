@@ -1,5 +1,15 @@
 # Pendientes · ¿A qué te dedicas? (Fase 2)
 
+## Cambios de tu revisión del sonido (1 dic)
+
+- **Voz:** +8 dB por encima de la música y los efectos, en el largo y en los shorts. Ahora los efectos quedan unos 13 dB por debajo de la voz.
+- **Fiesta** (inicio y final del largo, inicio del short 1): −6 dB.
+- **Proyector** (1:03 y la tira de película del 6:09): −4 dB.
+- **Brillo** (el de «TU MAMÁ», los ✨, los corazones y el sol): −6.5 dB, en todas las veces que se usa, también en los shorts.
+- **Efectos del post-it** (papel, marcador y palomitas): −5 dB, en todas las veces que se usan, también en los shorts.
+- **Short 3 (0:13):** la diosa Fortuna ya no se encima sobre el desafortunado. Ahora ella va arriba y él abajo.
+- **Volumen final:** −14.5 LUFS en el largo, con picos de −3.3 dB; entre −14.4 y −14.5 LUFS en los shorts.
+
 ## Música y efectos de sonido (30 nov)
 
 El video largo y los 3 shorts ya llevan **música de fondo y efectos de sonido**, todo de Epidemic Sound.
