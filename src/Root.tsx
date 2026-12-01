@@ -35,6 +35,8 @@ import dedicasShorts from './dedicas/shorts.json';
 import {DedicasMiniShort} from './dedicas/MiniShorts';
 import {PruebaCollage} from './estilo/PruebaCollage';
 import {DedicasCollage, dedicasCollagePlan} from './collage/Dedicas';
+import {SubempleoCollage, subempleoCollagePlan} from './collage/Subempleo';
+import {SubempleoCollageMini, SubempleoCollageShort, subempleoCollageShorts} from './collage/SubempleoShorts';
 import {DedicasCollageMini, DedicasCollageShort, dedicasCollageShorts} from './collage/DedicasShorts';
 import {Thumb2 as BurnoutThumb2, Thumb3Opt as BurnoutThumb3Opt} from './burnout/Thumbs2';
 
@@ -134,6 +136,13 @@ export const Root: React.FC = () => (
     {[1, 2, 3].map((n) => (
       <Composition key={`dm${n}`} id={`AQueTeDedicasMiniaturaShort${n}`} component={DedicasMiniShort} defaultProps={{n}} durationInFrames={1} fps={30} width={1080} height={1920} />
     ))}
+    {subempleoCollageShorts.map((s) => (
+      <Composition key={`sc${s.id}`} id={`ElSubempleoCollage${s.id}`} component={SubempleoCollageShort} defaultProps={{id: s.id}} durationInFrames={Math.round(s.duration * 30)} fps={30} width={1080} height={1920} />
+    ))}
+    {[1, 2, 3].map((n) => (
+      <Composition key={`scm${n}`} id={`ElSubempleoCollageMiniaturaShort${n}`} component={SubempleoCollageMini} defaultProps={{n}} durationInFrames={1} fps={30} width={1080} height={1920} />
+    ))}
+    <Composition id="ElSubempleoCollage" component={SubempleoCollage} durationInFrames={Math.max(1, Math.round(subempleoCollagePlan.duration * 30))} fps={30} width={1920} height={1080} />
     <Composition id="AQueTeDedicasCollage" component={DedicasCollage} durationInFrames={Math.round(dedicasCollagePlan.duration * 30)} fps={30} width={1920} height={1080} />
     {[1, 2, 3].map((n) => (
       <Composition key={`dcm${n}`} id={`AQueTeDedicasCollageMiniaturaShort${n}`} component={DedicasCollageMini} defaultProps={{n}} durationInFrames={1} fps={30} width={1080} height={1920} />

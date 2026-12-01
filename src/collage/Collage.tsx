@@ -122,8 +122,8 @@ const Card: React.FC<{e: El; t: number}> = ({e, t}) => {
   const fl = Math.sin((t - e.at) * 0.8 + e.x) * 5;
   const w = e.w ?? 900, h = e.h ?? 520;
   return (
-    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, opacity: o, transform: `translate(${lerp(dx, 0, p)}px, ${lerp(dy, 0, p) + fl + (1 - o) * 60}px) rotate(${(e.rot ?? 0) + (1 - p) * 10}deg) scale(${0.92 + 0.08 * o})`, background: '#fff', padding: 14, borderRadius: 24, boxShadow: '0 30px 50px rgba(0,0,0,0.45)'}}>
-      <div style={{width: '100%', height: '100%', borderRadius: 14, overflow: 'hidden', position: 'relative'}}>
+    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, opacity: o, transform: `translate(${lerp(dx, 0, p)}px, ${lerp(dy, 0, p) + fl + (1 - o) * 60}px) rotate(${(e.rot ?? 0) + (1 - p) * 10}deg) scale(${0.92 + 0.08 * o})`, background: '#fff', padding: 14, borderRadius: e.round ? '50%' : 24, boxShadow: '0 30px 50px rgba(0,0,0,0.45)'}}>
+      <div style={{width: '100%', height: '100%', borderRadius: e.round ? '50%' : 14, overflow: 'hidden', position: 'relative'}}>
         <AbsoluteFill style={{transform: `scale(${1.04 + 0.04 * clamp((t - e.at) / 8)})`}}><Media src={e.src} video={e.video} off={e.off} pos={e.pos} /></AbsoluteFill>
       </div>
     </div>
@@ -358,6 +358,14 @@ const Doodle: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => 
     case 'velocidad': g = (<g>{[0, 1, 2, 3].map((k) => <line key={k} x1={-120} y1={-60 + k * 40} x2={60 - k * 20} y2={-60 + k * 40} stroke={ink} strokeWidth="8" strokeLinecap="round" />)}</g>); break;
     case 'igual': g = (<g><line x1="-60" y1="-20" x2="60" y2="-20" stroke={ink} strokeWidth="14" strokeLinecap="round" /><line x1="-60" y1="20" x2="60" y2="20" stroke={ink} strokeWidth="14" strokeLinecap="round" /></g>); break;
     case 'escalera': g = (<g><line x1="-60" y1="-140" x2="-60" y2="140" stroke={ink} strokeWidth="9" /><line x1="60" y1="-140" x2="60" y2="140" stroke={ink} strokeWidth="9" />{[0, 1, 2, 3, 4].map((k) => <line key={k} x1="-60" y1={-110 + k * 55} x2="60" y2={-110 + k * 55} stroke={ink} strokeWidth="9" />)}</g>); break;
+    case 'medidor': {
+      // medidor con aguja que sube despacio (de la zona verde a la roja)
+      const ang = -80 + clamp((t - e.at - 0.4) / (e.run ?? 4)) * (e.to ?? 120);
+      g = (<g><path d="M -120 40 A 120 120 0 0 1 120 40" fill="none" stroke={ink} strokeWidth="10" strokeLinecap="round" />
+        <path d="M -104 -10 A 112 112 0 0 1 -40 -96" fill="none" stroke={C.green} strokeWidth="16" /><path d="M -30 -100 A 112 112 0 0 1 40 -98" fill="none" stroke={C.yellow} strokeWidth="16" /><path d="M 50 -94 A 112 112 0 0 1 106 -8" fill="none" stroke={C.red} strokeWidth="16" />
+        <line x1="0" y1="40" x2={95 * Math.sin((ang * Math.PI) / 180)} y2={40 - 95 * Math.cos((ang * Math.PI) / 180)} stroke={ink} strokeWidth="9" strokeLinecap="round" /><circle cx="0" cy="40" r="13" fill={ink} /></g>);
+      break;
+    }
     case 'trebol': g = (<g>{[0, 90, 180, 270].map((r) => <circle key={r} cx={0} cy={-38} r="34" fill="#3aa35b" stroke={ink} strokeWidth="5" transform={`rotate(${r})`} />)}<path d="M 0 0 Q 10 60 -10 110" stroke="#3aa35b" strokeWidth="10" fill="none" /></g>); break;
     default: g = null;
   }

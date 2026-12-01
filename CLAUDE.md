@@ -52,8 +52,9 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 - **El video lleva únicamente la narración.** Nada de música, efectos de sonido, ambientes, risers ni firma sonora.
 - La voz se normaliza a −14 LUFS (pico real −1.5 dB) para que el volumen sea parejo de principio a fin, sin subidas bruscas.
 - Aplica al video largo y a los shorts.
-- **Excepción en el 5.º video (30 nov 2026):** el creador pidió música de fondo y efectos de sonido, todo de Epidemic Sound, en el video largo y en los shorts.
+- **Excepción en los videos 5 y 6 (30 nov y 1 dic 2026):** el creador pidió música de fondo y efectos de sonido, todo de Epidemic Sound, en el video largo y en los shorts. Con el 6.º decide si se hace así siempre.
   - Los efectos **nunca superan el volumen de la voz**: quedan al menos 5 dB por debajo de la voz normal, y `scripts/dedicas/sonido.py` lo revisa.
+  - Volúmenes que ajustó el creador en el video 5 y se usan igual en el 6: la voz +8 dB sobre la música y los efectos; la fiesta −6 dB; el proyector −4 dB; los brillos −6.5 dB; el papel, el marcador y las palomitas −5 dB.
   - La música baja sola cuando habla la voz.
   - Si el creador decide usarlo en todos los videos, esta sección se actualiza.
 

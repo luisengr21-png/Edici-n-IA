@@ -39,9 +39,14 @@ Y cuéntame en los comentarios: si ese índice existiera, ¿tu trabajo saldría 
 
 #Subempleo #Trabajo #Economia #Desempleo #Proposito
 
-[CAPÍTULOS – se agregan en la Fase 2, con los tiempos reales]
+0:00 El hombre de los volantes
+0:29 El titular que todos celebran
+0:51 Una palabra con otro sentido
+2:10 Lo que esperas en el fondo
+2:35 El truco de los gobiernos
+3:19 El índice que falta
 
-> Narración generada con IA (ElevenLabs). Imágenes y clips: material con licencia del creador.
+> Narración generada con IA (ElevenLabs). Música y efectos de sonido: Epidemic Sound. Imágenes y clips: material con licencia del creador.
 
 ---
 
@@ -53,9 +58,9 @@ Y cuéntame en los comentarios: si ese índice existiera, ¿tu trabajo saldría 
 
 ## Shorts: título y descripción
 
-Listos para copiar al subir cada short. La miniatura de cada uno se entrega en la Fase 2, en `video/`, con el mismo número.
+Listos para copiar al subir cada short. La miniatura de cada uno está en `video/`, con el mismo número (`short_0N_miniatura.jpg`).
 
-### Short 1 · `video/short_01_…mp4`
+### Short 1 · `video/short_01_el-hombre-de-los-volantes.mp4`
 
 **Título**
 ```
@@ -68,7 +73,7 @@ Para las estadísticas es una gran noticia 📈 Pero su trabajo no le mejora la 
 #Subempleo #Trabajo #Economia #Shorts
 ```
 
-### Short 2 · `video/short_02_…mp4`
+### Short 2 · `video/short_02_tu-trabajo-le-sirve.mp4`
 
 **Título**
 ```
@@ -81,7 +86,7 @@ Cigarros, series que no puedes dejar, galletas que tapan las arterias… detrás
 #Trabajo #Proposito #Subempleo #Shorts
 ```
 
-### Short 3 · `video/short_03_…mp4`
+### Short 3 · `video/short_03_el-truco-de-los-gobiernos.mp4`
 
 **Título**
 ```

@@ -90,6 +90,7 @@ def bed(buf, name, t0, t1, gain, fade=0.8, off=0.0):
 # títulos que llevan golpe grave (los más fuertes); los demás llevan un pop suave
 GOLPE = {'ENGREÍDOS', 'MERITOCRACIA', 'LA TRAMPA', '¿DE QUIÉN ES LA CULPA?'}
 TIERNOS = {'UNA FORMA DE AMOR', 'TU MAMÁ'}
+EMO_SFX = {}  # efecto propio para ciertos emojis: emoji → (efecto, dB, duración); lo usa el video 6
 TR = {'slide': ('papel', -19), 'whip': ('swish', -13), 'up': ('papel', -20), 'page': ('pagina', -12), 'zoom': ('swish', -19), 'flash': ('flash', -15)}
 
 
@@ -114,7 +115,8 @@ def eventos(plan, extra=()):
                 elif e['text'] in TIERNOS: p(t, 'brillo', -22.5, 2.5)
                 elif not near_tr: popx(t, -17)
             elif k == 'emo':
-                if e['e'] in ('✨', '⭐'): p(t, 'brillo', -24.5, 2.2)
+                if e['e'] in EMO_SFX: p(t, *EMO_SFX[e['e']])
+                elif e['e'] in ('✨', '⭐'): p(t, 'brillo', -24.5, 2.2)
                 elif e['e'] == '👏': p(t, 'aplausos', -20, 1.6)
                 elif e['e'] == '🔔': p(t, 'campana', -14, 1.8)
                 else: popx(t, -16)
@@ -164,7 +166,7 @@ def build_sfx(plan, total, voz_path, out_path, ambientes=(), extra=()):
     for t, name, g, dur in ev:
         if isinstance(name, tuple): c = pop(name[1])
         elif name == 'auto_pasa': c = auto_pasa()
-        elif name in ('proyector', 'reloj', 'aplausos'): c = clip(name, 'amb') * db(8)  # bucles: nivel de golpe suave
+        elif name in ('proyector', 'reloj', 'aplausos', 'sirena'): c = clip(name, 'amb') * db(8)  # bucles: nivel de golpe suave
         else: c = clip(name)
         place(buf, c, t, g + BASE, dur, fin=0.05 if dur else 0.0, fout=0.3 if dur else 0.08)
     for name, t0, t1, g, off in ambientes:

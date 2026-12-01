@@ -92,9 +92,10 @@ def armar(scenes, spec, audio_end, end_screen=12.0, src_bg=None):
 
 
 # ── atajos para describir elementos ──
-def card(src, at=0.1, x=960, y=500, w=1100, h=620, rot=-2, frm='right', out=None, off=0.4, pos=None):
+def card(src, at=0.1, x=960, y=500, w=1100, h=620, rot=-2, frm='right', out=None, off=0.4, pos=None, round=False):
     e = dict(k='card', src=src, video=src.endswith('.mp4'), off=off, at=at, x=x, y=y, w=w, h=h, rot=rot, **{'from': frm})
     if pos: e['pos'] = pos
+    if round: e['round'] = True
     if out is not None: e['out'] = out
     return e
 
@@ -133,6 +134,11 @@ def arrow(at, x1, y1, x2, y2, color='#e63b2e', bend=0.25, out=None):
     d = dict(k='arrow', at=at, x1=x1, y1=y1, x2=x2, y2=y2, color=color, bend=bend)
     if out is not None: d['out'] = out
     return d
+
+def path(at, d, color='#e63b2e', w=9, dur=0.6, out=None):
+    e = dict(k='path', at=at, d=d, color=color, w=w, dur=dur, len=600)
+    if out is not None: e['out'] = out
+    return e
 
 def strike(at, x1, y1, x2, y2, color='#e63b2e', w=10): return dict(k='strike', at=at, x1=x1, y1=y1, x2=x2, y2=y2, color=color, w=w)
 def underline(at, x1, y1, x2, y2, color='#e63b2e', w=8): return dict(k='underline', at=at, x1=x1, y1=y1, x2=x2, y2=y2, color=color, w=w)
