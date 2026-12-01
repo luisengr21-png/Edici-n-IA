@@ -87,7 +87,7 @@ SH = {
        stamp('¿JUSTO?', '@suyo', 790, 650, color=SOFT_RED, rot=8)])),
    ('esa', 'papel crema', dict(els=[
        card(V(59), 0.1, x=CX, y=470, w=900, h=560, rot=2, out='@inglaterra-0.2'), emo('⚖️', '@trampa', 820, 880, 220, out='@inglaterra-0.2'),
-       cut(CO('recorte_mendigo.png'), '@inglaterra', x=360, y=780, h=680), card(FO('diosa_fortuna'), '@desafortunados', x=700, y=360, w=620, h=380, rot=5)])),
+       cut(CO('recorte_mendigo.png'), '@inglaterra', x=330, y=840, h=580), card(FO('diosa_fortuna'), '@desafortunados', x=630, y=320, w=640, h=360, rot=5)])),
    ('hoy', 'pizarrón azul', dict(els=[
        card(FO('perdedores'), 0.1, x=CX, y=470, w=900, h=560, out='@intenta-0.2'), stamp('RECHAZADOS', '@perdedores+0.3', CX, 820, size=96, out='@intenta-0.2'),
        card(V(77), '@intenta', x=CX, y=500, w=900, h=560, rot=3, frm='right'),

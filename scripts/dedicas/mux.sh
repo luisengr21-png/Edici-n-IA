@@ -28,10 +28,11 @@ voz() { # voz <entrada> <duración> <salida.m4a>
 }
 
 # Mezcla de voz + música (baja sola cuando habla la voz) + efectos; después, el mismo −14 LUFS de siempre.
+# La voz va +8 dB sobre la música y los efectos (pedido del creador, 1 dic).
 # Las pistas de música y efectos las arma scripts/dedicas/sonido.py.
 mezcla() { # mezcla <voz.wav> <music.wav> <sfx.wav> <duración> <salida.m4a>
   ffmpeg -y -hide_banner -loglevel error -i "$1" -i "$2" -i "$3" -filter_complex \
-    "[0]aresample=48000,aformat=channel_layouts=stereo,apad,asplit=2[v][k];[1]aresample=48000,aformat=channel_layouts=stereo[m];[m][k]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=600:makeup=1[md];[2]aresample=48000,aformat=channel_layouts=stereo[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=shortest,atrim=0:$4[a]" \
+    "[0]aresample=48000,aformat=channel_layouts=stereo,apad,asplit=2[v0][k];[v0]volume=${VOZ_DB:-8}dB[v];[1]aresample=48000,aformat=channel_layouts=stereo[m];[m][k]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=600:makeup=1[md];[2]aresample=48000,aformat=channel_layouts=stereo[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=shortest,atrim=0:$4[a]" \
     -map "[a]" -c:a pcm_f32le out/dedicas-tmp-mezcla.wav
   voz out/dedicas-tmp-mezcla.wav "$4" "$5"
 }

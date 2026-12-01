@@ -6,6 +6,7 @@ Lee el plan del video (src/collage/dedicas.json) o de los shorts (src/collage/de
                                    palomitas, X, brillos, golpes en los titulares fuertes) y ambientes suaves.
 Regla del creador: los efectos nunca superan el volumen de la voz. Cada ventana de 0.4 s de efectos se limita a
 6 dB por debajo del nivel normal de la voz, y la revisión final lo comprueba.
+Revisión del creador (1 dic): fiesta −6 dB, proyector −4 dB, brillos −6.5 dB, papel/marcador/palomitas −5 dB y la voz +8 dB (en mux.sh).
 Uso: python3 scripts/dedicas/sonido.py [largo|shorts|todo]
 """
 import json, os, subprocess, sys, wave
@@ -89,7 +90,7 @@ def bed(buf, name, t0, t1, gain, fade=0.8, off=0.0):
 # títulos que llevan golpe grave (los más fuertes); los demás llevan un pop suave
 GOLPE = {'ENGREÍDOS', 'MERITOCRACIA', 'LA TRAMPA', '¿DE QUIÉN ES LA CULPA?'}
 TIERNOS = {'UNA FORMA DE AMOR', 'TU MAMÁ'}
-TR = {'slide': ('papel', -14), 'whip': ('swish', -13), 'up': ('papel', -15), 'page': ('pagina', -12), 'zoom': ('swish', -19), 'flash': ('flash', -15)}
+TR = {'slide': ('papel', -19), 'whip': ('swish', -13), 'up': ('papel', -20), 'page': ('pagina', -12), 'zoom': ('swish', -19), 'flash': ('flash', -15)}
 
 
 def eventos(plan, extra=()):
@@ -106,39 +107,39 @@ def eventos(plan, extra=()):
             near_tr = i > 0 and abs(t - s['start']) < 0.35
             if k == 'stamp': p(t, 'sello', -6)
             elif k == 'x': p(t, 'error', -12)
-            elif k in ('strike', 'underline'): p(t, 'marcador', -17)
+            elif k in ('strike', 'underline'): p(t, 'marcador', -22)
             elif k == 'bubble': popx(t, -13)
             elif k == 'title':
                 if e['text'] in GOLPE: p(t, 'golpe', -14, 2.6)
-                elif e['text'] in TIERNOS: p(t, 'brillo', -16, 2.5)
+                elif e['text'] in TIERNOS: p(t, 'brillo', -22.5, 2.5)
                 elif not near_tr: popx(t, -17)
             elif k == 'emo':
-                if e['e'] in ('✨', '⭐'): p(t, 'brillo', -18, 2.2)
+                if e['e'] in ('✨', '⭐'): p(t, 'brillo', -24.5, 2.2)
                 elif e['e'] == '👏': p(t, 'aplausos', -20, 1.6)
                 elif e['e'] == '🔔': p(t, 'campana', -14, 1.8)
                 else: popx(t, -16)
             elif k == 'doodle':
                 nm = e.get('name')
                 if nm == 'pregunta': popx(t, -16)
-                elif nm == 'corazon': p(t, 'brillo', -19, 2.0)
-                elif nm == 'sol': p(t, 'brillo', -19, 2.0)
+                elif nm == 'corazon': p(t, 'brillo', -25.5, 2.0)
+                elif nm == 'sol': p(t, 'brillo', -25.5, 2.0)
                 elif nm == 'cronometro': p(t, 'reloj', -14, min(2.6, e.get('run', 3)))
                 elif nm == 'puerta': p(t, 'puerta', -14, 3.0)
                 elif nm == 'velocidad': p(t - 0.6, 'auto_pasa', -12, 2.2)
                 elif nm == 'casillas':
                     for c in (e.get('checks') or []):
-                        if c is not None and c >= t + 0.05: p(c, 'palomita', -10)
+                        if c is not None and c >= t + 0.05: p(c, 'palomita', -15)
                     if not near_tr: popx(t, -19)
                 elif nm in ('trebol', 'nube', 'igual', 'escalera'): popx(t, -18)
             elif k == 'list':
-                p(t, 'papel', -16)
+                p(t, 'papel', -21)
                 for r in e['rows']:
-                    if 'markAt' in r: p(r['markAt'], 'marcador' if r.get('mark') == 'strike' else 'palomita', -15 if r.get('mark') == 'strike' else -10)
-            elif k in ('card', 'cut', 'tu') and not near_tr: p(t, 'papel', -20)
+                    if 'markAt' in r: p(r['markAt'], 'marcador' if r.get('mark') == 'strike' else 'palomita', -20 if r.get('mark') == 'strike' else -15)
+            elif k in ('card', 'cut', 'tu') and not near_tr: p(t, 'papel', -25)
             elif k == 'shade': p(t, 'golpe', -20, 2.5)
-            elif k == 'film': p(t, 'proyector', -18, max(1.0, s['end'] - t))
-            elif k == 'colorchart': p(t, 'marcador', -18)
-            elif k == 'marker' and not near_tr: p(t, 'marcador', -20)
+            elif k == 'film': p(t, 'proyector', -22, max(1.0, s['end'] - t))
+            elif k == 'colorchart': p(t, 'marcador', -23)
+            elif k == 'marker' and not near_tr: p(t, 'marcador', -25)
     ev += list(extra)
     ev.sort(key=lambda x: x[0])
     # no amontonar: si dos golpes cortos caen a menos de 0.12 s, se queda el primero
@@ -229,7 +230,7 @@ if __name__ == '__main__':
         voz = os.path.join(AUD, 'largo_narracion_completa.wav')
         T = plan['duration']
         esp = [(s['start'], s['end']) for s in plan['scenes'] if s['bg']['type'] == 'espacio']
-        amb = [('fiesta', 0.0, 8.9, -12, 3.0), ('fiesta', 359.4, 372.6, -17, 20.0), ('proyector', 62.7, 66.6, -14, 0.0)]
+        amb = [('fiesta', 0.0, 8.9, -18, 3.0), ('fiesta', 359.4, 372.6, -23, 20.0), ('proyector', 62.7, 66.6, -18, 0.0)]
         amb += [('espacio', a, b + 0.4, -14, (a * 7) % 30) for a, b in esp]
         extra = [(300.73 + 0.2, 'dados', -14, None)]
         print('largo')
@@ -244,5 +245,5 @@ if __name__ == '__main__':
             build_music([(0.0, nm, off)], T, voz, os.path.join(OUT, f'dedicas-cshort{n}-music.wav'), tail=1.5)
             esp = [(s['start'], s['end']) for s in sh['scenes'] if s['bg']['type'] == 'espacio']
             amb = [('espacio', a, b + 0.3, -14, 5.0) for a, b in esp]
-            if n == '1': amb.append(('fiesta', 0.0, 5.0, -16, 3.0))
+            if n == '1': amb.append(('fiesta', 0.0, 5.0, -22, 3.0))
             build_sfx(sh, T, voz, os.path.join(OUT, f'dedicas-cshort{n}-sfx.wav'), amb)
