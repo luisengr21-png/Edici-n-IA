@@ -31,7 +31,7 @@ El video largo y los 3 shorts ya llevan **música de fondo y efectos de sonido**
   - ambientes suaves: la fiesta al inicio y al final, el proyector y un fondo en las escenas del espacio.
 - **Los efectos nunca pasan a la voz:** el más fuerte queda unos 5.4 dB por debajo de la voz normal. Lo revisa automáticamente `scripts/dedicas/sonido.py`.
 - **Volumen final:** −14.6 LUFS en el largo, con picos de −3.7 dB; entre −14.5 y −14.6 LUFS en los shorts.
-- **Alta calidad en Drive:** el archivo de Drive todavía tiene la versión sin música. Para reemplazarlo necesito una clave nueva de Google Drive; la de ayer ya caducó.
+- **Alta calidad en Drive** (139 MB, ya con música, efectos y los volúmenes de tu revisión del 1 dic), con el mismo enlace: https://drive.google.com/file/d/1ZNgQRn3AK11Oz4AP_Jm-7AaW1BYsmHwO/view
 
 ## Cambios de tu revisión del collage (29 nov)
 
