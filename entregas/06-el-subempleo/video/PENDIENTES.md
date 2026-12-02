@@ -1,5 +1,19 @@
 # Pendientes · Tienes trabajo… pero estás subempleado (Fase 2)
 
+## Cambios de tu revisión (2 dic)
+
+1. **0:41:** se quitó la pintura de la tormenta. Ahora va sobre pizarrón, con el podio de micrófonos y una nube con rayo dibujada; en «más oscuro» entra una sombra que oscurece la escena.
+2. **1:04:** la flecha ya no toca «Tiene trabajo…», y «…pero no ayuda a nadie» quedó centrado en el espacio libre, lejos de la laptop.
+3. **1:41:** el sello «SUBEMPLEADO» va a un lado del personaje, sin encimarse.
+4. **2:39:** se quitó la máquina antigua. Van una gráfica que baja 📉 en «bajar el desempleo» y un carrito de compras 🛒 en «la demanda». También en el short 3.
+5. **3:26:** el medidor se dibujó otra vez: la parte de color queda alineada dentro del contorno.
+6. **0:00:** «11:00 a.m.» y su flecha van en ámbar.
+7. **0:03:** el sol se movió a un lado del video. En el short 1 también tapaba la tarjeta y se movió.
+8. **0:06:** el fondo ahora es la avenida de Las Vegas desenfocada, para que resalten el hombre, los volantes y los textos.
+9. **0:28:** «¿A ti?» y su flecha quedaron más al centro.
+
+- **Volumen:** −14.4 LUFS en el largo, con picos de −3.5 dB; entre −14.1 y −14.4 en los shorts.
+
 ## Entregado (1 dic)
 
 | Archivo | Formato | Duración |
