@@ -19,16 +19,16 @@ CREAM = '#f3ead8'; INK = '#1d1b22'; RED = '#e63b2e'; AMB = '#FFB547'; SOFT_RED =
 
 # escenas que se parten: n → (palabra donde empieza la segunda parte, fondo de la segunda parte)
 PARTIR = {14: ('él', 'papel arrugado'), 17: ('anuncios', 'papel oscuro'), 25: ('por', 'pizarrón azul')}
-FONDO = {13: 'papel oscuro', 26: 'rayado', 33: 'pizarrón azul'}
+FONDO = {2: 'desenfocado', 8: 'pizarrón azul', 13: 'papel oscuro', 26: 'rayado', 33: 'pizarrón azul'}  # 2 y 8: revisión del creador (2 dic)
 
 S = {
  # ── SECCIÓN 0 · El hombre de los volantes ──
- 1: dict(els=[card(V('001'), 0.05, x=1020, y=560, w=1180, h=680, rot=-3, frm='left'), hand('11:00 a.m.', 0.35, 300, 210, 110, color=CREAM, rot=-6),
-              arrow(1.0, 330, 290, 520, 420, color=CREAM), doodle('sol', '@calor-0.1', 1600, 210, 260),
+ 1: dict(els=[card(V('001'), 0.05, x=1000, y=580, w=1160, h=660, rot=-3, frm='left'), hand('11:00 a.m.', 0.35, 280, 200, 110, color=AMB, rot=-6),
+              arrow(1.0, 300, 280, 440, 400, color=AMB), doodle('sol', '@calor-0.1', 1800, 170, 220),
               *[path(f'@derrite+{0.18 * k:.2f}', f'M {720 + k * 230} 960 q 25 -35 0 -70 q -25 -35 0 -70 q 25 -35 0 -70', w=9) for k in range(3)]]),
- 2: dict(els=[cut(VOL, 0.15, x=520, y=600, h=800), emo('📄', '@volantes', 900, 520, 120, rot=-20), emo('📄', '@volantes+0.3', 1050, 360, 100, rot=15),
-              emo('📄', '@volantes+0.6', 1180, 700, 110, rot=-35), bubble('¡Pásele!', '@pásele', 1350, 180, 96),
-              emo('❄️', '@aire', 1180, 520, 170), hand('Aire acondicionado', '@aire+0.1', 1180, 700, 70, rot=-4),
+ 2: dict(bg_src=V('001'), els=[cut(VOL, 0.15, x=520, y=600, h=800), emo('📄', '@volantes', 900, 520, 120, rot=-20), emo('📄', '@volantes+0.3', 1050, 360, 100, rot=15),
+              emo('📄', '@volantes+0.6', 880, 820, 110, rot=-35), bubble('¡Pásele!', '@pásele', 1350, 180, 96),
+              emo('❄️', '@aire', 1180, 520, 170), hand('Aire acondicionado', '@aire+0.1', 1180, 700, 70, color=CREAM, rot=-4),
               emo('🎰', '@tragamonedas-0.4', 1660, 500, 190, rot=8), arrow('@tragamonedas-0.2', 1470, 860, 1640, 660), hand('…y tragamonedas', '@tragamonedas', 1400, 920, 64, color=RED, rot=3)]),
  3: dict(els=[hand('Desempleo', 0.1, 420, 210, 96, color=CREAM, rot=-4),
               chart(0.3, [[330, 330], [560, 380], [790, 360], [1020, 520], [1250, 560], [1480, 760], [1650, 800]], color='#ffffff', dur=1.6),
@@ -38,22 +38,22 @@ S = {
                           x=900, y=540, w=900, title='LISTA DE DESEMPLEADOS', rot=-2)),
               marker('¡Ya no!', '@ya+0.5', 1600, 560, 92, rot=-10)]),
  5: dict(cam=0.12, els=[cut(VOL, 0.2, x=960, y=640, h=620), hand('Algo que ningún gobierno mide…', '@algo', 960, 170, 88, color=CREAM),
-              underline('@mide', 560, 240, 1360, 252), arrow('@también', 1330, 860, 1700, 640, color=SOFT_RED), marker('¿A ti?', '@ti', 1600, 960, 120, color=SOFT_RED, rot=-8)]),
+              underline('@mide', 560, 240, 1360, 252), arrow('@también', 1260, 560, 1390, 760, color=SOFT_RED, bend=-0.3), marker('¿A ti?', '@ti', 1460, 860, 130, color=SOFT_RED, rot=-8)]),
  # ── SECCIÓN 1 · El titular que todos celebran ──
  6: dict(els=[title('BAJÓ EL DESEMPLEO', '@bajó', acc='DESEMPLEO', y=170, size=124), cut(CO('ilustracion_006.png'), '@desempleo', x=640, y=650, h=640),
               hand('…aunque sea poquito', '@poquito-0.3', 1380, 520, 76), emo('🎉', '@fiesta', 1420, 800, 200), emo('🎊', '@fiesta+0.25', 1720, 640, 150)]),
  7: dict(els=[card(V('007'), 0.1, x=760, y=460, w=980, h=560, rot=-3), hand('+ Producción', '@produciendo', 420, 900, 84, color=CREAM, rot=-3),
               card(FO('007'), '@dinero-0.6', x=1330, y=650, w=800, h=520, rot=4, frm='bottom'), hand('+ Dinero', '@bolsillos', 1500, 220, 84, color=CREAM, rot=3)]),
- 8: dict(bg_src=CO('pintura_008.jpg'), els=[emo('🤔', '@potencial', 1620, 300, 150), cut(CO('recorte_008.png'), '@panorama', x=960, y=860, h=330),
-              hand('Más oscuro de lo que nos cuentan', '@oscuro', 960, 180, 76, box=CREAM, color=INK, rot=-2), underline('@cuentan', 500, 250, 1420, 258)]),
+ 8: dict(els=[emo('🤔', '@potencial', 1620, 300, 150), doodle('nube', '@complica', 420, 360, 380), cut(CO('recorte_008.png'), '@panorama', x=960, y=820, h=360),
+              shade('@oscuro', cover=45, dur=1.4), hand('Más oscuro de lo que nos cuentan', '@oscuro', 960, 180, 76, box=CREAM, color=INK, rot=-2), underline('@cuentan', 500, 250, 1420, 258)]),
  # ── SECCIÓN 2 · Una palabra con otro sentido ──
  9: dict(els=[cut(CO('recorte_009.png'), 0.15, x=620, y=560, h=700), hand('Desempleo = sin trabajo', '@fácil', 1320, 500, 86, rot=-3)]),
  10: dict(els=[title('SUBEMPLEO', '@subempleo', acc='SUBEMPLEO', y=170, size=150), cut(CO('recorte_010.png'), 0.1, x=520, y=650, h=440),
                hand('Menos horas de las que quieres', '@vamos-0.6', 1330, 450, 56), strike('@sentido', 880, 460, 1780, 452),
                marker('Un trabajo que no le sirve a nadie', '@nuevo+0.1', 1330, 760, 64, w=760, rot=-3)]),
- 11: dict(els=[cut(CO('recorte_011.png'), 0.1, x=720, y=600, h=520), hand('Tiene trabajo…', '@tener', 1450, 300, 80, color=CREAM, rot=-3),
-               arrow('@tener+0.2', 1260, 330, 1000, 430, color=CREAM), hand('…pero no ayuda a nadie', '@pero', 1450, 820, 80, color=CREAM, rot=2),
-               arrow('@pero+0.2', 1200, 800, 1000, 720)]),
+ 11: dict(els=[cut(CO('recorte_011.png'), 0.1, x=560, y=600, h=520), hand('Tiene trabajo…', '@tener', 1440, 300, 80, color=CREAM, rot=-3),
+               arrow('@tener+0.2', 1130, 340, 900, 440, color=CREAM), hand('…pero no ayuda a nadie', '@pero', 1420, 840, 64, color=CREAM, rot=2),
+               arrow('@pero+0.2', 1040, 800, 900, 720)]),
  12: dict(bg_src=V('012'), els=[card(V('012'), 0.1, x=960, y=520, w=1100, h=620, rot=-2), doodle('corazon', '@despierta', 1600, 230, 200, out='@satisfecha'),
                emo('⭐', '@deseos', 320, 300, 130, out='@satisfecha'), emo('✨', '@nunca', 1660, 840, 130, out='@satisfecha'), doodle('nube', '@satisfecha', 320, 860, 300)]),
  13: dict(els=[card(CO('pintura_013.jpg'), 0.1, x=960, y=540, w=560, h=700, rot=-2, frm='top'), emo('🚗', '@coche', 400, 380, 150),
@@ -64,8 +64,8 @@ S = {
                emo('❄️', '@aire', 1720, 260, 130), arrow('@meterse', 560, 470, 1420, 520, bend=-0.25)]),
  '14b': dict(els=[cut(VOL, 0.1, x=700, y=600, h=680), emo('💵', '@pagan', 1260, 330, 170), emo('💵', '@pagan+0.2', 1420, 420, 140, rot=12),
                   stamp('EMPLEADO', '@técnicamente+0.3', 1320, 700, color=AMB, rot=-8, size=110)]),
- 15: dict(els=[cut(VOL, 0.05, x=760, y=560, h=660), stamp('SUBEMPLEADO', '@subempleado', 1120, 560, color=RED, rot=-14, size=130),
-               cut(CO('recorte_015.png'), '@dramáticamente', x=1500, y=760, h=420)]),
+ 15: dict(els=[cut(VOL, 0.05, x=520, y=560, h=660), stamp('SUBEMPLEADO', '@subempleado', 1340, 380, color=RED, rot=-10, size=120),
+               cut(CO('recorte_015.png'), '@dramáticamente', x=1380, y=780, h=420)]),
  16: dict(els=[cut(CO('ilustracion_016.png'), '@trabajo', x=760, y=680, h=480), cut(VOL, '@genera', x=760, y=330, h=330),
                hand('Dinero: ✓', '@dinero', 1450, 330, 86, color=CREAM), marker('Bienestar: 0', '@bienestar', 1450, 640, 90, color=SOFT_RED),
                circle('@nadie', 1450, 640, 280, 95, color=SOFT_RED)]),
@@ -92,7 +92,7 @@ S = {
                marker('¿Para qué sirvió?', '@sirvió', 820, 960, 96, color=SOFT_RED, rot=-3)]),
  # ── SECCIÓN 4 · El truco de los gobiernos ──
  23: dict(bg_src=CO('pintura_023.jpg'), els=[hand('En su idioma…', '@idioma', 420, 180, 80, box=CREAM, color=INK, rot=-4),
-               cut(CO('recorte_023.png'), '@llaman', x=960, y=560, h=560), title('«ESTIMULAR LA DEMANDA»', '@estimular', acc='DEMANDA', y=950, size=96)]),
+               emo('📉', '@desempleo', 760, 520, 260, rot=-6), emo('🛒', '@demanda-0.6', 1220, 540, 260, rot=6), title('«ESTIMULAR LA DEMANDA»', '@estimular', acc='DEMANDA', y=950, size=96)]),
  24: dict(els=[card(V('024'), 0.1, x=680, y=460, w=900, h=540, rot=-3), cut(CO('recorte_024_a.png'), '@compre', x=1460, y=330, h=300, rot=5),
                hand('+ Compras', '@compre+0.2', 1460, 540, 76, rot=-3), cut(CO('recorte_024_b.png'), '@contraten', x=1640, y=780, h=420),
                hand('+ Empleos', '@contraten+0.2', 1200, 900, 76, rot=2), emo('✅', '@funciona', 300, 880, 150)]),

@@ -30,8 +30,8 @@ SH = {
  1: dict(nombre='short_01_el-hombre-de-los-volantes', escenas=[
    ('este', 'papel oscuro', dict(els=[hook('¿EMPLEADO?', 'EMPLEADO', '@aún-0.3'), cut(VOL, 0.15, x=CX, y=680, h=820),
        emo('📄', '@trabajo', 860, 480, 110, rot=-20), emo('📄', '@trabajo+0.3', 900, 700, 100, rot=18), emo('🎰', '@mal-0.3', 230, 420, 150, rot=-8)])),
-   ('reparte', 'desenfocado', dict(bg_src=V('001'), els=[card(V('001'), 0.1, x=CX, y=430, w=920, h=560, rot=-3),
-       doodle('sol', '@sol', 880, 200, 200), cut(CO('recorte_014_b.png'), '@casino', x=330, y=880, h=300, rot=-4),
+   ('reparte', 'desenfocado', dict(bg_src=V('001'), els=[card(V('001'), 0.1, x=CX, y=480, w=920, h=560, rot=-3),
+       doodle('sol', '@sol', 960, 105, 180), cut(CO('recorte_014_b.png'), '@casino', x=330, y=880, h=300, rot=-4),
        emo('❄️', '@aire', 760, 820, 150), cut(CO('recorte_025_a.png'), '@acondicionado', x=820, y=1010, h=200, rot=6)])),
    ('para#2', 'pizarrón azul', dict(els=[chart(0.2, [[160, 360], [330, 420], [500, 400], [660, 600], [820, 640], [940, 860]], color='#ffffff', dur=1.6),
        stamp('¡HURRA!', '@gran+0.3', CX, 1020, color=AMB, rot=-6, size=96), cut(VOL, '@estadísticas', x=900, y=640, h=300)])),
@@ -54,7 +54,7 @@ SH = {
  ]),
  3: dict(nombre='short_03_el-truco-de-los-gobiernos', escenas=[
    ('sabes', 'papel oscuro', dict(els=[hook('¿BUENA O MALA?', 'MALA', '@gobiernos+0.8'), card(CO('pintura_023.jpg'), 0.1, x=CX, y=560, w=960, h=620, rot=-2),
-       cut(CO('recorte_023.png'), '@gobiernos', x=CX, y=820, h=480)])),
+       emo('📉', '@desempleo', 300, 900, 220, rot=-6), emo('🛒', '@gobiernos+0.2', 800, 920, 220, rot=6)])),
    ('haciendo', 'rayado', dict(els=[card(V('024'), 0.1, x=CX, y=460, w=920, h=560, rot=-3), cut(CO('recorte_024_a.png'), '@compres', x=800, y=900, h=300, rot=6),
        emo('📈', '@demanda', 230, 880, 150), emo('✅', '@funciona', 860, 230, 150)])),
    ('el#2', 'cuadriculado', dict(els=[emo('⚖️', 0.15, CX, 800, 380), cut(CO('recorte_025_a.png'), '@tragamonedas', x=270, y=430, h=230, rot=-6),

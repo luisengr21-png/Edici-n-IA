@@ -362,7 +362,7 @@ const Doodle: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => 
       // medidor con aguja que sube despacio (de la zona verde a la roja)
       const ang = -80 + clamp((t - e.at - 0.4) / (e.run ?? 4)) * (e.to ?? 120);
       g = (<g><path d="M -120 40 A 120 120 0 0 1 120 40" fill="none" stroke={ink} strokeWidth="10" strokeLinecap="round" />
-        <path d="M -104 -10 A 112 112 0 0 1 -40 -96" fill="none" stroke={C.green} strokeWidth="16" /><path d="M -30 -100 A 112 112 0 0 1 40 -98" fill="none" stroke={C.yellow} strokeWidth="16" /><path d="M 50 -94 A 112 112 0 0 1 106 -8" fill="none" stroke={C.red} strokeWidth="16" />
+        <path d="M -100 40 A 100 100 0 0 1 -50 -46.6" fill="none" stroke={C.green} strokeWidth="16" /><path d="M -50 -46.6 A 100 100 0 0 1 50 -46.6" fill="none" stroke={C.yellow} strokeWidth="16" /><path d="M 50 -46.6 A 100 100 0 0 1 100 40" fill="none" stroke={C.red} strokeWidth="16" />
         <line x1="0" y1="40" x2={95 * Math.sin((ang * Math.PI) / 180)} y2={40 - 95 * Math.cos((ang * Math.PI) / 180)} stroke={ink} strokeWidth="9" strokeLinecap="round" /><circle cx="0" cy="40" r="13" fill={ink} /></g>);
       break;
     }
