@@ -25,10 +25,10 @@ Personas y objetos recortados. Son la base del estilo: entran como estampas con 
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
-| ☐ | `recorte_002.png` | Estatua clásica de mármol de una mujer, de cuerpo entero, estilo griego | 2, 3, 4 | `classical marble statue woman full body isolated png` |
+| ☐ | `recorte_002.png` | Estatua clásica de mármol de una mujer, de cuerpo entero, estilo griego | 2, 3, 4, 40 | `classical marble statue woman full body isolated png` |
 | ☐ | `recorte_009.png` | Silbato de entrenador metálico con su cordón | 9, 10, 15, 38 | `coach whistle isolated png` |
-| ☐ | `recorte_011_a.png` | Joven jugador de baloncesto sonriente, con el balón bajo el brazo, de cuerpo entero (Luis) | 11, 12, 16 | `young basketball player smiling holding ball isolated png` |
-| ☐ | `recorte_011_b.png` | Joven jugador de baloncesto serio, con los brazos cruzados, de cuerpo entero (Carlos) | 11, 12, 14, 15, 17, 22 | `young basketball player serious arms crossed isolated png` |
+| ☐ | `recorte_011_a.png` | Joven jugador de baloncesto sonriente, con el balón bajo el brazo, de cuerpo entero (Luis) | 11, 12, 16, 41 | `young basketball player smiling holding ball isolated png` |
+| ☐ | `recorte_011_b.png` | Joven jugador de baloncesto serio, con los brazos cruzados, de cuerpo entero (Carlos) | 11, 12, 14, 15, 17, 22, 41 | `young basketball player serious arms crossed isolated png` |
 | ☐ | `recorte_024.png` | Rata blanca de laboratorio, de cuerpo entero, de lado | 24, 25, 26, 27 | `white lab rat isolated png` |
 | ☐ | `recorte_028.png` | Maestra de primaria con lentes, estilo años sesenta, de cuerpo entero | 28, 30, 33 | `vintage 1960s teacher woman glasses isolated png` |
 | ☐ | `recorte_029.png` | Hoja de examen escolar antigua con un lápiz encima | 29 | `old school test paper pencil isolated png` |
@@ -70,7 +70,7 @@ Solo para momentos humanos. También van dentro de tarjetas.
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
-| ☐ | `escena_010.mp4` | Cancha de baloncesto techada con jugadores entrenando, de lejos | 10, 21 | `basketball practice indoor court team` |
+| ☐ | `escena_010.mp4` | Cancha de baloncesto techada con jugadores entrenando, de lejos | 10, 21, 43 | `basketball practice indoor court team` |
 | ☐ | `escena_013.mp4` | Entrenador explicándole una jugada a un jugador joven en la cancha | 13 | `basketball coach explaining to player court` |
 | ☐ | `escena_018.mp4` | Jugador joven entrenando con ganas y encestando, contento | 18 | `young basketball player shooting hoop happy training` |
 | ☐ | `escena_019.mp4` | Jugador sentado solo en la banca, desanimado, con la cabeza baja | 19 | `sad basketball player sitting bench alone` |

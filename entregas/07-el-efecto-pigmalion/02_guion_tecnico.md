@@ -1,6 +1,6 @@
 # El efecto Pigmalión — Guion técnico de edición (estilo collage)
 
-**Formato:** 1920×1080 · 30 fps · **41 escenas** · narración estimada **6:28** (más 10–15 s de pantalla final)
+**Formato:** 1920×1080 · 30 fps · **43 escenas** · narración estimada **6:50** (más 10–15 s de pantalla final)
 **Tiempos:** aproximados (todavía no se graba la voz); se ajustan solos con la voz real, sin cambiar los nombres de los archivos.
 **Audio:** voz en off, música de fondo y efectos de sonido de Epidemic Sound (regla del canal); los efectos nunca superan la voz.
 **Estilo:** collage (ver CLAUDE.md, «Estilo de edición collage»). Cada escena se arma por capas sobre su fondo; dentro de ella cambia algo cada 2 a 4 s. El fondo nunca se repite en dos escenas seguidas.
@@ -85,5 +85,7 @@
 | 37 | 5:43–5:48 | «Puedes buscar a la gente que espera algo bueno de ti.» | desenfocado | Tarjeta con amigos que se apoyan y se abrazan, sobre la misma foto desenfocada. Corazones dibujados. | `foto_037.jpg` | corazones dibujados | — |
 | 38 🪝 | 5:48–5:54 | «Y puedes recordar que tú también eres el entrenador de alguien.» | pizarrón azul | «Tú» con el silbato y la nota con marcador. | `recorte_009.png` | personaje «Tú» como estampa | «tú también eres entrenador» (marcador) |
 | 39 | 5:54–6:03 | «Tu hijo, tu pareja, tu equipo… o ese compañero que te cae un poco mal.» | papel crema | Entran tres tarjetas, una por cosa que se nombra: un papá con su hijo, una pareja y un equipo de trabajo. Al final, un emoji de risa nerviosa. | `foto_039_a.jpg`<br>`foto_039_b.jpg`<br>`foto_039_c.jpg` | emoji de risa nerviosa | — |
-| 40 | 6:03–6:18 | «Así que ahora te pregunto a ti: ¿qué opinas de esta teoría? Y si la …» | rayado | Las dos preguntas aparecen una tras otra, con un signo de interrogación grande dibujado. | — | signo de interrogación dibujado | «¿Qué opinas?» (marcador)<br>«¿Cómo evitarlo?» (marcador) |
-| 41 | 6:18–6:28 | «Te leo en los comentarios. Y si esto te hizo pensar en alguien, suscríbete: aquí …» | papel oscuro | «Tú» escribe en su celular con un globo de comentario. Luego, campana y «suscríbete» con marcador. Pantalla final con el lado derecho libre para YouTube. | — | personaje «Tú» como estampa<br>globo de comentario<br>campana | «suscríbete» (marcador) |
+| 40 🪝 | 6:03–6:16 | «Pigmalión creyó tanto en un pedazo de piedra… que lo volvió persona. Imagínate lo que …» | espacio | Vuelve la estatua entre las estrellas; el brillo la recorre otra vez y aparece un corazón que late. | `recorte_002.png` | brillo que barre la estatua<br>corazón dibujado | «imagínate con alguien vivo» (escrito a mano) |
+| 41 | 6:16–6:32 | «Ahora te toca a ti. ¿Alguna vez alguien te trató como a Luis… o como …» | rayado | Luis y Carlos, uno a cada lado, con un signo de interrogación grande en medio. | `recorte_011_a.png`<br>`recorte_011_b.png` | signo de interrogación dibujado | «¿Luis o Carlos?» (marcador) |
+| 42 | 6:32–6:43 | «Y si conoces a alguien que necesita que alguien crea en él, mándale este video. …» | papel oscuro | Un celular dibujado que «envía» el video con una flecha; luego cae un sello ámbar. | — | emoji de enviar<br>flecha a mano<br>sello de goma | «SU PIGMALIÓN» (sello) |
+| 43 | 6:43–6:50 | «Ah, y suscríbete. Prometo esperar grandes cosas de ti. Y ya viste que eso funciona.» | desenfocado | «Tú» guiña sobre la cancha desenfocada, con una campana y «suscríbete» con marcador. Pantalla final con el lado derecho libre para YouTube. | `escena_010.mp4` | personaje «Tú» como estampa<br>campana | «suscríbete» (marcador)<br>«grandes cosas» (escrito a mano) |

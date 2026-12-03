@@ -5,7 +5,7 @@
 **Personaje en pantalla:** «Tú», con rostro ilustrado y sudadera mostaza (lo dibujo yo). En el ejemplo, «Tú» es el entrenador.
 **Tono:** de amigo a amigo; curioso al principio, con ironía en el ejemplo y cálido al final.
 **Audio:** voz en off, música de fondo y efectos de sonido de Epidemic Sound (regla del canal); los efectos nunca superan la voz.
-**Extensión:** tu guion tenía 627 palabras; este tiene unas 800, dentro de las 350 de más que me diste.
+**Extensión:** tu guion tenía 627 palabras; este tiene unas 845, dentro de las 350 de más que me diste.
 
 > Los subtítulos de sección y todo lo que va entre corchetes **no se narra**.
 > **Indicaciones de locución:**
@@ -86,7 +86,7 @@ Luego, Rosenthal llevó la idea a una escuela primaria, junto con la directora L
 
 ---
 
-## SECCIÓN 5 · Cierre: "¿Quién te está esculpiendo?" · 4:33 – 5:40
+## SECCIÓN 5 · Cierre: "¿Quién te está esculpiendo?" · 4:33 – 5:58
 
 [MÁS LENTO] Rosenthal llegó a esta conclusión: cuando esperamos algo de alguien, sin darnos cuenta actuamos de forma que eso que esperamos tenga más probabilidades de pasar.
 
@@ -94,14 +94,20 @@ Luego, Rosenthal llevó la idea a una escuela primaria, junto con la directora L
 
 [PAUSA] [ALEGRE] La buena noticia es que un círculo que ves deja de manejarte. Si notas que alguien ya decidió quién eres, puedes recordar que esa es su creencia, no tu destino. Puedes buscar a la gente que espera algo bueno de ti. [MÁS LENTO] Y puedes recordar que tú también eres el entrenador de alguien. [PAUSA] Tu hijo, tu pareja, tu equipo… o ese compañero que te cae un poco mal.
 
-[PAUSA] Así que ahora te pregunto a ti: ¿qué opinas de esta teoría? Y si la crees, ¿hay alguna forma de evitar que otros nos den forma para mal? [ALEGRE] Te leo en los comentarios. Y si esto te hizo pensar en alguien, suscríbete: aquí seguimos explicando las fuerzas invisibles que nos moldean.
+[PAUSA] [MÁS LENTO] Pigmalión creyó tanto en un pedazo de piedra… que lo volvió persona. [PAUSA] Imagínate lo que puedes hacer con alguien que ya está vivo.
+
+[ALEGRE] Ahora te toca a ti. ¿Alguna vez alguien te trató como a Luis… o como a Carlos? ¿Y crees que se puede escapar de lo que otros esperan de ti? Cuéntamelo en los comentarios.
+
+Y si conoces a alguien que necesita que alguien crea en él, mándale este video. [PAUSA] A lo mejor tú eres su Pigmalión.
+
+[TONO IRÓNICO] Ah, y suscríbete. Prometo esperar grandes cosas de ti. [PAUSA] Y ya viste que eso funciona.
 
 ---
 
 ## Conteo
 
-- **Palabras narradas:** **802** (sin subtítulos ni indicaciones entre corchetes); tu guion tenía 627, así que quedan dentro de las 350 de más.
-- **Duración estimada:** **≈ 5:40** a 150 palabras por minuto, con las pausas. Como la voz cambia de velocidad, el tiempo real puede variar un poco.
+- **Palabras narradas:** **845** (sin subtítulos ni indicaciones entre corchetes); tu guion tenía 627, así que quedan dentro de las 350 de más.
+- **Duración estimada:** **≈ 5:58** a 150 palabras por minuto, con las pausas. Como la voz cambia de velocidad, el tiempo real puede variar un poco.
 
 ---
 
@@ -136,7 +142,7 @@ Luego, Rosenthal llevó la idea a una escuela primaria, junto con la directora L
 | 7 | El experimento Rosenthal con las ratas inteligentes y tontas | Sección 3 |
 | 8 | El estudio en la escuela con Jacobson y los alumnos «talentosos» elegidos al azar | Sección 4 |
 | 9 | La conclusión de Rosenthal | Sección 5 |
-| 10 | Las preguntas finales: qué opinas y cómo evitar que otros nos den forma para mal | Sección 5 |
+| 10 | Las preguntas finales: qué opinas y cómo evitar que otros nos den forma para mal | Sección 5 (como «¿te trataron como a Luis o como a Carlos?» y «¿se puede escapar de lo que otros esperan de ti?») |
 
 ## Lo que agregué y por qué
 
@@ -144,4 +150,5 @@ Luego, Rosenthal llevó la idea a una escuela primaria, junto con la directora L
 - **El remate del ejemplo («No era buen ojo. Era el círculo»):** hace que el espectador se dé cuenta de que el entrenador era él.
 - **El efecto Gólem:** muestra el lado negativo y conecta con tu pregunta final.
 - **Tres ideas para salir del círculo, antes de tu pregunta:** no la contestan del todo; dan pie a que la gente comente su propia opinión.
-- **El cierre «tú también eres el entrenador de alguien»:** le da la vuelta al tema y lo hace más humano. La suscripción va al final, corta y ligada al tema, sin mencionar otros videos.
+- **El cierre «tú también eres el entrenador de alguien»:** le da la vuelta al tema y lo hace más humano.
+- **El final (versión que elegiste):** vuelve al mito del inicio («creyó tanto en un pedazo de piedra que lo volvió persona»), convierte tus preguntas en algo personal («¿te trataron como a Luis o como a Carlos?»), invita a compartir el video («a lo mejor tú eres su Pigmalión») y remata la suscripción con humor («prometo esperar grandes cosas de ti… y ya viste que eso funciona»). No menciona otros videos.

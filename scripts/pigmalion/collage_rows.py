@@ -156,9 +156,15 @@ R('Tu hijo, tu pareja', 'papel crema',
    ('foto', 'Pareja platicando en la cocina, sonriendo', 'couple talking kitchen smiling'),
    ('foto', 'Equipo de trabajo celebrando en la oficina', 'team celebrating office')],
   ['emoji de risa nerviosa'], [])
-R('Así que ahora te pregunto a ti', 'rayado',
-  'Las dos preguntas aparecen una tras otra, con un signo de interrogación grande dibujado.',
-  [], ['signo de interrogación dibujado'], [('¿Qué opinas?', 'marcador'), ('¿Cómo evitarlo?', 'marcador')])
-R('Te leo en los comentarios', 'papel oscuro',
-  '«Tú» escribe en su celular con un globo de comentario. Luego, campana y «suscríbete» con marcador. Pantalla final con el lado derecho libre para YouTube.',
-  [], ['personaje «Tú» como estampa', 'globo de comentario', 'campana'], [('suscríbete', 'marcador')])
+R('Pigmalión creyó tanto en un pedazo de piedra', 'espacio',
+  'Vuelve la estatua entre las estrellas; el brillo la recorre otra vez y aparece un corazón que late.',
+  ['=@estatua'], ['brillo que barre la estatua', 'corazón dibujado'], [('imagínate con alguien vivo', 'mano')], '🪝')
+R('Ahora te toca a ti', 'rayado',
+  'Luis y Carlos, uno a cada lado, con un signo de interrogación grande en medio.',
+  ['=@luis', '=@carlos'], ['signo de interrogación dibujado'], [('¿Luis o Carlos?', 'marcador')])
+R('Y si conoces a alguien que necesita', 'papel oscuro',
+  'Un celular dibujado que «envía» el video con una flecha; luego cae un sello ámbar.',
+  [], ['emoji de enviar', 'flecha a mano', 'sello de goma'], [('SU PIGMALIÓN', 'sello')])
+R('Ah, y suscríbete', 'desenfocado',
+  '«Tú» guiña sobre la cancha desenfocada, con una campana y «suscríbete» con marcador. Pantalla final con el lado derecho libre para YouTube.',
+  ['=@cancha'], ['personaje «Tú» como estampa', 'campana'], [('suscríbete', 'marcador'), ('grandes cosas', 'mano')])
