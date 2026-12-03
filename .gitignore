@@ -85,3 +85,11 @@ out/dedicas-*-music.wav
 out/dedicas-*-sfx.wav
 recursos/musica/subempleo/
 recursos/sfx/subempleo/
+recursos/pigmalion/
+public/pigmalion/
+audio/07-el-efecto-pigmalion/tomas/
+audio/07-el-efecto-pigmalion/*.wav
+out/pigmalion-*
+scripts/pigmalion/__pycache__/
+recursos/musica/pigmalion/
+recursos/sfx/pigmalion/

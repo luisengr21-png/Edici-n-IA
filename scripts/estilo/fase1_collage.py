@@ -41,7 +41,7 @@ def norm(s):
     return s.split()
 
 
-def generar(ent, rows_file, transcript, titulo, nota_recursos='', reutilizables=None):
+def generar(ent, rows_file, transcript, titulo, nota_recursos='', reutilizables=None, aprox=False):
     # ── narración del guion (sin marcas) ──
     t = open(os.path.join(ent, '01_guion_largo.md')).read().split('## Conteo')[0]
     parts = re.split(r'\n## (SECCIÓN[^\n]*)\n', t)
@@ -148,8 +148,8 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', reutilizables=
 
     # ── 02_guion_tecnico.md ──
     L = [f'# {titulo} — Guion técnico de edición (estilo collage)\n']
-    L.append(f'**Formato:** 1920×1080 · 30 fps · **{len(scenes)} escenas** · narración real **{fmt(END)}** (más 10–15 s de pantalla final)')
-    L.append('**Tiempos:** son los reales de la voz ya grabada.')
+    L.append(f'**Formato:** 1920×1080 · 30 fps · **{len(scenes)} escenas** · narración {"estimada" if aprox else "real"} **{fmt(END)}** (más 10–15 s de pantalla final)')
+    L.append('**Tiempos:** aproximados (todavía no se graba la voz); se ajustan solos con la voz real, sin cambiar los nombres de los archivos.' if aprox else '**Tiempos:** son los reales de la voz ya grabada.')
     L.append('**Audio:** voz en off, música de fondo y efectos de sonido de Epidemic Sound (regla del canal); los efectos nunca superan la voz.')
     L.append('**Estilo:** collage (ver CLAUDE.md, «Estilo de edición collage»). Cada escena se arma por capas sobre su fondo; dentro de ella cambia algo cada 2 a 4 s. El fondo nunca se repite en dos escenas seguidas.\n')
     L.append('## Leyenda')
