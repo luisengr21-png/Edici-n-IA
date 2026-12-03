@@ -3,6 +3,7 @@
 ## Cambio del 3 dic
 
 - **0:49:** se quitó la sombra oscura que entraba por el lado derecho, y también el golpe grave que sonaba con ella.
+- **Alta calidad en tu Drive** (77 MB, con todas las correcciones): https://drive.google.com/file/d/1LqraciAM1dg2sz91IoqjNGsd323ekXiT/view
 
 ## Cambios de tu revisión (2 dic)
 
