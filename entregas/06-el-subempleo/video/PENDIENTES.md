@@ -1,5 +1,9 @@
 # Pendientes · Tienes trabajo… pero estás subempleado (Fase 2)
 
+## Cambio del 3 dic
+
+- **0:49:** se quitó la sombra oscura que entraba por el lado derecho, y también el golpe grave que sonaba con ella.
+
 ## Cambios de tu revisión (2 dic)
 
 1. **0:41:** se quitó la pintura de la tormenta. Ahora va sobre pizarrón, con el podio de micrófonos y una nube con rayo dibujada; en «más oscuro» entra una sombra que oscurece la escena.

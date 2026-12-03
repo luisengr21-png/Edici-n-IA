@@ -45,7 +45,7 @@ S = {
  7: dict(els=[card(V('007'), 0.1, x=760, y=460, w=980, h=560, rot=-3), hand('+ Producción', '@produciendo', 420, 900, 84, color=CREAM, rot=-3),
               card(FO('007'), '@dinero-0.6', x=1330, y=650, w=800, h=520, rot=4, frm='bottom'), hand('+ Dinero', '@bolsillos', 1500, 220, 84, color=CREAM, rot=3)]),
  8: dict(els=[emo('🤔', '@potencial', 1620, 300, 150), doodle('nube', '@complica', 420, 360, 380), cut(CO('recorte_008.png'), '@panorama', x=960, y=820, h=360),
-              shade('@oscuro', cover=45, dur=1.4), hand('Más oscuro de lo que nos cuentan', '@oscuro', 960, 180, 76, box=CREAM, color=INK, rot=-2), underline('@cuentan', 500, 250, 1420, 258)]),
+              hand('Más oscuro de lo que nos cuentan', '@oscuro', 960, 180, 76, box=CREAM, color=INK, rot=-2), underline('@cuentan', 500, 250, 1420, 258)]),
  # ── SECCIÓN 2 · Una palabra con otro sentido ──
  9: dict(els=[cut(CO('recorte_009.png'), 0.15, x=620, y=560, h=700), hand('Desempleo = sin trabajo', '@fácil', 1320, 500, 86, rot=-3)]),
  10: dict(els=[title('SUBEMPLEO', '@subempleo', acc='SUBEMPLEO', y=170, size=150), cut(CO('recorte_010.png'), 0.1, x=520, y=650, h=440),
