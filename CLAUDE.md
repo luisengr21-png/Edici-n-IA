@@ -5,7 +5,7 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 > **Reglas vigentes desde el 4.º video (noviembre 2026).**
 > El creador pidió videos menos genéricos, para no arriesgar el canal por «contenido repetitivo». Por eso:
 > - todos los recursos visuales los pone él;
-> - el video lleva solo la voz en off;
+> - desde el 5.º video llevan voz en off, música de fondo y efectos de sonido de Epidemic Sound (ver sección 2);
 > - no se generan imágenes con ElevenLabs.
 >
 > Los videos 1 a 3 se hicieron con las reglas anteriores (resumidas al final, solo como historial).
@@ -48,15 +48,27 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
   - Sigue vigente la regla de no repetir el mismo texto dos veces en la misma escena.
 - **Estas reglas aplican solo a los videos futuros.** Los videos 1 a 3 no se rehacen.
 
-## 2. Audio: solo la voz en off
-- **El video lleva únicamente la narración.** Nada de música, efectos de sonido, ambientes, risers ni firma sonora.
-- La voz se normaliza a −14 LUFS (pico real −1.5 dB) para que el volumen sea parejo de principio a fin, sin subidas bruscas.
-- Aplica al video largo y a los shorts.
-- **Excepción en los videos 5 y 6 (30 nov y 1 dic 2026):** el creador pidió música de fondo y efectos de sonido, todo de Epidemic Sound, en el video largo y en los shorts. Con el 6.º decide si se hace así siempre.
-  - Los efectos **nunca superan el volumen de la voz**: quedan al menos 5 dB por debajo de la voz normal, y `scripts/dedicas/sonido.py` lo revisa.
-  - Volúmenes que ajustó el creador en el video 5 y se usan igual en el 6: la voz +8 dB sobre la música y los efectos; la fiesta −6 dB; el proyector −4 dB; los brillos −6.5 dB; el papel, el marcador y las palomitas −5 dB.
-  - La música baja sola cuando habla la voz.
-  - Si el creador decide usarlo en todos los videos, esta sección se actualiza.
+## 2. Audio: voz, música y efectos de Epidemic Sound (desde el 5.º video)
+Decisión del creador, diciembre 2026, al cerrar el 6.º video: **la música y los efectos se quedan en todos los videos de aquí en adelante**, en el largo y en los shorts. Todo sale de **Epidemic Sound**.
+- **Música de fondo:**
+  - una pista por parte del guion, con fundidos cruzados, que acompañe el tono de cada parte (curiosa, tensa, reflexiva, esperanzadora…);
+  - baja sola cuando habla la voz (compresión con la voz como guía);
+  - en los shorts, una sola pista.
+- **Efectos de sonido:** en el momento exacto de cada elemento del collage:
+  - sellos, transiciones (papel, swish, página, flash), pops de emojis, marcador en los tachones, palomitas y X;
+  - brillos y corazones; golpes graves solo en los titulares fuertes;
+  - ambientes suaves cuando ayudan (calle, fiesta, proyector, espacio);
+  - efectos propios del tema de cada video (por ejemplo: caja registradora, sirena, tragamonedas).
+- **Los efectos nunca superan el volumen de la voz.** El programa (`scripts/dedicas/sonido.py`, que usan todos los videos) limita cada efecto a 6 dB por debajo de la voz normal, pone un tope a los golpes muy rápidos y avisa si algo se pasa.
+- **Volúmenes que ajustó el creador** (se usan igual en todos los videos):
+  - la voz va **+8 dB** sobre la música y los efectos;
+  - la fiesta −6 dB y el proyector −4 dB;
+  - los brillos −6.5 dB;
+  - el papel, el marcador y las palomitas −5 dB.
+- **Volumen final:** la mezcla completa se normaliza a −14 LUFS (pico real −1.5 dB) para que suene pareja de principio a fin.
+- **Créditos:** en la descripción, «Música y efectos de sonido: Epidemic Sound». Epidemic Sound está vinculado al canal, sin reclamos de Content ID.
+- **Lo que no se usa:** riser ni firma sonora del canal, salvo que el creador lo pida.
+- Las pistas y efectos descargados no se suben al repositorio (`recursos/musica/` y `recursos/sfx/` están en `.gitignore`).
 
 ## 3. Imágenes: no generar con ElevenLabs
 - **No usar ElevenLabs para generar imágenes** (gasta muchos créditos). ElevenLabs se sigue usando **solo para la voz**.
