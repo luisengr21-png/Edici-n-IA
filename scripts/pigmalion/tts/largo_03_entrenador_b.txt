@@ -1,0 +1,9 @@
+[pause] Tus acciones cambian lo que ellos creen de sí mismos. [warmly] Luis siente que lo valoras, y te valora a ti. Empieza a creer que le va a ir bien. [sad] Carlos siente que le tienes poca paciencia… y deja de creer en sí mismo.
+
+Y lo que creen de sí mismos cambia cómo actúan contigo. [warmly] Luis disfruta cada vez más el juego. No falta a ningún entrenamiento y en los partidos lo da todo. [sad] Carlos disfruta menos que antes. En los partidos ya no se esfuerza tanto, y empieza a faltar a algunos entrenamientos.
+
+[quickly] Y eso, claro, confirma lo que tú pensabas. Luis mejora rapidísimo. Carlos se ve desmotivado, no avanza y cada vez viene menos.
+
+[sarcastic] "¡Lo sabía desde el primer día! ¡Qué buen ojo tengo!" [long pause]
+
+[slowly] Pero no era buen ojo. Era el círculo. [pause] Carlos nunca tuvo la misma oportunidad que Luis.

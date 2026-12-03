@@ -1,0 +1,37 @@
+{
+ "duration": 330.9,
+ "partes": [
+  [
+   "largo_00_gancho_A",
+   0.0
+  ],
+  [
+   "largo_01_circulo_A",
+   32.18
+  ],
+  [
+   "largo_02_entrenador_a_B",
+   69.16
+  ],
+  [
+   "largo_03_entrenador_b_B",
+   114.95
+  ],
+  [
+   "largo_04_ratas_A",
+   166.88
+  ],
+  [
+   "largo_05_escuela_B",
+   209.37
+  ],
+  [
+   "largo_06_cierre_a_A",
+   252.6
+  ],
+  [
+   "largo_07_cierre_b_B",
+   296.84
+  ]
+ ]
+}

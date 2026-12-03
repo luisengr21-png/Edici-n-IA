@@ -31,7 +31,7 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 > [MÁS RÁPIDO] Lo que alguien cree de ti cambia cómo te trata. Cómo te trata cambia lo que tú crees de ti. Lo que crees de ti cambia cómo actúas. Y cómo actúas… confirma lo que esa persona creía.
 > [MÁS LENTO] Y vuelta a empezar. [PAUSA] Por eso, rodéate de gente que espere algo bueno de ti. [SUSURRO] Y espera algo bueno de los demás.
 
-**Palabras:** 79 · **Duración estimada:** unos 32 s
+**Palabras:** 79 · **Duración real de la voz:** 28 s
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
@@ -53,10 +53,10 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 ### Guion
 > [TONO IRÓNICO] Eres entrenador. Llegan dos jugadores nuevos: Luis te recuerda a un crack, y Carlos, al chico molesto de la secundaria.
 > [MÁS RÁPIDO] A Luis lo animas, le dedicas tiempo extra y le explicas sus errores. A Carlos casi ni lo ves.
-> [TRISTE] Luis empieza a creer en sí mismo. Carlos, no. [PAUSA] Al final de la temporada, Luis mejoró muchísimo… y Carlos ya casi no viene.
+> Luis empieza a creer en sí mismo. [TRISTE] Carlos, no. [PAUSA] Al final de la temporada, Luis mejoró muchísimo… y Carlos ya casi no viene.
 > [TONO IRÓNICO] "¡Lo sabía!". [PAUSA] [MÁS LENTO] No. No era buen ojo. Era lo que tú esperabas.
 
-**Palabras:** 74 · **Duración estimada:** unos 31 s
+**Palabras:** 74 · **Duración real de la voz:** 30 s
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
@@ -80,7 +80,7 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 > [SORPRENDIDO] Y aun así, las "inteligentes" aprendieron mucho mejor.
 > [MÁS LENTO] Después probaron lo mismo con niños: a unos maestros les dijeron que algunos alumnos, elegidos al azar, iban a florecer. [PAUSA] Y al final del año… florecieron.
 
-**Palabras:** 76 · **Duración estimada:** unos 31 s
+**Palabras:** 76 · **Duración real de la voz:** 28 s
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
