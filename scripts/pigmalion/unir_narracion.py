@@ -1,9 +1,10 @@
 """Une las tomas elegidas en la narración completa y junta sus transcripciones con los tiempos corridos.
+# largo_00_gancho_C = toma A hasta 18.40 s + nueva frase tranquila desde «Es solo un mito» (pedido del creador: sonaba exagerado)
 Uso: python3 scripts/pigmalion/unir_narracion.py"""
 import json, os, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 A = os.path.join(ROOT, 'audio', '07-el-efecto-pigmalion'); T = os.path.join(A, 'tomas')
-ELEGIDAS = ['largo_00_gancho_A', 'largo_01_circulo_A', 'largo_02_entrenador_a_B', 'largo_03_entrenador_b_B', 'largo_04_ratas_A',
+ELEGIDAS = ['largo_00_gancho_C', 'largo_01_circulo_A', 'largo_02_entrenador_a_B', 'largo_03_entrenador_b_B', 'largo_04_ratas_A',
             'largo_05_escuela_B', 'largo_06_cierre_a_A', 'largo_07_cierre_b_B']
 SHORTS = {1: 'short_01_B', 2: 'short_02_B', 3: 'short_03_B'}
 GAP = 0.7  # aire entre secciones

@@ -5,7 +5,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.pat
 ENT = os.path.join(ROOT, 'entregas', '07-el-efecto-pigmalion')
 TAGS = {'[PAUSA LARGA]': '[long pause]', '[PAUSA]': '[pause]', '[MÁS RÁPIDO]': '[quickly]', '[MÁS LENTO]': '[slowly]',
         '[ALEGRE]': '[warmly]', '[TENSO]': '[dramatically]', '[TRISTE]': '[sad]', '[ENOJADO]': '[annoyed]',
-        '[SORPRENDIDO]': '[surprised]', '[TONO IRÓNICO]': '[sarcastic]', '[SUSURRO]': '[whispers]'}
+        '[SORPRENDIDO]': '[surprised]', '[TONO IRÓNICO]': '[sarcastic]', '[SUSURRO]': '[whispers]',
+        '[TONO TRANQUILO] ': ''}  # tranquilo = sin etiqueta (el creador pidió quitar la sorpresa en «Es solo un mito»)
 def conv(s):
     s = re.sub(r'\s*\[VERIFICAR\]', '', s)
     s = re.sub(r'\[ÉNFASIS: ([^\]]*)\]', lambda m: m[1].upper(), s)

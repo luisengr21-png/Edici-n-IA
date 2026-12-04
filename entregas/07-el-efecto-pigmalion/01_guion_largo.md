@@ -22,7 +22,7 @@
 
 [MÁS LENTO] Cuenta un mito griego que un escultor llamado Pigmalión talló una estatua tan perfecta que se enamoró de ella. [PAUSA] La miraba, le hablaba y la trataba como si estuviera viva. Creyó tanto en ella… que los dioses terminaron por darle vida. [VERIFICAR]
 
-[PAUSA] [SORPRENDIDO] Es solo un mito. Pero la psicología le puso su nombre a algo que te pasa todos los días: [MÁS LENTO] lo que los demás esperan de ti puede terminar convirtiéndote en eso. [PAUSA] Para bien… [SUSURRO] o para mal.
+[PAUSA] [TONO TRANQUILO] Es solo un mito. Pero la psicología le puso su nombre a algo que te pasa todos los días: [MÁS LENTO] lo que los demás esperan de ti puede terminar convirtiéndote en eso. [PAUSA] Para bien… [SUSURRO] o para mal.
 
 ---
 
