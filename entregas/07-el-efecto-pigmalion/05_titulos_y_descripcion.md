@@ -38,7 +38,13 @@ Y cuéntame en los comentarios: ¿crees en esta teoría? ¿Hay forma de evitar q
 
 #EfectoPigmalion #Psicologia #Expectativas #Autoestima #ProfeciaAutocumplida
 
-[CAPÍTULOS – se agregan en la Fase 2, con los tiempos reales]
+⏱️ Capítulos
+0:00 El mito de Pigmalión
+0:33 El círculo de las expectativas
+1:10 El entrenador que «ya sabía»
+2:47 Las ratas «inteligentes»
+3:30 Los alumnos que florecieron
+4:13 ¿Quién te está esculpiendo?
 
 > Narración generada con IA (ElevenLabs). Música y efectos de sonido: Epidemic Sound. Imágenes y clips: material con licencia del creador.
 
