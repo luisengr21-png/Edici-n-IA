@@ -16,7 +16,7 @@
   - recortes con borde blanco, tarjetas, sellos, notas, flechas, gráficas y dibujitos, sincronizados con la voz;
   - nunca el mismo fondo ni la misma transición en dos escenas seguidas, y el azul marino solo en 4;
   - dos escenas que duraban más de 12 s con el mismo fondo se partieron en dos.
-- **Volumen:** VOLUMEN_LARGO.
+- **Volumen:** −14.5 LUFS en el largo, con picos de −2.8 dB; entre −14.4 y −14.7 en los shorts.
 
 ## Lo nuevo de este video: texturas y letras
 
