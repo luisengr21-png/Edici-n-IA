@@ -10,6 +10,7 @@
 | `short_03_las-ratas-listas.mp4` | 1080×1920 · subtítulos palabra por palabra | 0:28 |
 | `short_0N_miniatura.jpg` | 1080×1920 · miniatura diseñada de cada short, en collage | — |
 
+- **Alta calidad en tu Drive** (538 MB): https://drive.google.com/file/d/1lrQ4yY8y_Iuvnz6uMitIvWi3cSdYrdTG/view
 - **Video largo:** 5:32 de voz más 12 s de pantalla final, con el lado derecho libre para YouTube. Los capítulos ya están en `../05_titulos_y_descripcion.md`.
 - **Tu observación del audio:** en el 0:19, «es solo un mito» se volvió a generar con un tono más natural, sin exagerar.
 - **45 escenas en estilo collage:**
