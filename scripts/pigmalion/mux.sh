@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Mezcla final del video 7 «El efecto Pigmalión»: voz (+8 dB) + música (baja sola cuando habla la voz)
-# + efectos, todo de Epidemic Sound, a −14 LUFS y pico real −1.5 dB. Antes: python3 scripts/pigmalion/sonido.py
+# + efectos, todo de Epidemic Sound. La voz va comprimida (las partes suaves suben) y la mezcla final a −12 LUFS,
+# pico real −1 dB: el creador pidió la narración más fuerte (dic 2026). Antes: python3 scripts/pigmalion/sonido.py
 # Largo: H.264 en dos pasadas (≈ 90 MB, para GitHub) y una copia en alta calidad (CRF 18) en out/. Shorts: CRF 20.
 # Uso: bash scripts/pigmalion/mux.sh [largo|shorts|todo]
 set -euo pipefail
@@ -13,19 +14,19 @@ dur() { ffprobe -v error -show_entries format=duration -of csv=p=0 "$1"; }
 
 voz() { # voz <entrada> <duración> <salida.m4a>: normalización en dos pasadas
   local J
-  J=$(ffmpeg -hide_banner -i "$1" -af "apad,atrim=0:$2,loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p')
+  J=$(ffmpeg -hide_banner -i "$1" -af "apad,atrim=0:$2,loudnorm=I=-12:TP=-1:LRA=9:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p')
   local mi mtp mlra mth off
   mi=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['input_i'])")
   mtp=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['input_tp'])")
   mlra=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['input_lra'])")
   mth=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['input_thresh'])")
   off=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['target_offset'])")
-  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=$mi:measured_TP=$mtp:measured_LRA=$mlra:measured_thresh=$mth:offset=$off:linear=true,aresample=192000,alimiter=limit=0.55:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 160k -ar 48000 "$3"
+  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-12:TP=-1:LRA=9:measured_I=$mi:measured_TP=$mtp:measured_LRA=$mlra:measured_thresh=$mth:offset=$off:linear=true,aresample=192000,alimiter=limit=0.88:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 160k -ar 48000 "$3"
 }
 
 mezcla() { # mezcla <voz.wav> <music.wav> <sfx.wav> <duración> <salida.m4a>
   ffmpeg -y -hide_banner -loglevel error -i "$1" -i "$2" -i "$3" -filter_complex \
-    "[0]aresample=48000,aformat=channel_layouts=stereo,apad,asplit=2[v0][k];[v0]volume=${VOZ_DB:-8}dB[v];[1]aresample=48000,aformat=channel_layouts=stereo[m];[m][k]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=600:makeup=1[md];[2]aresample=48000,aformat=channel_layouts=stereo[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=shortest,atrim=0:$4[a]" \
+    "[0]aresample=48000,aformat=channel_layouts=stereo,acompressor=threshold=-26dB:ratio=3:attack=8:release=150:makeup=2,apad,asplit=2[v0][k];[v0]volume=${VOZ_DB:-8}dB[v];[1]aresample=48000,aformat=channel_layouts=stereo[m];[m][k]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=600:makeup=1[md];[2]aresample=48000,aformat=channel_layouts=stereo[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=shortest,atrim=0:$4[a]" \
     -map "[a]" -c:a pcm_f32le out/pigmalion-tmp-mezcla.wav
   voz out/pigmalion-tmp-mezcla.wav "$4" "$5"
   rm -f out/pigmalion-tmp-mezcla.wav

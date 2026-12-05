@@ -1,5 +1,23 @@
 # Pendientes · El efecto Pigmalión (Fase 2)
 
+## Cambios de tu revisión (5 dic)
+
+1. **Efecto del 0:03:** era un «brillo» (destello) que sonaba 18 veces. Se quitó de todo el video y de los shorts.
+2. **Corazones y brillos:** se quitaron todos, en el largo, en los shorts y en la miniatura del short 1. Donde hacía falta algo, va un ícono que apoya lo que se dice (👀 cuando la mira, 🤝 cuando se valoran, 💪 cuando cree en sí mismo, 🌱 al final…) o una frase escrita.
+3. **Volumen de la voz:** la voz ya iba +8 dB sobre la música y los efectos, pero todo el video quedaba a −14 LUFS. Ahora la voz va un poco comprimida, para que las partes suaves no se pierdan, y la mezcla completa sube a −12 LUFS. Quedó como regla para los siguientes videos.
+4. **0:41 – 1:00 (el círculo):** los cuatro puntos se quedan a la vista hasta el final; el 1 y el 2 ya no se borran cuando empieza el 3.
+5. **1:07:** se quitó el silbato de «veamos un ejemplo»; ahí va una nube de pensamiento 💭 para «tus creencias». El silbato sigue en el 1:11, con el entrenador.
+6. **1:36:** el «Plan para Luis» ahora es un post-it amarillo.
+7. **1:43 (Carlos):** la nube ahora es de tormenta, más realista, y le cae lluvia encima; a su lado va una carita triste 😞. Lo mismo en el 2:00 y en el short 2. Su foto sonríe; si quieres que la cara misma se vea triste, mándame un recorte de un jugador con semblante triste y lo cambio.
+8. **2:55:** «Psicólogo Harvard» va en una nota lisa de papel kraft, sin renglones. También quité los renglones de «Día 1» y de «Lenore Jacobson».
+9. **4:13:** «Conclusión» va en una nota naranja. También «Su creencia, no tu destino» (4:40) pasó de una hoja blanca a una nota kraft, para que resalte sobre el fondo claro.
+10. **4:29:** se quitó la imagen del Gólem; ahora entra Carlos, el ejemplo de las expectativas bajas, con una gráfica que baja 📉.
+11. **4:36:** la lupa se movió arriba del círculo, ya no se encima.
+
+- **Texturas y letras:** quedaron como regla en CLAUDE.md para los siguientes videos.
+- **Volumen nuevo:** VOLUMEN_NUEVO.
+- **Alta calidad en tu Drive:** DRIVE_NUEVO
+
 ## Entregado (5 dic)
 
 | Archivo | Formato | Duración |
@@ -43,14 +61,13 @@ Siguen también Anton, Caveat y Permanent Marker, como en los videos anteriores.
 **Elementos nuevos:**
 - hojas que se rasgan y círculos que se abren como transiciones;
 - notas pegadas con cinta, tarjetas con orilla rota y pie de foto;
-- un brillo que barre la estatua;
 - el círculo que se alimenta solo, que se dibuja y se va palomeando paso por paso;
 - una planta que brota y un calendario que se va tachando.
 
 ## Tus recursos
 
 Usé los recursos que subiste, cada uno en su escena.
-- **Dos imágenes chicas:** `pintura_001` (418×478) y `ilustracion_035` (el Gólem, 250×359) tienen poca resolución, así que van como tarjetas pequeñas. Si tienes versiones más grandes, mándamelas y las cambio.
+- **Imagen chica:** `pintura_001` tiene poca resolución (418×478), así que va como tarjeta pequeña. Si tienes una versión más grande, mándamela y la cambio.
 - **`recorte_028` (la maestra):** va en blanco y negro completo, como venía. Se ve parejo y combina con el collage.
 - **Paquete de cintas:** resultaron ser notas planas en vector, así que las usé como notas y etiquetas.
 - **Lenore Jacobson:** su nombre va en una etiqueta aparte, sin pegarlo al recorte de la maestra, para no dar a entender que es ella.
@@ -69,8 +86,8 @@ Usé los recursos que subiste, cada uno en su escena.
   | 4:13 – final · ¿Quién te está esculpiendo? | «Every Dawn» (David Celeste) |
 
   Shorts: el 1 con «Occurrence», el 2 con «Algo Así» y el 3 con «Life on the Lake».
-- **Efectos:** 180 en el largo (14, 20 y 20 en los shorts).
-  - Los de siempre: sellos, papel, swish, página, flash, pops, marcador, palomitas, brillos y golpes graves solo en los titulares fuertes.
+- **Efectos:** 171 en el largo (13, 19 y 19 en los shorts).
+  - Los de siempre: sellos, papel, swish, página, flash, pops, marcador, palomitas y golpes graves solo en los titulares fuertes.
   - Nuevos para este video: hoja que se rasga, círculo que se abre, cincel sobre piedra (la estatua), silbato, balón, chillido de rata, dados y máquina de escribir en las notas.
 - **Volúmenes:** los que ajustaste. La voz va +8 dB sobre la música y los efectos. Ningún efecto pasa a la voz: el más fuerte queda unos 6 dB por debajo.
 
@@ -81,7 +98,7 @@ Usé los recursos que subiste, cada uno en su escena.
 ### Short 1 · `short_01_lo-que-esperan-de-ti.mp4`
 - **Título:** efecto Pigmalión: lo que esperan de ti te puede cambiar 😳
 - **Descripción:** Lo que otros creen de ti cambia cómo te tratan… y eso cambia lo que tú crees de ti 🔁 Para bien o para mal ✨ #EfectoPigmalion #Psicologia #Autoestima #Shorts
-- **Miniatura:** la estatua con su brillo sobre mármol, con «¿QUIÉN TE ESCULPE?».
+- **Miniatura:** la estatua con un martillo de escultor 🔨 sobre mármol, con «¿QUIÉN TE ESCULPE?».
 
 ### Short 2 · `short_02_el-entrenador-que-ya-sabia.mp4`
 - **Título:** El entrenador que "ya sabía" quién iba a fallar 🏀

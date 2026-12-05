@@ -56,16 +56,18 @@ Decisión del creador, diciembre 2026, al cerrar el 6.º video: **la música y l
   - en los shorts, una sola pista.
 - **Efectos de sonido:** en el momento exacto de cada elemento del collage:
   - sellos, transiciones (papel, swish, página, flash), pops de emojis, marcador en los tachones, palomitas y X;
-  - brillos y corazones; golpes graves solo en los titulares fuertes;
+  - golpes graves solo en los titulares fuertes;
+  - **sin el efecto de brillo (destello):** se repetía mucho y no le gusta al creador (diciembre 2026, en el 7.º video);
   - ambientes suaves cuando ayudan (calle, fiesta, proyector, espacio);
   - efectos propios del tema de cada video (por ejemplo: caja registradora, sirena, tragamonedas).
 - **Los efectos nunca superan el volumen de la voz.** El programa (`scripts/dedicas/sonido.py`, que usan todos los videos) limita cada efecto a 6 dB por debajo de la voz normal, pone un tope a los golpes muy rápidos y avisa si algo se pasa.
 - **Volúmenes que ajustó el creador** (se usan igual en todos los videos):
   - la voz va **+8 dB** sobre la música y los efectos;
   - la fiesta −6 dB y el proyector −4 dB;
-  - los brillos −6.5 dB;
   - el papel, el marcador y las palomitas −5 dB.
-- **Volumen final:** la mezcla completa se normaliza a −14 LUFS (pico real −1.5 dB) para que suene pareja de principio a fin.
+- **Volumen de la voz y volumen final** (decisión del creador, diciembre 2026, en el 7.º video, porque la voz se oía baja):
+  - la voz se comprime un poco antes de mezclarla, para que las partes suaves no se pierdan;
+  - la mezcla completa se normaliza a **−12 LUFS** (pico real −1 dB), para que suene fuerte y pareja de principio a fin.
 - **Créditos:** en la descripción, «Música y efectos de sonido: Epidemic Sound». Epidemic Sound está vinculado al canal, sin reclamos de Content ID.
 - **Lo que no se usa:** riser ni firma sonora del canal, salvo que el creador lo pida.
 - Las pistas y efectos descargados no se suben al repositorio (`recursos/musica/` y `recursos/sfx/` están en `.gitignore`).
@@ -186,16 +188,25 @@ Prueba aprobada: `src/estilo/PruebaCollage.tsx` (inicio del video 6).
 - **Marcas hechas a mano (las hago yo):**
   - sellos de goma («¡BUENA NOTICIA!», «RECHAZADO»);
   - X rojas, flechas curvas, círculos, subrayados y tachones;
-  - dibujitos (sol, estrellas, foco, corazón);
+  - dibujitos (sol, estrellas, foco, nube con lluvia, brote…);
+  - **nada de corazones ni brillos (✨, 🌟, destellos)** junto a las imágenes: se repetían mucho (decisión del creador, diciembre 2026, en el 7.º video).
   - gráficas y mapas dibujados con línea blanca.
 - **Texto:**
   - notas escritas a mano (Caveat) que aparecen letra por letra;
   - frases con marcador (Permanent Marker) para los remates;
   - titulares grandes en Anton, con la palabra clave en una caja de color.
   - Las dos letras de mano tienen licencia libre (OFL) y están en `public/canal/fonts/`.
+  - **Letras de Envato (desde el 7.º video):** el creador las descarga con su licencia y se usan para dar variedad: una con serifas para títulos clásicos, una de sello de goma para los sellos, una de máquina de escribir para las notas, una de gis para el pizarrón y una recortada para remates. No se suben al repositorio.
+  - **Notas de papel:** lisas y de color (post-it, naranja, kraft) para que resalten. Nunca nota blanca sobre fondo claro, ni etiquetas con renglones que no dejen leer lo escrito.
 
 ### Fondos
-- **Tipos de fondo:**
+- **Texturas reales en la mayoría de las escenas (decisión del creador, diciembre 2026, en el 7.º video):**
+  - el creador manda un paquete de texturas por video (mármol, yeso, papel escaneado, kraft, cartón, acuarela, pergamino, risografía…), según el tema;
+  - nunca la misma textura en dos escenas seguidas;
+  - sobre las texturas muy cargadas va una capa clara o oscura para que el texto se lea;
+  - una capa suave de grano de película encima de todo el video;
+  - detrás de «Tú» nunca texturas cálidas (kraft, cartón, pergamino, barro).
+- **Otros tipos de fondo:**
   - papel oscuro (carbón), crema, arrugado, cuadriculado o rayado;
   - pizarrón azul marino con cuadrícula;
   - espacio con estrellas;

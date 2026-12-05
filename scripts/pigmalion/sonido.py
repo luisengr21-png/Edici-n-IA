@@ -16,6 +16,10 @@ S.GOLPE = {'EFECTO PIGMALIÓN', 'EFECTO GÓLEM', 'LO QUE ESPERAS, PASA'}
 S.TIERNOS = {'PIGMALIÓN'}
 S.EMO_SFX = {'🏀': ('balon', -15, None), '🎲': ('dados', -17, 1.5)}
 S.TR.update(rasgado=('rasgado', -15), iris=('iris', -21))
+# Revisión del creador (5 dic): el brillo (destello) se repetía mucho y no le gustó → no se usa en este video
+S.TIERNOS = set()
+_eventos = S.eventos
+S.eventos = lambda plan, extra=(): [ev for ev in _eventos(plan, extra) if ev[1] != 'brillo']
 
 
 def propios(plan):
@@ -31,11 +35,9 @@ def propios(plan):
                 if 'recorte_009' in src: ev.append((t + 0.1, 'silbato', -24, None))
                 elif 'recorte_024' in src: ev.append((t + 0.1, 'raton', -21, None))
                 elif 'recorte_002' in src: ev.append((t, 'cincel', -21, None))
-                if e.get('shine') is not None: ev.append((e['shine'], 'brillo', -24, 2.2))
             elif k == 'doodle' and e.get('name') == 'ciclo':
                 for c in sorted({c for c in (e.get('checks') or []) if c is not None and c > t + 0.05}):
                     ev.append((c, 'marcador', -24, None))
-            elif k == 'doodle' and e.get('name') == 'brote': ev.append((t + 0.3, 'brillo', -25, 2.0))
             elif k == 'doodle' and e.get('name') == 'calendario':
                 for c in (e.get('checks') or []):
                     if c is not None: ev.append((c, 'marcador', -23, None))

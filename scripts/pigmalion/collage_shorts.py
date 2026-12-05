@@ -37,7 +37,7 @@ def hook(text, acc, out, size=96):
 SH = {
  1: dict(nombre='short_01_lo-que-esperan-de-ti', escenas=[
    ('', 'espacio', dict(cam=0.06, els=[hook('¿QUIÉN TE ESCULPE?', 'ESCULPE', None, size=92),
-       cut2(ESTATUA, 0.15, x=CX, y=700, h=900, shine=1.6), emo('✨', '@convertirte', 860, 420, 120)])),
+       cut(ESTATUA, 0.15, x=CX, y=700, h=900), emo('💭', '@convertirte', 860, 420, 130)])),
    ('se', 'mármol', dict(els=[card2(PINTURA, 0.1, x=CX, y=560, w=640, h=731, rot=3, frm='top', tape=True),
        hand('Un mito griego', 0.4, CX, 1030, 104, font='serif', color=INK)])),
    ('lo#2', 'pizarrón azul', dict(els=[doodle('ciclo', 0.05, CX, 640, 760, checks=['@cambia', '@cambia#2', '@cambia#3', '@confirma'], color=AMB),
@@ -47,8 +47,8 @@ SH = {
        emo('🔁', '@confirma', 880, 230, 120)])),
    ('y#3', 'yeso lila', dict(els=[doodle('ciclo', 0.05, CX, 560, 640, checks=[0.05] * 4, spin=60, accel=90, color=RED, out='@por-0.2'),
        hand('Una y otra vez', 0.3, CX, 1000, 84, out='@por-0.2'),
-       card(FO('037'), '@rodeate', x=CX, y=520, w=900, h=600, rot=-2, out='@espera-0.2'), doodle('corazon', '@bueno', 880, 960, 170, out='@espera-0.2'),
-       tu('@espera', x=CX, y=760, s=1.45, pose='stand', mood='happy'), emo('✨', '@demás', 860, 330, 130)])),
+       card(FO('037'), '@rodeate', x=CX, y=520, w=900, h=600, rot=-2, out='@espera-0.2'), emo('🙌', '@bueno', 880, 960, 150, out='@espera-0.2'),
+       tu('@espera', x=CX, y=760, s=1.45, pose='stand', mood='happy'), emo('💭', '@demás', 860, 330, 130)])),
  ]),
  2: dict(nombre='short_02_el-entrenador-que-ya-sabia', escenas=[
    ('', 'desenfocado', dict(bg_src=V('010'), bg_off=1, els=[hook('¿BUEN OJO?', 'OJO', '@luis-0.3', size=110),
@@ -56,8 +56,8 @@ SH = {
        cut(LUIS, '@luis', x=300, y=700, h=760), emo('⭐', '@crack', 150, 330, 120),
        cut(CARLOS, '@carlos', x=790, y=700, h=760), emo('😒', '@molesto', 950, 330, 120)])),
    ('a#2', 'cartón', dict(els=[card2(V('013'), 0.1, x=CX, y=460, w=940, h=530, rot=-2, tape=True, off=0.5),
-       doodle('cronometro', '@tiempo', 880, 900, 220, run=1.5), cut(CARLOS, '@casi', x=280, y=960, h=330), doodle('nube', '@casi+0.3', 280, 690, 220)])),
-   ('luis#3', 'espacio', dict(els=[cut(LUIS, 0.1, x=CX, y=640, h=780, out='@carlos-0.1'), doodle('corazon', '@creer', 860, 300, 180, out='@carlos-0.1'),
+       doodle('cronometro', '@tiempo', 880, 900, 220, run=1.5), cut(CARLOS, '@casi', x=280, y=960, h=330), doodle('lluvia', '@casi+0.3', 280, 660, 260, rain=320), emo('😞', '@casi+0.6', 450, 850, 90)])),
+   ('luis#3', 'espacio', dict(els=[cut(LUIS, 0.1, x=CX, y=640, h=780, out='@carlos-0.1'), emo('💪', '@creer', 860, 300, 150, out='@carlos-0.1'),
        card2(V('019'), '@carlos', x=CX, y=600, w=940, h=530, rot=2, torn=True)])),
    ('al#2', 'papel cuadriculado', dict(els=[cut(LUIS, 0.1, x=170, y=440, h=280),
        colorchart('@mejoró', [[330, 560], [480, 520], [630, 440], [780, 340], [930, 220]]),
@@ -158,7 +158,7 @@ def build(n):
 
 # ── Miniaturas (1080×1920): un elemento fuerte y un texto de 2 a 4 palabras que complementa el título ──
 MINI = {
- 1: ('mármol', [cut(ESTATUA, x=CX, y=760, h=1150), doodle('corazon', 0, 860, 420, 200), emo('✨', 0, 230, 360, 150),
+ 1: ('mármol', [cut(ESTATUA, x=CX, y=760, h=1150), emo('🔨', 0, 850, 420, 190, rot=-20),
                 title('¿QUIÉN TE ESCULPE?', 0, acc='ESCULPE', x=CX, y=1420, size=104, rot=-3)]),
  2: ('mármol oscuro', [cut(LUIS, x=300, y=760, h=900), cut(CARLOS, x=790, y=760, h=900), emo('⭐', 0, 160, 330, 150), emo('🌧️', 0, 930, 330, 150),
                        title('¿BUEN OJO?', 0, acc='OJO', x=CX, y=1400, size=170, rot=-3)]),

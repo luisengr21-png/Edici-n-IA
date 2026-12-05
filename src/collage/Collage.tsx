@@ -402,6 +402,21 @@ const Doodle: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => 
     }
     case 'sol': g = (<g transform={`rotate(${t * 25})`}>{Array.from({length: 12}).map((_, k) => <line key={k} x1="0" y1="-80" x2="0" y2="-118" stroke={C.yellow} strokeWidth="12" strokeLinecap="round" transform={`rotate(${k * 30})`} />)}<circle r="62" fill={C.yellow} /></g>); break;
     case 'nube': g = (<g><path d="M -90 30 Q -120 -20 -60 -40 Q -40 -100 20 -70 Q 80 -100 100 -30 Q 140 0 100 40 Z" fill="#6b7280" stroke={ink} strokeWidth="6" /><path d="M -10 50 L -30 100 L 0 95 L -20 140" fill="none" stroke={C.yellow} strokeWidth="10" strokeLinecap="round" /></g>); break;
+    case 'lluvia': {
+      // nube de tormenta más realista (bolitas con degradado y sombra) con gotas que caen sin parar hasta `rain` unidades
+      const id = `ll${Math.round(e.x)}_${Math.round(e.y)}`, L = e.rain ?? 260, tt = Math.max(0, t - e.at - 0.25);
+      const puffs: [number, number, number][] = [[-75, 10, 52], [-30, -22, 62], [30, -30, 66], [82, 2, 50], [0, 20, 58], [-110, 30, 36], [115, 30, 36]];
+      g = (<g><defs><radialGradient id={id} cx="40%" cy="30%" r="75%"><stop offset="0%" stopColor="#c9ced8" /><stop offset="55%" stopColor="#7d8594" /><stop offset="100%" stopColor="#4b5260" /></radialGradient>
+        <filter id={`${id}b`} x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" /></filter></defs>
+        <g opacity={clamp(tt * 3)}>{Array.from({length: 26}).map((_, k) => {
+          const x = -120 + ((k * 37) % 240), sp = 380 + (k % 5) * 40, ph = (k * 0.137) % 1;
+          const y = 40 + (((tt * sp) / L + ph) % 1) * L;
+          return <line key={k} x1={x} y1={y} x2={x - 6} y2={y + 26} stroke="#9ec3ff" strokeOpacity={0.85} strokeWidth="5" strokeLinecap="round" />;
+        })}</g>
+        <ellipse cx="0" cy="58" rx="150" ry="22" fill="rgba(0,0,0,0.18)" filter={`url(#${id}b)`} />
+        <g filter={`url(#${id}b)`}>{puffs.map(([x, y, r], k) => <circle key={k} cx={x} cy={y + Math.sin(t * 1.4 + k) * 2} r={r} fill={`url(#${id})`} />)}</g></g>);
+      break;
+    }
     case 'corazon': g = <path d="M 0 60 C -120 -20 -60 -110 0 -40 C 60 -110 120 -20 0 60 Z" fill={e.color ?? '#ff5d8f'} stroke={ink} strokeWidth="6" transform={`scale(${1 + 0.06 * Math.sin(t * 6)})`} />; break;
     case 'puerta': g = (<g><rect x="-70" y="-110" width="140" height="220" fill="#fff6c9" opacity={0.9} /><rect x="-70" y="-110" width="140" height="220" fill="none" stroke={ink} strokeWidth="8" /><path d={`M -70 -110 L ${-70 + 100 * (1 - eo(t, e.at + 0.4, 1))} -90 L ${-70 + 100 * (1 - eo(t, e.at + 0.4, 1))} 130 L -70 110 Z`} fill="#7a4b2a" stroke={ink} strokeWidth="6" /></g>); break;
     case 'velocidad': g = (<g>{[0, 1, 2, 3].map((k) => <line key={k} x1={-120} y1={-60 + k * 40} x2={60 - k * 20} y2={-60 + k * 40} stroke={ink} strokeWidth="8" strokeLinecap="round" />)}</g>); break;
