@@ -8,24 +8,29 @@ import {renderEl} from '../burnout/elements';
 import {clamp, eio, eo, hash, lerp, spr} from '../burnout/kit';
 
 export const F = {anton: 'Anton, Impact, sans-serif', hand: 'Caveat, cursive', marker: '"Permanent Marker", cursive', emoji: '"Noto Color Emoji", sans-serif'};
+// Fuentes extra por video (desde el 7.º, de Envato): el plan dice cuáles cargar y cada texto elige la suya con «font».
+const FK: Record<string, string> = {anton: F.anton, hand: F.hand, marker: F.marker, serif: 'Hespera, Georgia, serif', stamp: 'Rubbero, Anton, sans-serif',
+  type: 'Confidend, "Courier New", monospace', chalk: 'Chalkboy, Caveat, cursive', cut: 'Colada, Anton, sans-serif'};
+const FSCALE: Record<string, number> = {hand: 1.32, marker: 1.12, serif: 1.0, type: 0.9, chalk: 1.1, cut: 1.0, stamp: 1.0, anton: 1.0};
 export const C = {char: '#26252b', navy: '#14213d', cream: '#f3ead8', paper: '#fffdf6', red: '#e63b2e', green: '#1fbf7a', yellow: '#ffc93c', ink: '#1d1b22', blue: '#2b3a67'};
 const STICKER = 'drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 18px 22px rgba(0,0,0,0.45))';
 
 export type El = {k: string; at: number; out?: number; [key: string]: any};
-export type Bg = {type: string; src?: string; video?: boolean; off?: number; tint?: string};
+export type Bg = {type: string; src?: string; video?: boolean; off?: number; tint?: string; tex?: boolean; blend?: string; grid?: string};
 export type Scene = {n: number; start: number; end: number; bg: Bg; tr: {type: string; dur: number}; els: El[]; light: boolean; cam?: number};
-export type Plan = {duration: number; audioEnd: number; scenes: Scene[]};
+export type Plan = {duration: number; audioEnd: number; scenes: Scene[]; fonts?: Record<string, string>; grain?: {src: string; op?: number; size?: number}};
 
 // Tamaño del cuadro: 1920×1080 en el video largo, 1080×1920 en los shorts.
 const useWH = () => { const {width, height} = useVideoConfig(); return [width, height] as const; };
 
-export const useFonts = () => {
+export const useFonts = (extra?: Record<string, string>) => {
   const [h] = React.useState(() => delayRender('fuentes collage'));
   React.useEffect(() => {
     const fs = [
       new FontFace('Anton', `url(${staticFile('canal/fonts/anton-regular.ttf')})`),
       new FontFace('Caveat', `url(${staticFile('canal/fonts/caveat-700.woff2')})`),
       new FontFace('Permanent Marker', `url(${staticFile('canal/fonts/permanent-marker-400.woff2')})`),
+      ...Object.entries(extra ?? {}).map(([fam, src]) => new FontFace(fam, `url(${staticFile(src)})`)),
     ];
     Promise.all(fs.map((f) => f.load().then((x) => document.fonts.add(x)))).then(() => continueRender(h));
   }, [h]);
@@ -78,7 +83,21 @@ const Media: React.FC<{src: string; video?: boolean; off?: number; fit?: 'cover'
   return video ? <OffthreadVideo src={staticFile(src)} startFrom={Math.round(off * fps)} muted style={st} /> : <Img src={staticFile(src)} style={st} />;
 };
 
+// Textura real (mármol, yeso, cartón, papel escaneado, risografía): foto de la textura con un paneo muy lento.
+const TexBg: React.FC<{bg: Bg; t: number; d: number; id: string}> = ({bg, t, d, id}) => {
+  const k = eio(t, 0, Math.max(d, 1)), a = hash(id.length * 13 + d) * 2 - 1;
+  return (
+    <AbsoluteFill style={{overflow: 'hidden', background: '#222'}}>
+      <AbsoluteFill style={{transform: `scale(${1.08 + 0.05 * k}) translate(${a * 30 * k}px, ${-18 * k}px)`}}><Img src={staticFile(bg.src!)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
+      {bg.tint && <AbsoluteFill style={{background: bg.tint, mixBlendMode: (bg.blend ?? 'multiply') as any}} />}
+      {bg.grid && <AbsoluteFill style={{backgroundImage: `linear-gradient(${bg.grid} 1.5px, transparent 1.5px), linear-gradient(90deg, ${bg.grid} 1.5px, transparent 1.5px)`, backgroundSize: '54px 54px'}} />}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,0.30) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
 const Background: React.FC<{bg: Bg; t: number; d: number; id: string}> = ({bg, t, d, id}) => {
+  if (bg.tex) return <TexBg bg={bg} t={t} d={d} id={id} />;
   switch (bg.type) {
     case 'papel oscuro': return <Paper color={C.char} id={id} />;
     case 'papel crema': return <Paper color={C.cream} id={id} />;
@@ -121,11 +140,36 @@ const Card: React.FC<{e: El; t: number}> = ({e, t}) => {
   const dx = from === 'right' ? 1500 : from === 'left' ? -1500 : 0, dy = from === 'top' ? -1000 : from === 'bottom' ? 1000 : 0;
   const fl = Math.sin((t - e.at) * 0.8 + e.x) * 5;
   const w = e.w ?? 900, h = e.h ?? 520;
+  const pb = e.caption ? Math.round(h * 0.2) : 14; // polaroid: margen de abajo más grande con una leyenda a mano
+  const rad = e.round ? '50%' : e.torn ? 0 : 24;
+  // borde de abajo rasgado (como hoja arrancada)
+  const torn = e.torn ? `polygon(0 0, 100% 0, 100% 96%, ${Array.from({length: 24}).map((_, k) => `${100 - (k + 0.5) * (100 / 24)}% ${96 + 3.2 * hash(k * 5.3 + w)}%`).join(', ')}, 0 97%)` : undefined;
+  const nc = e.caption ? Math.floor(clamp((t - e.at - 0.5) * 22, 0, e.caption.length)) : 0;
   return (
-    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, opacity: o, transform: `translate(${lerp(dx, 0, p)}px, ${lerp(dy, 0, p) + fl + (1 - o) * 60}px) rotate(${(e.rot ?? 0) + (1 - p) * 10}deg) scale(${0.92 + 0.08 * o})`, background: '#fff', padding: 14, borderRadius: e.round ? '50%' : 24, boxShadow: '0 30px 50px rgba(0,0,0,0.45)'}}>
-      <div style={{width: '100%', height: '100%', borderRadius: e.round ? '50%' : 14, overflow: 'hidden', position: 'relative'}}>
-        <AbsoluteFill style={{transform: `scale(${1.04 + 0.04 * clamp((t - e.at) / 8)})`}}><Media src={e.src} video={e.video} off={e.off} pos={e.pos} /></AbsoluteFill>
+    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h + (e.caption ? pb - 14 : 0), opacity: o, transform: `translate(${lerp(dx, 0, p)}px, ${lerp(dy, 0, p) + fl + (1 - o) * 60}px) rotate(${(e.rot ?? 0) + (1 - p) * 10}deg) scale(${0.92 + 0.08 * o})`, filter: 'drop-shadow(0 30px 40px rgba(0,0,0,0.45))'}}>
+      <div style={{position: 'absolute', inset: 0, background: e.paper ?? '#fff', padding: `14px 14px ${pb}px`, borderRadius: rad, clipPath: torn}}>
+        <div style={{width: '100%', height: '100%', borderRadius: e.round ? '50%' : e.torn ? 4 : 14, overflow: 'hidden', position: 'relative'}}>
+          <AbsoluteFill style={{transform: `scale(${1.04 + 0.04 * clamp((t - e.at) / 8)})`}}><Media src={e.src} video={e.video} off={e.off} pos={e.pos} fit={e.fit} /></AbsoluteFill>
+        </div>
+        {e.caption && <div style={{position: 'absolute', left: 0, right: 0, bottom: pb * 0.12, height: pb * 0.8, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FK[e.capFont ?? 'hand'], fontSize: pb * 0.5, color: C.ink}}>{e.caption.slice(0, nc)}</div>}
       </div>
+      {e.tape && [[-0.06, -22, -12], [0.82, -22, 10]].map(([fx, fy, r], k) => (
+        <div key={k} style={{position: 'absolute', left: `${fx * 100 + 2}%`, top: fy, width: Math.min(180, w * 0.28), height: 52, transform: `rotate(${r}deg)`, background: 'rgba(236,224,190,0.82)', boxShadow: '0 3px 8px rgba(0,0,0,0.18)', backgroundImage: 'repeating-linear-gradient(90deg, rgba(255,255,255,0.18) 0 3px, transparent 3px 9px)', opacity: clamp((t - e.at - 0.35) / 0.15)}} />
+      ))}
+    </div>
+  );
+};
+
+// Nota de papel (hoja arrancada, etiqueta, foto con cinta…) con texto que se escribe encima.
+const Note: React.FC<{e: El; t: number}> = ({e, t}) => {
+  const p = spr(t, e.at, 1.8, 0.5), o = outK(t, e);
+  const text: string = e.text ?? '';
+  const n = Math.floor(clamp((t - e.at - 0.35) * (e.speed ?? 22), 0, text.length));
+  const font = e.font ?? 'hand';
+  return (
+    <div style={{position: 'absolute', left: e.x, top: e.y, width: e.w ?? 520, opacity: o, transform: `translate(-50%,-50%) translateY(${(1 - p) * -700}px) rotate(${(e.rot ?? -3) + (1 - p) * -14}deg)`, filter: 'drop-shadow(0 18px 24px rgba(0,0,0,0.35))'}}>
+      <Img src={staticFile(e.src)} style={{width: '100%', display: 'block'}} />
+      {text && <div style={{position: 'absolute', left: `${(e.tx ?? 0.5) * 100}%`, top: `${(e.ty ?? 0.5) * 100}%`, width: `${(e.tw ?? 0.8) * 100}%`, transform: 'translate(-50%,-50%)', textAlign: 'center', fontFamily: FK[font], fontSize: (e.size ?? 60) * (FSCALE[font] ?? 1), color: e.color ?? C.ink, lineHeight: 1.1, whiteSpace: 'pre-wrap'}}>{text.slice(0, n)}<span style={{opacity: 0}}>{text.slice(n)}</span></div>}
     </div>
   );
 };
@@ -136,6 +180,9 @@ const Cut: React.FC<{e: El; t: number}> = ({e, t}) => {
   return (
     <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%,-50%) translateY(${fl}px) scale(${s * (e.flip ? -1 : 1)}, ${s}) rotate(${(e.rot ?? 0) + Math.sin(t * 1.1 + e.x) * 1.5}deg)`, filter: STICKER}}>
       <Img src={staticFile(e.src)} style={{height: e.h ?? 400, display: 'block'}} />
+      {e.shine != null && t > e.shine && t < e.shine + 1.6 && (
+        <div style={{position: 'absolute', inset: 0, WebkitMaskImage: `url(${staticFile(e.src)})`, WebkitMaskSize: '100% 100%', background: `linear-gradient(115deg, transparent ${lerp(-40, 110, eio(t, e.shine, 1.5)) - 18}%, rgba(255,246,214,0.95) ${lerp(-40, 110, eio(t, e.shine, 1.5))}%, transparent ${lerp(-40, 110, eio(t, e.shine, 1.5)) + 18}%)`}} />
+      )}
       {e.label && <div style={{position: 'absolute', left: `${e.label.fx * 100}%`, top: `${e.label.fy * 100}%`, transform: `translate(-50%,-50%) rotate(${e.label.rot ?? 0}deg)`, fontFamily: F.anton, fontSize: (e.h ?? 400) * (e.label.size ?? 0.18), color: e.label.color ?? C.red, letterSpacing: 6, opacity: clamp((t - (e.label.at ?? e.at + 0.4)) / 0.2)}}>{e.label.text}</div>}
     </div>
   );
@@ -149,10 +196,11 @@ const Tu: React.FC<{e: El; t: number}> = ({e, t}) => (
 
 const Write: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => {
   const n = Math.floor(clamp((t - e.at) * (e.speed ?? 24), 0, e.text.length));
-  const font = e.k === 'marker' ? F.marker : F.hand;
+  const fk: string = e.font ?? (e.k === 'marker' ? 'marker' : 'hand');
+  const font = FK[fk];
   const color = e.color ?? (e.k === 'marker' ? C.red : light ? C.ink : C.cream);
   return (
-    <div style={{position: 'absolute', left: e.x, top: e.y, width: e.w, transform: `translate(-50%,-50%) rotate(${e.rot ?? 0}deg)`, opacity: outK(t, e), fontFamily: font, fontSize: (e.size ?? 72) * (e.k === 'hand' ? 1.32 : 1.12), color: e.box ? (e.color ?? C.ink) : color, whiteSpace: e.w ? 'normal' : 'pre', textAlign: 'center', lineHeight: 1.05, ...(e.box ? {background: e.box, padding: '10px 34px 14px', borderRadius: 10, boxShadow: '0 16px 30px rgba(0,0,0,0.4)'} : {})}}>
+    <div style={{position: 'absolute', left: e.x, top: e.y, width: e.w, transform: `translate(-50%,-50%) rotate(${e.rot ?? 0}deg)`, opacity: outK(t, e), fontFamily: font, letterSpacing: fk === 'type' ? 2 : undefined, fontSize: (e.size ?? 72) * (FSCALE[fk] ?? 1), color: e.box ? (e.color ?? C.ink) : color, whiteSpace: e.w ? 'normal' : 'pre', textAlign: 'center', lineHeight: 1.05, ...(e.box ? {background: e.box, padding: '10px 34px 14px', borderRadius: 10, boxShadow: '0 16px 30px rgba(0,0,0,0.4)'} : {})}}>
       {e.text.slice(0, n)}<span style={{opacity: 0}}>{e.text.slice(n)}</span>
     </div>
   );
@@ -162,10 +210,10 @@ const Title: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => {
   const p = spr(t, e.at, 2, 0.5) * outK(t, e);
   const acc: string = e.acc ?? '';
   const parts = acc && e.text.includes(acc) ? e.text.split(acc) : [e.text];
-  const col = light ? C.ink : '#fff';
+  const col = e.color ?? (light ? C.ink : '#fff');
   const box = e.box ?? C.red;
   return (
-    <div style={{position: 'absolute', left: e.x ?? 960, top: e.y ?? 540, transform: `translate(-50%,-50%) scale(${p}) rotate(${e.rot ?? -2}deg)`, fontFamily: F.anton, fontSize: e.size ?? 130, color: col, whiteSpace: 'nowrap', letterSpacing: 2, textShadow: light ? 'none' : '0 8px 24px rgba(0,0,0,0.5)'}}>
+    <div style={{position: 'absolute', left: e.x ?? 960, top: e.y ?? 540, transform: `translate(-50%,-50%) scale(${p}) rotate(${e.rot ?? -2}deg)`, fontFamily: FK[e.font ?? 'anton'], fontSize: e.size ?? 130, color: col, whiteSpace: 'nowrap', letterSpacing: e.font === 'serif' ? 8 : 2, textShadow: light ? 'none' : '0 8px 24px rgba(0,0,0,0.5)'}}>
       {parts.length === 2 ? (
         <>
           {parts[0]}
@@ -181,7 +229,7 @@ const Stamp: React.FC<{e: El; t: number}> = ({e, t}) => {
   const s = lerp(2.4, 1, eo(t, e.at, 0.14));
   const color = e.color ?? C.red;
   return (
-    <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%,-50%) rotate(${e.rot ?? -10}deg) scale(${s})`, opacity: clamp((t - e.at) / 0.06) * outK(t, e), border: `9px solid ${color}`, borderRadius: 14, padding: '6px 30px', fontFamily: F.anton, fontSize: e.size ?? 90, color, letterSpacing: 4, whiteSpace: 'nowrap', background: 'rgba(255,255,255,0.08)', boxShadow: `0 0 30px ${color}44`}}>
+    <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%,-50%) rotate(${e.rot ?? -10}deg) scale(${s})`, opacity: clamp((t - e.at) / 0.06) * outK(t, e), border: `9px solid ${color}`, borderRadius: 14, padding: '6px 30px', fontFamily: FK[e.font ?? 'anton'], fontSize: e.size ?? 90, color, letterSpacing: 4, whiteSpace: 'nowrap', background: 'rgba(255,255,255,0.08)', boxShadow: `0 0 30px ${color}44`}}>
       {e.text}
     </div>
   );
@@ -311,6 +359,7 @@ const List: React.FC<{e: El; t: number}> = ({e, t}) => {
           <div key={k} style={{position: 'absolute', left: 90, top, height: rowH, display: 'flex', alignItems: 'center', fontFamily: F.hand, fontSize: 64, color: C.blue}}>
             {r.text.slice(0, n)}
             {r.mark === 'strike' && mp > 0 && <div style={{position: 'absolute', left: -10, top: rowH / 2, width: `${mp * 105}%`, height: 9, background: C.red, borderRadius: 5, transform: 'rotate(-2deg)'}} />}
+            {r.mark === 'star' && mp > 0 && <span style={{marginLeft: 22, fontFamily: F.emoji, fontSize: 54, display: 'inline-block', transform: `scale(${spr(t, r.markAt!, 3, 0.5)})`}}>⭐</span>}
             {r.mark === 'check' && mp > 0 && <div style={{position: 'absolute', left: -70, top: rowH / 2 - 40, fontFamily: F.marker, fontSize: 70, color: C.green, transform: `scale(${spr(t, r.markAt!, 3, 0.5)})`}}>✓</div>}
           </div>
         );
@@ -366,6 +415,38 @@ const Doodle: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => 
         <line x1="0" y1="40" x2={95 * Math.sin((ang * Math.PI) / 180)} y2={40 - 95 * Math.cos((ang * Math.PI) / 180)} stroke={ink} strokeWidth="9" strokeLinecap="round" /><circle cx="0" cy="40" r="13" fill={ink} /></g>);
       break;
     }
+    case 'ciclo': {
+      // círculo de 4 flechas (el círculo de las expectativas); cada flecha aparece en su tiempo (checks) y el círculo puede girar y acelerar
+      const tt = Math.max(0, t - e.at), rot = (e.spin ?? 0) * tt + (e.accel ?? 0) * tt * tt;
+      const ck: (number | null)[] = e.checks ?? [e.at, e.at, e.at, e.at];
+      g = (<g transform={`rotate(${rot})`}>{[0, 1, 2, 3].map((k) => {
+        const a0 = (k * 90 - 80) * Math.PI / 180, a1 = (k * 90 - 10) * Math.PI / 180, R = 100;
+        const x0 = R * Math.cos(a0), y0 = R * Math.sin(a0), x1 = R * Math.cos(a1), y1 = R * Math.sin(a1);
+        const pk = ck[k] == null ? 0 : eio(t, ck[k]!, 0.45);
+        const hx = x1 - 22 * Math.cos(a1 - 1.1), hy = y1 - 22 * Math.sin(a1 - 1.1), gx = x1 - 22 * Math.cos(a1 + 0.5 + Math.PI / 2), gy = y1 - 22 * Math.sin(a1 + 0.5 + Math.PI / 2);
+        return (<g key={k} opacity={pk > 0 ? 1 : 0}><path d={`M ${x0} ${y0} A ${R} ${R} 0 0 1 ${x1} ${y1}`} fill="none" stroke={e.color ?? C.red} strokeWidth="11" strokeLinecap="round" strokeDasharray="200" strokeDashoffset={200 * (1 - pk)} />
+          {pk > 0.95 && <path d={`M ${hx} ${hy} L ${x1} ${y1} L ${gx} ${gy}`} fill="none" stroke={e.color ?? C.red} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />}</g>);
+      })}</g>);
+      break;
+    }
+    case 'brote': {
+      // brote que crece: tallo que se dibuja y dos hojas que se abren
+      const gr = eio(t, e.at + 0.2, e.run ?? 1.6), l1 = spr(t, e.at + (e.run ?? 1.6) * 0.55, 2.4, 0.5), l2 = spr(t, e.at + (e.run ?? 1.6) * 0.8, 2.4, 0.5);
+      g = (<g><path d="M -70 110 Q 0 96 70 110" fill="none" stroke="#7a4b2a" strokeWidth="12" strokeLinecap="round" />
+        <path d="M 0 108 C -6 60 8 20 0 -60" fill="none" stroke="#3aa35b" strokeWidth="11" strokeLinecap="round" strokeDasharray="190" strokeDashoffset={190 * (1 - gr)} />
+        <path d="M 0 -20 C -30 -40 -70 -40 -80 -10 C -50 0 -20 -2 0 -20 Z" fill="#4cc36e" stroke={ink} strokeWidth="5" transform={`scale(${l1})`} style={{transformOrigin: '0px -20px'}} />
+        <path d="M 0 -55 C 30 -80 70 -78 82 -48 C 50 -36 22 -38 0 -55 Z" fill="#4cc36e" stroke={ink} strokeWidth="5" transform={`scale(${l2})`} style={{transformOrigin: '0px -55px'}} /></g>);
+      break;
+    }
+    case 'calendario': {
+      // calendario con días que se tachan con X roja (checks)
+      const ck: (number | null)[] = e.checks ?? [];
+      g = (<g><rect x="-130" y="-110" width="260" height="220" rx="14" fill="#fffdf6" stroke={ink} strokeWidth="7" /><rect x="-130" y="-110" width="260" height="48" rx="14" fill={C.red} />
+        {Array.from({length: 12}).map((_, k) => { const cx = -95 + (k % 4) * 63, cy = -35 + Math.floor(k / 4) * 50; const c = ck[k];
+          return (<g key={k}><rect x={cx - 22} y={cy - 18} width="44" height="36" rx="5" fill="none" stroke="#c9c2b0" strokeWidth="3" />
+            {c != null && t > c && <g stroke={C.red} strokeWidth="7" strokeLinecap="round"><line x1={cx - 16} y1={cy - 13} x2={cx - 16 + 32 * eo(t, c, 0.15)} y2={cy - 13 + 26 * eo(t, c, 0.15)} /><line x1={cx + 16} y1={cy - 13} x2={cx + 16 - 32 * eo(t, c + 0.1, 0.15)} y2={cy - 13 + 26 * eo(t, c + 0.1, 0.15)} /></g>}</g>); })}</g>);
+      break;
+    }
     case 'trebol': g = (<g>{[0, 90, 180, 270].map((r) => <circle key={r} cx={0} cy={-38} r="34" fill="#3aa35b" stroke={ink} strokeWidth="5" transform={`rotate(${r})`} />)}<path d="M 0 0 Q 10 60 -10 110" stroke="#3aa35b" strokeWidth="10" fill="none" /></g>); break;
     default: g = null;
   }
@@ -378,6 +459,7 @@ const Elem: React.FC<{e: El; t: number; light: boolean}> = ({e, t, light}) => {
   if (!vis(t, e)) return null;
   switch (e.k) {
     case 'card': return <Card e={e} t={t} />;
+    case 'note': return <Note e={e} t={t} />;
     case 'cut': return <Cut e={e} t={t} />;
     case 'tu': return <Tu e={e} t={t} />;
     case 'hand': case 'marker': return <Write e={e} t={t} light={light} />;
@@ -418,12 +500,19 @@ const trStyle = (type: string, p: number, VW = 1920, VH = 1080): React.CSSProper
     case 'up': return {transform: `translateY(${(1 - p) * VH}px)`, boxShadow: '0 -40px 60px rgba(0,0,0,0.5)'};
     case 'page': return {transform: `perspective(2200px) rotateY(${(1 - p) * -95}deg)`, transformOrigin: '0% 50%'};
     case 'zoom': return {transform: `scale(${0.6 + 0.4 * p})`, opacity: p};
+    case 'iris': return {clipPath: `circle(${p * 120}% at 50% 50%)`};
+    case 'rasgado': {
+      // hoja que se rasga: la escena nueva entra por la izquierda con un borde irregular
+      const X = p * (VW + 160) - 80, N = 28;
+      const edge = Array.from({length: N + 1}).map((_, k) => `${X + (hash(k * 7.1) - 0.5) * 70 + Math.sin(k * 1.7) * 18}px ${(k / N) * VH}px`);
+      return {clipPath: `polygon(0 0, ${edge.join(', ')}, 0 ${VH}px)`};
+    }
     case 'dissolve': default: return {opacity: p};
   }
 };
 
 export const CollageTrack: React.FC<{plan: Plan}> = ({plan}) => {
-  useFonts();
+  useFonts(plan.fonts);
   const frame = useCurrentFrame();
   const {fps, width: VW, height: VH} = useVideoConfig();
   const T = frame / fps;
@@ -448,6 +537,9 @@ export const CollageTrack: React.FC<{plan: Plan}> = ({plan}) => {
           </Sequence>
         );
       })}
+      {plan.grain && (
+        <AbsoluteFill style={{pointerEvents: 'none', backgroundImage: `url(${staticFile(plan.grain.src)})`, backgroundSize: `${plan.grain.size ?? 1400}px auto`, backgroundPosition: `${Math.round(hash(Math.floor(frame / 3)) * 600)}px ${Math.round(hash(Math.floor(frame / 3) + 0.37) * 400)}px`, mixBlendMode: 'overlay', opacity: plan.grain.op ?? 0.22}} />
+      )}
     </AbsoluteFill>
   );
 };

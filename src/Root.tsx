@@ -36,6 +36,7 @@ import {DedicasMiniShort} from './dedicas/MiniShorts';
 import {PruebaCollage} from './estilo/PruebaCollage';
 import {DedicasCollage, dedicasCollagePlan} from './collage/Dedicas';
 import {SubempleoCollage, subempleoCollagePlan} from './collage/Subempleo';
+import {PigmalionCollage, pigmalionCollagePlan} from './collage/Pigmalion';
 import {SubempleoCollageMini, SubempleoCollageShort, subempleoCollageShorts} from './collage/SubempleoShorts';
 import {DedicasCollageMini, DedicasCollageShort, dedicasCollageShorts} from './collage/DedicasShorts';
 import {Thumb2 as BurnoutThumb2, Thumb3Opt as BurnoutThumb3Opt} from './burnout/Thumbs2';
@@ -143,6 +144,7 @@ export const Root: React.FC = () => (
       <Composition key={`scm${n}`} id={`ElSubempleoCollageMiniaturaShort${n}`} component={SubempleoCollageMini} defaultProps={{n}} durationInFrames={1} fps={30} width={1080} height={1920} />
     ))}
     <Composition id="ElSubempleoCollage" component={SubempleoCollage} durationInFrames={Math.max(1, Math.round(subempleoCollagePlan.duration * 30))} fps={30} width={1920} height={1080} />
+    <Composition id="ElEfectoPigmalionCollage" component={PigmalionCollage} durationInFrames={Math.max(1, Math.round(pigmalionCollagePlan.duration * 30))} fps={30} width={1920} height={1080} />
     <Composition id="AQueTeDedicasCollage" component={DedicasCollage} durationInFrames={Math.round(dedicasCollagePlan.duration * 30)} fps={30} width={1920} height={1080} />
     {[1, 2, 3].map((n) => (
       <Composition key={`dcm${n}`} id={`AQueTeDedicasCollageMiniaturaShort${n}`} component={DedicasCollageMini} defaultProps={{n}} durationInFrames={1} fps={30} width={1080} height={1920} />

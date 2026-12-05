@@ -56,6 +56,7 @@ def armar(scenes, spec, audio_end, end_screen=12.0, src_bg=None):
                 e['text'] = mayuscula(e['text'])  # regla del creador: las notas empiezan con mayúscula
             e['at'] = when(e.get('at', 0), e.get('k'))
             if 'out' in e: e['out'] = when(e['out'], 'out')
+            if 'shine' in e: e['shine'] = when(e['shine'], 'shine')  # brillo que barre un recorte
             if e.get('k') == 'list':
                 e['rows'] = [dict(r, at=when(r.get('at', 0)), **({'markAt': when(r['markAt'])} if 'markAt' in r else {})) for r in e['rows']]
             if e.get('k') == 'doodle' and 'checks' in e:
