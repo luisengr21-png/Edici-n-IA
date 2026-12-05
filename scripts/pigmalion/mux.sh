@@ -21,7 +21,7 @@ voz() { # voz <entrada> <duración> <salida.m4a>: normalización en dos pasadas
   mlra=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['input_lra'])")
   mth=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['input_thresh'])")
   off=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['target_offset'])")
-  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-12:TP=-1:LRA=9:measured_I=$mi:measured_TP=$mtp:measured_LRA=$mlra:measured_thresh=$mth:offset=$off:linear=true,aresample=192000,alimiter=limit=0.88:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 160k -ar 48000 "$3"
+  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-12:TP=-1:LRA=9:measured_I=$mi:measured_TP=$mtp:measured_LRA=$mlra:measured_thresh=$mth:offset=$off:linear=true,aresample=192000,alimiter=limit=0.76:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 256k -ar 48000 "$3"
 }
 
 mezcla() { # mezcla <voz.wav> <music.wav> <sfx.wav> <duración> <salida.m4a>
@@ -42,6 +42,15 @@ if [[ $QUE == largo || $QUE == todo ]]; then
   rm -rf $P
   ffmpeg -y -hide_banner -loglevel error -i "$V" -i out/pigmalion-collage-mezcla.m4a -map 0:v:0 -map 1:a:0 -c:v libx264 -preset faster -crf 18 -pix_fmt yuv420p -c:a copy -movflags +faststart -t "$T" out/el-efecto-pigmalion_alta-calidad.mp4
   echo "largo: $OUT/el-efecto-pigmalion.mp4 (video ${VB} kbps) y out/el-efecto-pigmalion_alta-calidad.mp4"
+fi
+
+if [[ $QUE == audio ]]; then  # solo vuelve a mezclar el audio y lo cambia en los videos ya hechos (sin recodificar la imagen)
+  V=out/pigmalion-collage-mudo.mp4; T=$(dur "$V")
+  mezcla $AUD/largo_narracion_completa.wav out/pigmalion-collage-music.wav out/pigmalion-collage-sfx.wav "$T" out/pigmalion-collage-mezcla.m4a
+  for f in "$OUT/el-efecto-pigmalion.mp4" out/el-efecto-pigmalion_alta-calidad.mp4; do
+    ffmpeg -y -hide_banner -loglevel error -i "$f" -i out/pigmalion-collage-mezcla.m4a -map 0:v:0 -map 1:a:0 -c copy -movflags +faststart -t "$T" out/pigmalion-tmp-remux.mp4 && mv out/pigmalion-tmp-remux.mp4 "$f"
+  done
+  echo "audio cambiado en el largo"
 fi
 
 if [[ $QUE == shorts || $QUE == todo ]]; then

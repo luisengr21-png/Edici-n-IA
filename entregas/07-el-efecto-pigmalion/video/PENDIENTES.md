@@ -15,7 +15,7 @@
 11. **4:36:** la lupa se movió arriba del círculo, ya no se encima.
 
 - **Texturas y letras:** quedaron como regla en CLAUDE.md para los siguientes videos.
-- **Volumen nuevo:** VOLUMEN_NUEVO.
+- **Volumen nuevo:** −12.1 LUFS en el largo y en los 3 shorts, sin picos que se pasen. El audio ahora va en mayor calidad (256 kbps).
 - **Alta calidad en tu Drive:** DRIVE_NUEVO
 
 ## Entregado (5 dic)
@@ -35,7 +35,7 @@
   - recortes con borde blanco, tarjetas, sellos, notas, flechas, gráficas y dibujitos, sincronizados con la voz;
   - nunca el mismo fondo ni la misma transición en dos escenas seguidas, y el azul marino solo en 4;
   - dos escenas que duraban más de 12 s con el mismo fondo se partieron en dos.
-- **Volumen:** −14.5 LUFS en el largo, con picos de −2.8 dB; entre −14.4 y −14.7 en los shorts.
+- **Volumen:** −12.1 LUFS en el largo y en los shorts (antes −14.5).
 
 ## Lo nuevo de este video: texturas y letras
 
