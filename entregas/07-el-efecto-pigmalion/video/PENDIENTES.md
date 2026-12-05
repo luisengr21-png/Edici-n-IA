@@ -68,7 +68,7 @@ Usé los recursos que subiste, cada uno en su escena.
   | 4:13 – final · ¿Quién te está esculpiendo? | «Every Dawn» (David Celeste) |
 
   Shorts: el 1 con «Occurrence», el 2 con «Algo Así» y el 3 con «Life on the Lake».
-- **Efectos:** EFECTOS_CUENTA.
+- **Efectos:** 180 en el largo (14, 20 y 20 en los shorts).
   - Los de siempre: sellos, papel, swish, página, flash, pops, marcador, palomitas, brillos y golpes graves solo en los titulares fuertes.
   - Nuevos para este video: hoja que se rasga, círculo que se abre, cincel sobre piedra (la estatua), silbato, balón, chillido de rata, dados y máquina de escribir en las notas.
 - **Volúmenes:** los que ajustaste. La voz va +8 dB sobre la música y los efectos. Ningún efecto pasa a la voz: el más fuerte queda unos 6 dB por debajo.
