@@ -97,7 +97,7 @@ Usé los recursos que subiste, cada uno en su escena.
 ### Short 1 · `short_01_lo-que-esperan-de-ti.mp4`
 - **Título:** efecto Pigmalión: lo que esperan de ti te puede cambiar 😳
 - **Descripción:** Lo que otros creen de ti cambia cómo te tratan… y eso cambia lo que tú crees de ti 🔁 Para bien o para mal ✨ #EfectoPigmalion #Psicologia #Autoestima #Shorts
-- **Miniatura:** la estatua con un martillo de escultor 🔨 sobre mármol, con «¿QUIÉN TE ESCULPE?».
+- **Miniatura:** la estatua con un martillo de escultor 🔨 sobre pizarrón azul (antes mármol, se confundía con la estatua), con «¿QUIÉN TE ESCULPE?».
 
 ### Short 2 · `short_02_el-entrenador-que-ya-sabia.mp4`
 - **Título:** El entrenador que "ya sabía" quién iba a fallar 🏀
@@ -107,7 +107,7 @@ Usé los recursos que subiste, cada uno en su escena.
 ### Short 3 · `short_03_las-ratas-listas.mp4`
 - **Título:** El experimento de las ratas "inteligentes" (que no lo eran) 🐀
 - **Descripción:** Unas ratas iguales… y unas aprendieron mucho más rápido 🤯 Lo mismo pasó con unos niños de primaria. La razón te va a sorprender 🌱 #Psicologia #Experimento #EfectoPigmalion #Shorts
-- **Miniatura:** el laberinto con la rata y un birrete 🎓 sobre acuarela, con «TODAS IGUALES».
+- **Miniatura:** el laberinto con la rata y un birrete 🎓 sobre cartón oscuro (antes acuarela, se confundía con la rata), con «TODAS IGUALES».
 
 ## Qué necesito de ti
 

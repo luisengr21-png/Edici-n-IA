@@ -158,11 +158,11 @@ def build(n):
 
 # ── Miniaturas (1080×1920): un elemento fuerte y un texto de 2 a 4 palabras que complementa el título ──
 MINI = {
- 1: ('mármol', [cut(ESTATUA, x=CX, y=760, h=1150), emo('🔨', 0, 850, 420, 190, rot=-20),
+ 1: ('pizarrón azul', [cut(ESTATUA, x=CX, y=760, h=1150), emo('🔨', 0, 850, 420, 190, rot=-20),
                 title('¿QUIÉN TE ESCULPE?', 0, acc='ESCULPE', x=CX, y=1420, size=104, rot=-3)]),
  2: ('mármol oscuro', [cut(LUIS, x=300, y=760, h=900), cut(CARLOS, x=790, y=760, h=900), emo('⭐', 0, 160, 330, 150), emo('🌧️', 0, 930, 330, 150),
                        title('¿BUEN OJO?', 0, acc='OJO', x=CX, y=1400, size=170, rot=-3)]),
- 3: ('acuarela', [card(LABER, x=CX, y=560, w=1000, h=564, rot=-3), cut(RATA, x=CX, y=980, h=420), emo('🎓', 0, CX, 760, 170),
+ 3: ('cartón oscuro', [card(LABER, x=CX, y=560, w=1000, h=564, rot=-3), cut(RATA, x=CX, y=980, h=420), emo('🎓', 0, CX, 760, 170),
                   title('TODAS IGUALES', 0, acc='IGUALES', x=CX, y=1420, size=130, rot=-3)]),
 }
 
