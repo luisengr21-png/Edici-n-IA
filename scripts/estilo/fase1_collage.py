@@ -28,6 +28,10 @@ FONDOS = {
     'espacio': 'Espacio con estrellas',
     'pintura': 'Pintura antigua de fondo',
     'desenfocado': 'Imagen desenfocada con color encima',
+    # texturas reales (paquete de Envato de cada video)
+    'mármol': 'Textura de mármol',
+    'periódico': 'Textura de periódico viejo (con una capa clara encima)',
+    'fieltro verde': 'Fieltro verde de mesa de juego',
 }
 NAVY = {'pizarrón azul'}
 EXT = {'recorte': 'png', 'ilustracion': 'png', 'pintura': 'jpg', 'foto': 'jpg', 'video': 'mp4'}
@@ -153,7 +157,7 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', reutilizables=
     L.append('**Audio:** voz en off, música de fondo y efectos de sonido de Epidemic Sound (regla del canal); los efectos nunca superan la voz.')
     L.append('**Estilo:** collage (ver CLAUDE.md, «Estilo de edición collage»). Cada escena se arma por capas sobre su fondo; dentro de ella cambia algo cada 2 a 4 s. El fondo nunca se repite en dos escenas seguidas.\n')
     L.append('## Leyenda')
-    L.append('- **Fondo:** lo hago yo con código (papel, cuadrícula, pizarrón, espacio), salvo «pintura» y «desenfocado», que usan un recurso tuyo.')
+    L.append('- **Fondo:** lo hago yo con código (papel, cuadrícula, pizarrón, espacio), salvo «pintura» y «desenfocado», que usan un recurso tuyo, y «mármol», «periódico» y «fieltro verde», que salen del paquete de texturas de Envato (`08_fuentes_y_texturas.md`). En la Fase 2, casi todos los fondos llevan textura real.')
     L.append('- **Recursos que me mandas:**')
     L.append('  - `recorte_NNN.png`: PNG sin fondo; yo le pongo el borde blanco tipo estampa;')
     L.append('  - `ilustracion_NNN.png`: en el estilo de la miniatura;')

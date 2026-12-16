@@ -1,0 +1,106 @@
+# ¿Y si te haces rico de golpe? — Títulos y descripción
+
+## 10 títulos (con palabras clave)
+
+Cada título va pensado para una miniatura: la miniatura plantea algo y el título lo completa, **sin repetir su texto**.
+- **Palabras clave:** ganar la lotería, ganadores de la lotería, qué hacer si te ganas la lotería, hacerse rico, síndrome de riqueza repentina, conservar una fortuna.
+- **Minúsculas:** algunas van al inicio en minúsculas («ganadores de la lotería:», «síndrome de riqueza repentina:») para que se lean como búsqueda.
+
+| # | Título | Miniatura con la que combina | Caracteres |
+|---|---|---|---|
+| 1 | ganadores de la lotería: por qué tantos lo pierden todo | 1 · El boleto en llamas («GANÓ… Y LO PERDIÓ») | 55 |
+| 2 | Qué hacer si te ganas la lotería (y qué NO hacer) | 2 · El maletín que se vacía («¿Y AHORA QUÉ?») | 49 |
+| 3 | La "maldición" de la lotería: mito o realidad | 3 · La bola dorada rota («EL PREMIO MALDITO») | 45 |
+| 4 | Rico de la noche a la mañana… y quebrado en 5 años | 4 · La caja fuerte vacía («NO DURÓ NADA») | 50 |
+| 5 | síndrome de riqueza repentina: el problema de hacerse rico | 5 · El fajo con mecha («RICO DE GOLPE») | 58 |
+| 6 | El error que arruina a los ganadores de la lotería | 6 · La ficha que derrumba la torre («NO APUESTES») | 50 |
+| 7 | Si ganas la lotería, no le digas a NADIE (esto pasa) | 7 · El boleto con antifaz («COBRA ESCONDIDO») | 52 |
+| 8 | Cómo conservar una fortuna (lo que hacen los ricos) | 8 · El reloj de arena de oro («SE ACABA RÁPIDO») | 51 |
+| 9 | Qué pasa cuando ganas la lotería (historias reales) | 9 · El trébol marchito («LA SUERTE NO DURA») | 51 |
+| 10 | 6 pasos si un día te haces millonario de golpe | 10 · El candado dorado («PROTEGE TU FORTUNA») | 46 |
+
+**Recomendado para empezar:** el **2** con la miniatura 2: «qué hacer si te ganas la lotería» es justo lo que la gente busca, y la miniatura plantea la pregunta. Para una prueba A/B, el **1** con la miniatura 1 (la imagen más fuerte).
+
+---
+
+## Descripción
+
+¿Alguna vez soñaste con ganarte la lotería? 🎟️ Hoy vemos qué pasa de verdad cuando alguien se hace **rico de golpe**… y por qué conservar el dinero puede ser más difícil que ganarlo.
+
+En este video 👇
+- el «síndrome de la riqueza repentina» y el mito del 70 % 🧠;
+- las 3 trampas que se comen las fortunas: apostar, las demandas y presumir 🎲⚖️🛥️;
+- historias reales: la mujer que ganó dos veces, el economista que compró todos los boletos y el ganador que cobró disfrazado 🎭;
+- el plan en 6 pasos que usan los ricos para proteger su dinero 🔒;
+- y un dato de Steve Jobs que seguro no conocías 🎬
+
+Y cuéntame en los comentarios: si mañana te ganaras la lotería, ¿qué es lo primero que harías? 😄
+
+> Este video es solo para entretenerte y aprender cómo funciona el dinero; no es asesoría financiera ni legal.
+
+#GanarLaLoteria #Dinero #FinanzasPersonales #Curiosidades #Millonarios
+
+⏱️ Capítulos (aproximados; se ajustan al grabar la voz)
+0:00 Felicidades, ganaste
+0:58 El síndrome del nuevo rico
+3:02 Trampa 1: apostar
+5:31 Trampa 2: las demandas
+6:37 Trampa 3: gastar para presumir
+8:32 El plan en 6 pasos
+12:51 El verdadero paso uno
+
+> Narración generada con IA (ElevenLabs). Música y efectos de sonido: Epidemic Sound. Imágenes y clips: material con licencia del creador.
+
+---
+
+### Fuentes
+- Hankins, S., Hoekstra, M. y Skiba, P. M. (2011). «The Ticket to Easy Street? The Financial Consequences of Winning the Lottery». *Review of Economics and Statistics*, 93(3).
+- Lindqvist, E., Östling, R. y Cesarini, D. (2020). «Long-Run Effects of Lottery Wealth on Psychological Well-Being». *Review of Economic Studies*, 87(6).
+- National Endowment for Financial Education (2018). Aclaración sobre la cifra del «70 % de los ganadores que quiebran».
+- Goldbart, S. y DiFuria, J., Money, Meaning & Choices Institute: el término «sudden wealth syndrome» (síndrome de la riqueza repentina).
+- Notas de prensa sobre Evelyn Adams, Stefan Mandel (NPR), William «Bud» Post (Pittsburgh Post-Gazette), Jack Whittaker (CBS News), Edwin Castro (NBC News), «A. Campbell» (CBS News) y la fortuna de Steve Jobs (Fortune).
+
+---
+
+## Shorts: título y descripción
+
+Listos para copiar al subir cada short. La miniatura de cada uno se entrega en la Fase 2, en `video/`, con el mismo número.
+
+### Short 1 · `video/short_01_gano-dos-veces.mp4`
+
+**Título**
+```
+Ganó la lotería DOS veces… y lo perdió todo 😳
+```
+
+**Descripción**
+```
+En 1985 se ganó la lotería. En 1986… ¡otra vez! 🎟️🎟️ Pero había un problema que ningún premio podía arreglar 🎲
+#Loteria #GanadoresDeLaLoteria #Dinero #Curiosidades #Shorts
+```
+
+### Short 2 · `video/short_02_compro-todos-los-boletos.mp4`
+
+**Título**
+```
+El hombre que compró TODOS los boletos de la lotería 🎟️
+```
+
+**Descripción**
+```
+¿Ganar la lotería a la segura? Un economista lo hizo… 14 veces 🤯 Hasta que cambiaron las reglas 😅
+#Loteria #Matematicas #Curiosidades #Dinero #Shorts
+```
+
+### Short 3 · `video/short_03_haz-esto-primero.mp4`
+
+**Título**
+```
+Si ganas la lotería, haz esto primero 🤫
+```
+
+**Descripción**
+```
+El premio más grande de la historia… y todo el mundo supo quién lo ganó 😬 Otro ganador lo resolvió con un disfraz 🎭
+#Loteria #Dinero #Curiosidades #GanarLaLoteria #Shorts
+```
