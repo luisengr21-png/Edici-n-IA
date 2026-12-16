@@ -35,11 +35,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
-| 0:00–0:05 | Tarjeta de la tómbola; cae el boleto y un sello «1985» | `escena_002.mp4`, `recorte_002.png` | «¿SUERTE DOBLE?» (lo hago yo) |
-| 0:05–0:10 | Segundo boleto encima del primero; sello «¡OTRA VEZ!» y monedas que caen | `recorte_002.png`, `recorte_001.png` | — |
-| 0:10–0:16 | Sobre fieltro verde: fichas, dados y una gráfica en zigzag que cae | `recorte_023_a.png`, `recorte_023_b.png` | — |
-| 0:16–0:22 | El malecón de casinos de noche en tarjeta; luego la casa rodante con una nube con lluvia | `foto_028.jpg`, `recorte_028.png` | — |
-| 0:22–0:27 | Un trébol dibujado que se marchita sobre el boleto | `recorte_002.png` | — |
+| 0:00–0:05 | Tarjeta de la tómbola; cae el boleto y un sello «1985» | `escena_002.mp4`, `recorte_005_a.png` | «¿SUERTE DOBLE?» (lo hago yo) |
+| 0:05–0:10 | Segundo boleto encima del primero; sello «¡OTRA VEZ!» y monedas que caen | `recorte_005_a.png`, `recorte_054.png` | — |
+| 0:10–0:16 | Sobre fieltro verde: fichas, dados y una gráfica en zigzag que cae | `recorte_025_a.png`, `recorte_025_b.png` | — |
+| 0:16–0:22 | El malecón de casinos de noche en tarjeta; luego la casa rodante con una nube con lluvia | `foto_030.jpg`, `recorte_005_b.png` | — |
+| 0:22–0:27 | Un trébol dibujado que se marchita sobre el boleto | `recorte_005_a.png` | — |
 
 ---
 
@@ -62,8 +62,8 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 |---|---|---|---|
 | 0:00–0:05 | Signo de pregunta gigante que gira sobre la tómbola | `escena_002.mp4` | «¿LOTERÍA HACKEADA?» (lo hago yo) |
 | 0:05–0:10 | Ficha de máquina de escribir con su nombre y fórmulas dibujadas alrededor | — | — |
-| 0:10–0:16 | Cajas de cartón repletas de boletos; boletos que llueven | `recorte_039.png`, `recorte_002.png` | — |
-| 0:16–0:20 | Titular con el premio y monedas que caen | `recorte_001.png` | — |
+| 0:10–0:16 | Cajas de cartón repletas de boletos; boletos que llueven | `recorte_040.png`, `recorte_005_a.png` | — |
+| 0:16–0:20 | Titular con el premio y monedas que caen | `recorte_054.png` | — |
 | 0:20–0:27 | Catorce palomitas que se dibujan rápido; cae el sello «REGLAS NUEVAS» | — | — |
 
 ---
@@ -72,24 +72,24 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 **Título:** Si ganas la lotería, haz esto primero 🤫
 
-**Descripción:** El premio más grande de la historia… y todo el mundo supo quién lo ganó 😬 Otro ganador lo resolvió con un disfraz 🎭
+**Descripción:** El premio más grande de la historia… y todo el mundo supo quién lo ganó 😬 Otro ganador lo resolvió con un disfraz 🎭 ¿Tú qué harías?
 #Loteria #Dinero #Curiosidades #GanarLaLoteria #Shorts
 
 ### Guion
-> [MÁS RÁPIDO] Si un día te ganas la lotería, lo primero es… [PAUSA] no decirle a nadie.
-> [SORPRENDIDO] Edwin Castro se ganó el premio más grande de la historia: dos mil cuarenta millones de dólares. [MÁS LENTO] Pero en California el nombre del ganador es público… y todo el mundo se enteró.
-> [TONO IRÓNICO] En Jamaica, otro ganador lo resolvió a su manera: fue a cobrar con una máscara de película de terror, capa y guantes negros.
-> [MÁS LENTO] Porque cuando todos saben que tienes dinero… [SUSURRO] todos quieren un poco.
+> [MÁS RÁPIDO] Si mañana te ganas el Melate, lo primero que tienes que hacer es… [PAUSA] cerrar la boca.
+> [SORPRENDIDO] Edwin Castro se ganó el premio más grande de la historia: más de dos mil millones de dólares. [MÁS LENTO] Pero en California el nombre del ganador es público… y muy pronto todo el mundo sabía quién era.
+> [TONO IRÓNICO] En Jamaica, otro ganador lo resolvió a su manera: fue a cobrar con máscara de película de terror, capa y guantes negros.
+> [MÁS LENTO] Porque cuando todos saben que tienes dinero… [SUSURRO] de repente todos son tus primos.
 
-**Palabras:** 72 · **Duración estimada:** 31 s
+**Palabras:** 70 · **Duración estimada:** 30 s
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
-| 0:00–0:05 | «Tú» se tapa la boca; el boleto entra en un sobre que se cierra | `recorte_002.png`, `recorte_006_a.png` | «REGLA #1» (lo hago yo) |
+| 0:00–0:05 | «Tú» se tapa la boca; el boleto entra en un sobre que se cierra | `recorte_005_a.png`, `recorte_006_a.png` | «REGLA #1» (lo hago yo) |
 | 0:05–0:12 | Titular con el premio récord sobre papel de periódico | — | — |
-| 0:12–0:17 | Tarjeta de los fotógrafos con flash; sello «NOMBRE PÚBLICO» | `escena_060.mp4` | — |
-| 0:17–0:25 | El antifaz con una capa negra dibujada y un emoji asustado | `recorte_070.png` | — |
-| 0:25–0:31 | Manos que piden dinero entran desde los bordes hacia «Tú» | `recorte_006_b.png` | — |
+| 0:12–0:17 | Tarjeta de los fotógrafos con flash; sello «NOMBRE PÚBLICO» | `escena_058.mp4` | — |
+| 0:17–0:25 | El antifaz con una capa negra dibujada y un emoji asustado | `recorte_006_b.png` | — |
+| 0:25–0:31 | Manos que piden dinero entran desde los bordes hacia «Tú», cada una con una etiqueta «primo» | `recorte_070.png` | — |
 
 ---
 

@@ -36,7 +36,7 @@ Photorealistic conceptual photograph. A generic lottery ticket with no brand and
 - **Concepto:** un maletín abierto del que salen volando billetes hacia arriba, como si se escaparan.
 - **Composición:** el maletín abajo a la izquierda; los billetes suben en diagonal; el texto arriba a la derecha.
 - **Texto:** ¿Y AHORA **QUÉ**? (blanco, con «QUÉ» en rojo vivo)
-- **Título con el que combina:** Qué hacer si te ganas la lotería (y qué NO hacer)
+- **Título con el que combina:** Qué hacer si te ganas el Melate (y qué NO hacer)
 - **Prompt:**
 ```
 Photorealistic conceptual photograph. An open black leather briefcase in the lower left of the frame, with dollar bills flying out of it and swirling upward like they are escaping, warm golden light glowing from inside the briefcase. Solid deep midnight blue background, high contrast, dramatic rim light, sharp focus, cinematic. The upper right area is empty dark blue space for text. No text, no letters, no logos, no faces. 16:9, 1280x720.
@@ -86,7 +86,7 @@ Photorealistic conceptual photograph. A giant red casino chip with no logo falli
 - **Concepto:** un boleto de lotería genérico «disfrazado» con un antifaz negro, como un ladrón de caricatura.
 - **Composición:** el boleto de frente en el tercio izquierdo; el texto a la derecha.
 - **Texto:** COBRA **ESCONDIDO** (blanco, con «ESCONDIDO» en rojo vivo)
-- **Título con el que combina:** Si ganas la lotería, no le digas a NADIE (esto pasa)
+- **Título con el que combina:** Si te ganas la lotería, no le digas a NADIE (esto pasa)
 - **Prompt:**
 ```
 Photorealistic conceptual photograph. A generic lottery ticket with no brand and no readable text, standing upright on the left third of the frame, wearing a small black masquerade eye mask over its top part as if it were in disguise, playful but realistic, warm golden spotlight on it. Solid deep midnight blue background, strong contrast, sharp focus, cinematic. The right two thirds are empty dark blue space for text. No text, no letters, no logos. 16:9, 1280x720.
@@ -116,7 +116,7 @@ Photorealistic conceptual photograph. A large four-leaf clover on the left side 
 - **Concepto:** un candado dorado cerrado sobre un fajo de billetes, como si lo protegiera.
 - **Composición:** el fajo con el candado en el tercio izquierdo; el texto a la derecha.
 - **Texto:** PROTEGE TU **FORTUNA** (blanco, con «FORTUNA» en rojo vivo)
-- **Título con el que combina:** 6 pasos si un día te haces millonario de golpe
+- **Título con el que combina:** ¿Y si mañana te ganas el Melate? 6 pasos para no perderlo
 - **Prompt:**
 ```
 Photorealistic conceptual photograph. A shiny closed golden padlock resting on top of a thick stack of dollar bills wrapped with a heavy chain, on the left third of the frame, warm golden highlights on the metal. Solid deep midnight blue background, high contrast, dramatic studio lighting, sharp focus, cinematic. The right two thirds are empty dark blue space for text. No text, no letters, no logos. 16:9, 1280x720.

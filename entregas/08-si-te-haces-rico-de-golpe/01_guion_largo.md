@@ -2,10 +2,11 @@
 
 **Nicho:** dinero · finanzas personales · curiosidades
 **Narrador:** voz masculina en off (ElevenLabs, voz «BRIAN CM», la misma del canal)
-**Personaje en pantalla:** «Tú», con rostro ilustrado y sudadera mostaza (lo dibujo yo). En este video, «Tú» es el nuevo millonario.
-**Tono:** de amigo a amigo; divertido e irónico con las trampas, con suspenso en las historias de los ganadores y claro en el plan.
+**Personaje en pantalla:** «Tú», con rostro ilustrado y sudadera mostaza (lo dibujo yo). En este video, «Tú» es quien se acaba de ganar el Melate.
+**Tono:** de amigo a amigo, platicando con quien ve. Divertido en las trampas, con suspenso en las historias de los ganadores y claro en el instructivo.
+**Hilo del video:** al inicio le pido a la gente que cierre los ojos y «se gane» el Melate: 150 millones de pesos. Todo el video juega con ese premio imaginario, y el cierre regresa a ese momento.
 **Audio:** voz en off, música de fondo y efectos de sonido de Epidemic Sound (regla del canal); los efectos nunca superan la voz.
-**Extensión:** tu guion tenía unas 1,850 palabras; este tiene unas 2,070, con 8 historias y datos curiosos de ganadores de la lotería. Dura unos 14 minutos (ver «Duración» al final).
+**Extensión:** unas 1,880 palabras, unos 12 minutos y medio (ver «Conteo» al final).
 
 > Los subtítulos de sección y todo lo que va entre corchetes **no se narra**.
 > **Indicaciones de locución:**
@@ -18,136 +19,161 @@
 
 ---
 
-## SECCIÓN 0 · Gancho: "Felicidades, ganaste" · 0:00 – 0:58
+## SECCIÓN 0 · Gancho: "Cierra los ojos" · 0:00 – 1:04
 
-[ALEGRE] [MÁS RÁPIDO] Así que acabas de hacerte rico. Quizá compraste acciones de GameStop a cinco dólares, o Bitcoin a mil. O quizá lo hiciste a la antigua… y te ganaste la lotería. [PAUSA] Como sea, abres la app del banco y ahí están: millones de dólares mirándote.
+[MÁS LENTO] Haz algo por mí. Cierra los ojos tres segundos. [PAUSA LARGA] [SUSURRO] Ya puedes abrirlos.
 
-[TONO IRÓNICO] Felicidades. Le ganaste al sistema. [PAUSA] [MÁS LENTO] ¿Y ahora qué?
+[ALEGRE] [MÁS RÁPIDO] Felicidades: mientras los tenías cerrados, te ganaste el Melate. Ciento cincuenta millones de pesos. Así, de golpe.
 
-Porque ganar el dinero parecía lo difícil. Pero conservarlo… puede ser mucho más difícil.
+[PAUSA] A ver, sé honesto… ¿qué fue lo primero que pensaste? [MÁS RÁPIDO] ¿Renunciar a la chamba? ¿La casa para tu mamá? ¿Un viaje a Japón? ¿Salirte por fin del grupo de WhatsApp de la familia?
 
-[MÁS RÁPIDO] Amigos que no te hablaban desde la secundaria reaparecen de la nada. Desconocidos te mandan cartas con amenazas. Y hasta tus primos, de pronto, tienen una historia muy triste sobre por qué necesitan dinero. [PAUSA]
+[TONO IRÓNICO] Tranquilo, todos pensamos lo mismo. [MÁS LENTO] Pero hoy te voy a contar qué les pasó a personas que de verdad se lo ganaron. [PAUSA] Y te adelanto algo: a muchas no les fue como en tu sueño.
 
-[MÁS LENTO] Así que agárrate fuerte de tu boleto premiado. Hoy vamos a ver qué hacer con una fortuna que te cae del cielo… [PAUSA] y, sobre todo, qué no hacer. [ALEGRE] Con historias reales de ganadores de la lotería que te van a dejar con la boca abierta.
+[TENSO] Una mujer que ganó la lotería dos veces… y terminó viviendo en una casa rodante. Un hombre al que su propio hermano quiso matar por la herencia. [SORPRENDIDO] Y otro que fue a cobrar su premio disfrazado de película de terror.
 
----
-
-## SECCIÓN 1 · "El síndrome del nuevo rico" · 0:58 – 3:02
-
-[SORPRENDIDO] Primero, un dato curioso: las probabilidades de ganarse el premio mayor del Powerball, la lotería más famosa de Estados Unidos, son de una entre 292 millones. [PAUSA] [TONO IRÓNICO] Si lo lograste, eres prácticamente un unicornio.
-
-[MÁS LENTO] Y aun así, recibir tanto dinero de golpe puede provocar lo que algunos psicólogos llaman el «síndrome de la riqueza repentina». [TONO IRÓNICO] Suena al mejor problema que alguien podría tener… [MÁS LENTO] pero es real. Lo describieron los psicólogos Stephen Goldbart y Joan DiFuria a finales de los noventa, cuando muchos jóvenes de Silicon Valley se volvieron millonarios de la noche a la mañana.
-
-[TENSO] Ansiedad, aislamiento, desconfianza de todos… y una culpa enorme por tener un dinero que sientes que no te ganaste. [TONO IRÓNICO] Es como el síndrome del impostor, pero con muchos ceros.
-
-Y no solo les pasa a los ganadores de la lotería. [MÁS RÁPIDO] Les pasa a quienes reciben una herencia enorme, a los que le atinan a una criptomoneda… y hasta a empresarios que venden su negocio después de años de trabajo.
-
-[SORPRENDIDO] Ahora, seguro has escuchado que «el 70 % de los ganadores de la lotería termina en la quiebra». [PAUSA] Es un mito. Nadie ha podido demostrar ese número. [MÁS LENTO] Pero el peligro sí existe: un estudio con casi 35,000 ganadores de la lotería de Florida encontró que los que se llevaron premios grandes no se salvaron de la bancarrota… [PAUSA] solo la retrasaron unos años. [VERIFICAR]
-
-[ALEGRE] La buena noticia: en Suecia, otro estudio siguió a ganadores de la lotería durante más de diez años, y los que ganaron premios grandes estaban más satisfechos con su vida. [PAUSA] O sea: el dinero sí puede ayudar… [MÁS LENTO] si sabes qué hacer con él.
-
-Y para saber qué hacer, primero tienes que conocer las tres trampas que se comen las fortunas. De la más peligrosa a la menos: [MÁS RÁPIDO] apostar, que te demanden y gastar para presumir.
+[MÁS LENTO] Porque ganar el dinero, resulta, es la parte fácil. [PAUSA] Lo difícil es que no se te vaya.
 
 ---
 
-## SECCIÓN 2 · Trampa 1: "Apostar" · 3:02 – 5:31
+## SECCIÓN 1 · "Lo que nadie te dice del premio" · 1:04 – 3:21
 
-[TONO IRÓNICO] Suena absurdo, ¿no? Acabas de ganar una fortuna… ¿para qué arriesgarla tratando de ganar más? [PAUSA] [MÁS LENTO] Pero tiene lógica. Quien gana millones de golpe muchas veces es, por naturaleza, alguien que se arriesga. [MÁS RÁPIDO] Compró un montón de boletos, metió sus ahorros en una criptomoneda que nadie conocía o dejó un empleo seguro para fundar un negocio.
+[ALEGRE] Y ojo, que esto no solo le pasa a quien se gana la lotería. [MÁS RÁPIDO] Le pasa a quien hereda del tío que ni conocía. Al que tenía un terreno que nadie quería… hasta que la carretera nueva pasó justo por ahí. O a la familia que le vendió la taquería a una cadena grande.
 
-[TRISTE] Pregúntale a Evelyn Adams. En 1985 se ganó la lotería de Nueva Jersey… [SORPRENDIDO] ¡y al año siguiente se la volvió a ganar! Más de cinco millones de dólares en total. [TRISTE] [MÁS LENTO] Años después, casi todo se le había ido entre los casinos de Atlantic City, malos negocios y regalos a conocidos. Terminó viviendo en una casa rodante.
+[MÁS LENTO] Pero empecemos por la lotería, porque sus números son una locura. [SORPRENDIDO] La probabilidad de pegarle al premio mayor del Melate es de una entre 32 millones. [PAUSA] Si jugaras en todos los sorteos, tres veces por semana, tardarías en promedio… unos doscientos mil años en ganar. [TONO IRÓNICO] Ve apartando la fecha.
 
-[TENSO] El problema de apostar es que no tiene techo. Porque gastar cien millones de dólares es más difícil de lo que crees. Imagina que tienes 24 horas para hacerlo. [MÁS RÁPIDO] Comprar mansiones, aviones o yates lleva papeleo, inspecciones, abogados… y encima esas cosas conservan su valor. [MÁS LENTO] Si gastas cien millones en una mansión, no estás en la quiebra: solo cambiaste tu efectivo por una casa.
+[MÁS RÁPIDO] Y en Estados Unidos es peor: en el Powerball, la lotería más famosa de allá, es una entre 292 millones.
 
-[TENSO] Pero lleva esos cien millones a Las Vegas… y en un fin de semana pueden desaparecer. En las mesas de blackjack más altas se apuestan cientos de miles de dólares por mano, y aunque juegues perfecto, el casino siempre tiene una pequeña ventaja. [MÁS LENTO] Con apuestas de medio millón y cincuenta manos por hora, lo esperado es perder unos 125,000 dólares cada hora. [VERIFICAR] [PAUSA] Y eso si te va «normal». Con una mala racha, puedes perder muchísimo más. [TONO IRÓNICO] Y si eres de los que apuestan medio millón por mano, te aseguro que el casino te abre una sala privada… sin límite.
+[MÁS LENTO] Ahora imagina que, contra todo, te tocó. Lo lógico sería sentirte en la gloria, ¿no? [PAUSA] Pues mucha gente, no. Hay psicólogos que hasta le pusieron nombre: el «síndrome de la riqueza repentina». Lo describieron Stephen Goldbart y Joan DiFuria a finales de los noventa, cuando un montón de jóvenes de Silicon Valley se volvieron millonarios de la noche a la mañana.
 
-[SORPRENDIDO] ¿Y nadie le ha ganado a la lotería con la cabeza fría? [PAUSA] Hubo uno. Stefan Mandel, un economista rumano, descubrió que si compras todas las combinaciones posibles cuando el premio es enorme, ganas seguro. [MÁS RÁPIDO] En 1992 lo hizo en Virginia: juntó a cientos de inversionistas, imprimió millones de boletos y se llevó 27 millones de dólares. [MÁS LENTO] En total ganó la lotería 14 veces… [TONO IRÓNICO] y después cambiaron las reglas para que nadie más pudiera hacerlo.
+[TENSO] ¿Los síntomas? Ansiedad. Desconfianza de todo el mundo. Te aíslas. Y una culpa rara, como si ese dinero no fuera tuyo. [TONO IRÓNICO] Es el síndrome del impostor… pero con muchos ceros.
 
-[MÁS LENTO] Pero tú no eres Stefan Mandel. Así que regla número uno: hiciste tu dinero con suerte… [PAUSA] no tientes a la suerte.
+[SORPRENDIDO] Seguro también has oído que «el 70 % de los ganadores de la lotería acaba en la quiebra». [PAUSA] Es un mito. Nadie ha podido demostrar ese número. [MÁS LENTO] Pero el peligro sí es real: un estudio con casi 35,000 ganadores de la lotería de Florida encontró que los que se llevaron premios grandes no se salvaron de la bancarrota. [PAUSA] Solo la retrasaron unos años. [VERIFICAR]
 
----
+[ALEGRE] La buena noticia viene de Suecia: ahí siguieron a ganadores durante más de diez años, y los de premios grandes sí estaban más contentos con su vida. [PAUSA] O sea que el dinero sí ayuda… [MÁS LENTO] siempre que no caigas en alguna de estas tres trampas.
 
-## SECCIÓN 3 · Trampa 2: "Que te demanden" · 5:31 – 6:37
-
-[TENSO] La segunda trampa: las demandas. Si te vuelves millonario y todo el mundo lo sabe, te conviertes en blanco. [MÁS RÁPIDO] Exsocios, exparejas, vecinos… y hasta el señor que te vendió el boleto.
-
-[TRISTE] William «Bud» Post se ganó más de 16 millones de dólares en la lotería de Pensilvania en 1988. Cuando fue a cobrar, tenía menos de tres dólares en el banco. [MÁS RÁPIDO] Una exnovia lo demandó y se quedó con una parte del premio. Sus familiares le pidieron dinero para negocios que fracasaron. [SUSURRO] Y su propio hermano contrató a alguien para matarlo y quedarse con la herencia. [PAUSA LARGA] [MÁS LENTO] Un año después de ganar, Bud debía un millón de dólares. Y años más tarde dijo una frase que se volvió famosa: «Era más feliz cuando estaba quebrado».
-
-[TONO IRÓNICO] Claro, tú tienes una ventaja: puedes pagar a los mejores abogados. [PAUSA] El problema es que los mejores despachos cobran hasta 2,500 dólares la hora. [MÁS LENTO] Con un pleito largo, puedes terminar pagando más en abogados que en el arreglo.
+[TONO IRÓNICO] Vamos a hacer un juego: tus 150 millones están en el marcador. [PAUSA] A ver qué tan rápido se pueden ir.
 
 ---
 
-## SECCIÓN 4 · Trampa 3: "Gastar para presumir" · 6:37 – 8:32
+## SECCIÓN 2 · Trampa 1: "La mesa de juego" · 3:21 – 5:34
 
-Y la tercera trampa: gastar por gastar. Seguro pensabas que esta era la más peligrosa. [PAUSA] Pero, como vimos, gastar a esta escala es sorprendentemente difícil.
+[TONO IRÓNICO] La primera trampa suena absurda: apostar. ¿Quién se gana la lotería y luego va al casino a arriesgarla? [PAUSA] [MÁS LENTO] Pues tiene lógica. El que compra boletos cada semana es alguien al que le gusta arriesgarse. Y ganar no le quita lo apostador… [ÉNFASIS: confirma] le confirma que la suerte está de su lado.
 
-[TONO IRÓNICO] Muchos millonarios se quejan de algo que suena a chiste: el dinero atrae más dinero. [MÁS RÁPIDO] Compras un auto deportivo de edición limitada… y en lugar de perder valor, cada año los coleccionistas pagan más por él. Compras casas de vacaciones… y suben de precio. Tu avión privado se descuenta como gasto de la empresa. Y tu yate, cuando no lo usas, se lo rentas a otros millonarios… y te deja ganancias.
+[TRISTE] Si no, pregúntale a Evelyn Adams. En 1985 se ganó la lotería de Nueva Jersey… [SORPRENDIDO] ¡y al año siguiente se la volvió a ganar! Más de cinco millones de dólares entre los dos premios. [TRISTE] [MÁS LENTO] Pero le encantaba apostar. Entre los casinos, malos negocios y regalos, casi todo se le fue. Años después vivía en una casa rodante. [PAUSA] La suerte le sonrió dos veces… y ella la siguió retando.
 
-[SORPRENDIDO] Sí: existe algo así como un «Airbnb de yates». Rentar uno de estos superyates puede costar medio millón de dólares por semana. [VERIFICAR] [MÁS LENTO] Así que sí se puede gastar hasta quebrar… pero hay que esforzarse. El truco no está en comprar cosas, sino en pagar experiencias que, una vez vividas, ya no valen nada. [TONO IRÓNICO] Bueno, aparte de los recuerdos y todo eso.
+[TENSO] Y el casino tiene algo muy peligroso: no tiene techo. Gastarte 150 millones en cosas cuesta trabajo. [MÁS RÁPIDO] Una casa lleva meses de trámites; un coche lo puedes volver a vender; un terreno hasta sube de precio. [MÁS LENTO] En cambio, en la mesa de blackjack, aunque juegues perfecto, el casino se queda con un pedacito de cada apuesta. [PAUSA] Con apuestas de medio millón de dólares por mano, ese «pedacito» es más de dos millones de pesos… cada hora. [VERIFICAR] [TONO IRÓNICO] Y como ya eres cliente especial, te abren una sala privada. Sin límite. Qué amables.
 
-[TENSO] Lo que sí sale carísimo es presumir. Jack Whittaker se ganó 315 millones de dólares en el Powerball el día de Navidad de 2002. En ese momento era el premio más grande de la historia para un solo boleto. [MÁS RÁPIDO] Salió en todos los noticieros, repartía dinero en público y cargaba efectivo a todas partes. [TRISTE] Una noche, mientras estaba en un club nocturno, le robaron del auto un maletín con más de medio millón de dólares. [PAUSA] Y ese fue apenas el primero de muchos robos, demandas y tragedias familiares. [MÁS LENTO] Años después, su esposa dijo que ojalá hubieran roto ese boleto.
+[TONO IRÓNICO] Marcador: si te quedaste en el casino, ya ni hace falta seguir contando.
 
-[MÁS LENTO] Evita estas tres trampas y tu fortuna puede durar generaciones. [PAUSA] Fácil de decir, ¿no? Así que vamos con un plan. [TONO IRÓNICO] Solo para entretenerte, ¿eh? No me demandes, misterioso millonario de internet.
+[SORPRENDIDO] ¿Y nadie le ha ganado al sistema? [PAUSA] Uno sí. Stefan Mandel, un economista rumano, hizo la cuenta: si compras todas las combinaciones cuando el premio está altísimo, ganas seguro. [MÁS RÁPIDO] En 1992 lo hizo en Virginia, en Estados Unidos: juntó a cientos de inversionistas, imprimió millones de boletos, los mandó comprar en tiendas de todo el estado… y se llevó 27 millones de dólares. [MÁS LENTO] En su vida ganó la lotería catorce veces. [TONO IRÓNICO] Y las loterías, muy deportivas, respondieron… cambiando las reglas.
 
----
-
-## SECCIÓN 5 · "El plan en seis pasos" · 8:32 – 12:51
-
-[ALEGRE] [MÁS RÁPIDO] Paso uno: no le cuentes a nadie. [PAUSA] Pero a nadie. [MÁS LENTO] Mantén todo en secreto, por lo menos hasta terminar el resto de la lista.
-
-Si ganaste la lotería, cobra sin dar tu nombre, si tu país o tu estado lo permite. Ojo, que no en todos se puede. [SORPRENDIDO] Edwin Castro se ganó el premio más grande de la historia: 2,040 millones de dólares, en noviembre de 2022. [MÁS LENTO] Pero en California el nombre del ganador es público… y todo el mundo se enteró de quién era.
-
-[TONO IRÓNICO] Si no te dejan esconder tu nombre, por lo menos esconde tu cara. En 2019, en Jamaica, un ganador que solo se identificó como «A. Campbell» fue a cobrar su premio de más de un millón de dólares… [SORPRENDIDO] ¡con una máscara de película de terror, capa y guantes negros!
-
-[MÁS LENTO] Si tu dinero llegó de otra forma, lo mismo: no presumas tus ganancias con amigos ni familia. [TONO IRÓNICO] Presumir en internet de forma anónima… bueno, eso se vale, mientras nadie pueda saber que eres tú. [MÁS LENTO] Este paso te protege de casi toda la atención que te arrastra a las tres trampas.
-
-[MÁS RÁPIDO] Paso dos: consigue buenos abogados y asesores. Hay despachos que llevan décadas ayudando a ganadores de la lotería y a nuevos millonarios a proteger su dinero. [PAUSA] Y lo primero que te van a recomendar es el…
-
-Paso tres: protege tu dinero. ¿Cómo? Con algo que los ricos usan desde hace siglos: [ÉNFASIS: fideicomiso] un fideicomiso. Por eso oyes tanto de los «hijos de papi con fondo fiduciario».
-
-[MÁS LENTO] Un fideicomiso es como una caja fuerte legal. Puede guardar dinero, casas o acciones de una empresa. Tiene dos personajes: el fiduciario, que decide qué se hace con lo que hay dentro, y el beneficiario, que recibe el dinero. [SORPRENDIDO] Y en algunos casos, los dos pueden ser la misma persona… tú.
-
-[TONO IRÓNICO] Entonces, si alguien te demanda, puedes decir: «¿Yo? Yo no tengo dinero. ¿Ese fideicomiso de allá, dueño de una empresa con millones adentro? No es mío. Yo nada más lo controlo… y me beneficio de él».
-
-[MÁS RÁPIDO] ¿Y por qué meter también una empresa? Porque el fideicomiso, por lo general, reparte sus ganancias cada año, porque si las guarda puede pagar impuestos muy altos. [VERIFICAR] Y si reparte todo, al final del año vuelves a tener una montaña de dinero a tu nombre… lista para que te demanden. [MÁS LENTO] En cambio, si el dinero está dentro de una empresa que es del fideicomiso, la empresa decide cuánto reparte cada año. Ese dinero pasa al fideicomiso, y el fideicomiso te lo pasa a ti, poco a poco… [TONO IRÓNICO] para que no lo apuestes. [ALEGRE] Felicidades: ahora cobras como cobran los ricos desde hace generaciones.
-
-[ALEGRE] Paso cuatro: pon tu dinero a trabajar. Por la inflación, el dinero guardado pierde valor cada año. Y si no genera más dinero, tarde o temprano se acaba, aunque tarde mucho. [MÁS LENTO] Busca inversiones sólidas, nada loco. Recuerda: no estás aquí para duplicarlo de la noche a la mañana, sino para conservarlo. [TONO IRÓNICO] La regla de no apostar también aplica en la bolsa.
-
-[ALEGRE] Paso cinco: ponte un presupuesto para vivir de lo que te dan tus inversiones, sin tocar lo demás. [MÁS LENTO] La regla que usan muchos es gastar cada año entre el 2 y el 5 % de lo que tienes invertido. [PAUSA] Con diez millones, eso es entre 200,000 y 500,000 dólares al año… [ALEGRE] para siempre.
-
-[MÁS RÁPIDO] Paso seis: búscate un nuevo hogar. Muchos millonarios eligen países con buena calidad de vida y pocos impuestos: Mónaco, Singapur, las Bahamas, Bermudas o Liechtenstein. [TONO IRÓNICO] ¿Te parecen muy pequeños? Tranquilo: en muchos lugares basta con vivir ahí seis meses y un día al año para que te consideren residente. [VERIFICAR] [MÁS LENTO] Eso sí: si eres ciudadano de Estados Unidos, te cobran impuestos vivas donde vivas. [ALEGRE] El resto del año, a recorrer el mundo con un dinero que ahora está seguro, trabajando para ti… y que ya casi no se acaba.
+[MÁS LENTO] Pero tú no eres Mandel. Tú le pegaste por suerte. [PAUSA] Y a la suerte no se le pide dos veces.
 
 ---
 
-## SECCIÓN 6 · Cierre: "El verdadero paso uno" · 12:51 – 14:03
+## SECCIÓN 3 · Trampa 2: "La fila afuera de tu casa" · 5:34 – 6:53
 
-[MÁS LENTO] Claro, para la mayoría de nosotros el verdadero paso uno es otro: [PAUSA] tener el millón. [ALEGRE] Y una de las formas más comunes de llegar ahí no es la lotería… es construir algo propio.
+[MÁS RÁPIDO] La segunda trampa llega sola… y hace fila afuera de tu casa. [TONO IRÓNICO] El compadre con un negocio «que no puede fallar». La tía que solo te hablaba en las posadas. El primo que ni sabías que tenías. [PAUSA] Y detrás de todos ellos… los abogados.
 
-[SORPRENDIDO] Un último dato curioso: Steve Jobs fundó Apple, que llegó a ser la empresa más valiosa del mundo… pero la mayor parte de su fortuna no vino de ahí. [MÁS LENTO] Vino de un pequeño estudio de animación que compró en 1986 por unos diez millones de dólares: Pixar. Años después lo vendió a Disney, y las acciones que recibió llegaron a valer el doble que las de Apple.
+[TENSO] Porque cuando tienes mucho dinero y todo el mundo lo sabe, te vuelves un blanco. Exparejas, exsocios, vecinos: cualquiera puede encontrar una razón para demandarte.
 
-[MÁS LENTO] La suerte te puede dar millones en un día. [PAUSA] Pero conservarlos… eso sí depende de ti.
+[TRISTE] William «Bud» Post se ganó más de 16 millones de dólares en la lotería de Pensilvania, en 1988. El día que fue a cobrar tenía menos de tres dólares en el banco. [MÁS RÁPIDO] Una exnovia lo demandó y se quedó con una parte. Sus familiares le pidieron para negocios que fracasaron. [SUSURRO] Y su propio hermano le pagó a alguien para matarlo y quedarse con la herencia. [PAUSA LARGA] [MÁS LENTO] El plan falló. Pero un año después de ganar, Bud ya debía un millón de dólares. Y años más tarde dijo una frase que se volvió famosa: «Era más feliz cuando estaba quebrado».
 
-[ALEGRE] Y ahora dime en los comentarios: si mañana te ganaras la lotería, ¿qué es lo primero que harías? [TONO IRÓNICO] Y no se vale decir «renunciar a mi trabajo»… [PAUSA] bueno, sí se vale. [ALEGRE] Si te gustó, dale like y suscríbete para seguir aprendiendo cómo funciona el dinero. [TONO IRÓNICO] Es gratis… y no tienes que compartir el premio.
+[TONO IRÓNICO] Claro, tú puedes pagar a los mejores abogados… que cobran hasta 2,500 dólares la hora. [MÁS LENTO] En un pleito largo, hay quien termina pagando más en abogados que lo que le pedían en la demanda.
+
+---
+
+## SECCIÓN 4 · Trampa 3: "Presumir" · 6:53 – 8:23
+
+[ALEGRE] La tercera trampa es la que todos imaginamos primero: gastarlo. [SORPRENDIDO] Y es la menos peligrosa. [PAUSA] Porque, aunque suene a chiste, a esa escala gastar es difícil. [MÁS RÁPIDO] Te compras una casa enorme… y sube de precio. Un coche de colección… y cada año vale más. Un terreno… y te lo quieren comprar al doble. [TONO IRÓNICO] Los millonarios hasta se quejan: «el dinero atrae más dinero». Pobrecitos.
+
+[MÁS LENTO] Lo que de verdad vacía la cuenta son las cosas que, después de usarlas, ya no valen nada: fiestas, viajes, regalos… [PAUSA] y presumir.
+
+[TENSO] Jack Whittaker se ganó 315 millones de dólares en el Powerball el día de Navidad de 2002. En ese momento, era el premio más grande de la historia para un solo boleto. [MÁS RÁPIDO] Salió en todos los noticieros, repartía dinero en público y cargaba efectivo a todos lados. [TRISTE] Una noche, mientras estaba en un club, le robaron de la camioneta un maletín con más de medio millón de dólares. [PAUSA] Fue el primero de muchos robos, demandas y tragedias en su familia. [MÁS LENTO] Años después, su esposa dijo que ojalá hubieran roto ese boleto.
+
+[MÁS LENTO] Tres trampas: apostar, la fila de gente y presumir. [PAUSA] Ahora sí, vamos con el instructivo que no viene atrás del boleto. [TONO IRÓNICO] Aviso: esto no es asesoría financiera. Y si te ganas el Melate después de ver este video, mi comisión es voluntaria… [PAUSA] pero bien recibida.
+
+---
+
+## SECCIÓN 5 · "El instructivo que no viene en el boleto" · 8:23 – 11:22
+
+[MÁS RÁPIDO] Paso uno: cierra la boca. [PAUSA] No le cuentes a nadie. Ni a tu mejor amigo, ni al grupo de la familia, ni a tus seguidores. [MÁS LENTO] Por lo menos hasta terminar los otros cinco pasos.
+
+[SORPRENDIDO] Edwin Castro se ganó el premio más grande de la historia: más de dos mil millones de dólares, en 2022. [MÁS LENTO] Pero en California el nombre del ganador es público… y muy pronto todo el mundo sabía quién era.
+
+[TENSO] Y aquí en México también hay historias. En 2020, en la rifa del avión presidencial, un preescolar de una comunidad de Chiapas se ganó 20 millones de pesos para arreglar su escuela. [TRISTE] Tiempo después, varias familias denunciaron que un grupo armado les exigía ese dinero, y tuvieron que dejar sus casas. [VERIFICAR]
+
+[TONO IRÓNICO] Por eso hay quien se lo toma muy en serio. En 2019, en Jamaica, un ganador que solo se identificó como «A. Campbell» fue a cobrar su premio… [SORPRENDIDO] con máscara de película de terror, capa y guantes negros. [TONO IRÓNICO] Exagerado, sí. ¿Pero alguien le ha pedido prestado? Nadie sabe.
+
+[MÁS RÁPIDO] Paso dos: rodéate de expertos. Un buen abogado y un buen asesor financiero. [TONO IRÓNICO] Expertos de verdad, ¿eh? No tu compadre el que vende seguros. [MÁS LENTO] Hay despachos que llevan décadas ayudando a nuevos millonarios a proteger su dinero. Y lo primero que te van a decir es el paso tres.
+
+[ALEGRE] Paso tres: separa tu dinero de tu nombre. Para eso existen figuras como el fideicomiso, que es como una caja fuerte legal: el dinero ya no está a tu nombre, pero te sigues beneficiando de él. [MÁS LENTO] Así, al que quiera demandarte le cuesta mucho más trabajo llegar a él. Es lo que hacen las familias ricas desde hace generaciones.
+
+[ALEGRE] Paso cuatro: ponlo a trabajar. [MÁS LENTO] El dinero guardado en el colchón pierde valor cada año por la inflación. Y si no genera más, tarde o temprano se acaba, aunque tarde. [TONO IRÓNICO] Invierte en cosas sólidas y aburridas. Si una inversión te emociona demasiado… [PAUSA] probablemente es el casino disfrazado.
+
+[ALEGRE] Paso cinco: págate un sueldo. [MÁS LENTO] La regla que usan muchos es gastar cada año entre el 2 y el 5 % de lo que tienes invertido, y dejar que lo demás siga creciendo. [PAUSA] Con tus 150 millones, eso es entre 250 mil y 600 mil pesos al mes… [ALEGRE] para siempre. [TONO IRÓNICO] Creo que sí sale para los tacos.
+
+[MÁS RÁPIDO] Y paso seis: piensa bien dónde vivir. Muchos millonarios se mudan a lugares con pocos impuestos, como Mónaco, Singapur o las Bahamas. [MÁS LENTO] En muchos países basta con vivir ahí seis meses y un día al año para que te consideren residente. [VERIFICAR] [TONO IRÓNICO] Eso sí, cada país tiene sus reglas, y mudarte para pagar menos tiene su ciencia. [PAUSA] Así que… regresa al paso dos.
+
+---
+
+## SECCIÓN 6 · Cierre: "Abre los ojos" · 11:22 – 12:41
+
+[MÁS LENTO] ¿Te acuerdas del principio, cuando cerraste los ojos? [PAUSA] Ahora que conoces las trampas, dime la verdad: ¿todavía harías lo primero que se te ocurrió?
+
+[SORPRENDIDO] Te dejo un último dato curioso. Steve Jobs fundó Apple, que llegó a ser la empresa más valiosa del mundo… pero la mayor parte de su fortuna no vino de ahí. [MÁS LENTO] Vino de un pequeño estudio de animación que compró en 1986 por unos diez millones de dólares: Pixar. Años después se lo vendió a Disney, y las acciones que recibió llegaron a valer el doble que las de Apple.
+
+[MÁS LENTO] Ni lotería, ni herencia. [PAUSA] Algo que construyó con paciencia, cuando casi nadie creía en eso. [ALEGRE] Esa es la otra forma de hacerse rico: la más común, y la que menos sale en las noticias.
+
+[MÁS LENTO] La suerte te puede dar millones en un día. [PAUSA] Pero conservarlos… eso ya no es suerte.
+
+[ALEGRE] Cuéntame en los comentarios: ¿qué fue lo primero que pensaste con los ojos cerrados? [TONO IRÓNICO] Prometo no contarle a tu tía. [ALEGRE] Y si te gustó, suscríbete. Es gratis… [TONO IRÓNICO] y de todo lo que vimos hoy, es lo único que no te puede dejar en bancarrota.
 
 ---
 
 ## Conteo
 
-- **Palabras narradas:** unas 2,070.
-- **Duración estimada:** unos 14 minutos, con las pausas y los cambios de velocidad. El tiempo real lo mido cuando grabe la voz.
+- **Palabras narradas:** unas 1,880.
+- **Duración estimada:** unos 12 minutos y medio, con las pausas y los cambios de velocidad. El tiempo real lo mido cuando grabe la voz.
 
-## Duración
+---
 
-Los videos 6 y 7 duraron entre 4 y 6 minutos; este dura unos **14**. Tu guion original ya daba para unos 12 minutos y las curiosidades suman casi 2 más. Si lo prefieres más corto, estas son las partes que se pueden quitar sin que se rompa la historia:
+## Qué cambié en esta versión (tu revisión)
 
-| Qué quitar | Minutos que se ahorran |
+| Lo que pediste | Cómo quedó |
 |---|---|
-| La historia de Stefan Mandel (Sección 2) | ~0:40 |
-| El ejemplo del blackjack en Las Vegas (Sección 2) | ~0:35 |
-| La explicación de por qué se mete una empresa en el fideicomiso (Sección 5) | ~0:45 |
-| El yate y el «Airbnb de yates» (Sección 4) | ~0:30 |
-| El dato de Steve Jobs (Sección 6) | ~0:30 |
+| Cambiar GameStop y Bitcoin por algo de México | El video arranca con **el Melate** (150 millones de pesos imaginarios). Los otros «ricos de golpe» son el que hereda del tío que ni conocía, el del terreno por donde pasó la carretera y la familia que vendió la taquería. |
+| Quitar los yates y el «Airbnb de yates» | Fuera. En su lugar, la idea es que lo que vacía la cuenta son las cosas que ya no valen nada después de usarlas: fiestas, viajes, regalos y presumir. |
+| Cambiar «No me demandes, misterioso millonario de internet» | Ahora: «Aviso: esto no es asesoría financiera. Y si te ganas el Melate después de ver este video, mi comisión es voluntaria… pero bien recibida». |
+| Quitar el ejemplo del fideicomiso | Fuera el diálogo («¿Yo? Yo no tengo dinero…») y toda la explicación de la empresa dentro del fideicomiso. El paso 3 quedó en dos frases: qué es y para qué sirve. Si prefieres quitarlo por completo, lo saco y quedan 5 pasos. |
+| Que no se parezca tanto a tu texto: ideas propias, platicar con el público, ingenio, gancho y cierre originales | Lo reescribí desde cero (ver abajo). |
 
-Con todo eso fuera, quedaría en unos 11 minutos.
+### Lo nuevo de esta versión
+- **El gancho:** «Cierra los ojos tres segundos… te acabas de ganar el Melate». Luego le pregunto qué pensó primero (renunciar a la chamba, la casa para tu mamá, salirte del grupo de WhatsApp de la familia) y adelanto tres historias para que se quede.
+- **Un hilo que atraviesa todo el video:** los 150 millones imaginarios. Están «en el marcador» desde la Sección 1, vuelven en el casino y en el paso 5 («entre 250 mil y 600 mil pesos al mes… creo que sí sale para los tacos»).
+- **Datos que cualquiera entiende:**
+  - la probabilidad del Melate (1 entre 32 millones);
+  - jugando tres veces por semana, tardarías unos 200 mil años en ganar.
+- **Humor de casa:**
+  - el compadre con el negocio «que no puede fallar», la tía que solo te habla en las posadas y el primo que ni conocías;
+  - «expertos de verdad, no tu compadre el que vende seguros»;
+  - «si una inversión te emociona demasiado, probablemente es el casino disfrazado».
+- **Una historia de México:** la escuela de Chiapas que ganó 20 millones en la rifa del avión presidencial, en el paso 1 («no le cuentes a nadie»).
+- **Remates propios en cada parte:**
+  - «a la suerte no se le pide dos veces»;
+  - «las loterías, muy deportivas, respondieron… cambiando las reglas»;
+  - «¿alguien le ha pedido prestado? Nadie sabe»;
+  - «regresa al paso dos».
+- **El cierre regresa al gancho:** «¿te acuerdas cuando cerraste los ojos?». Pregunta si todavía harías lo mismo, cierra con «conservarlos ya no es suerte» y pide en comentarios lo que pensaste («prometo no contarle a tu tía»).
+- **La suscripción con chiste:** «es lo único que no te puede dejar en bancarrota».
+
+### Lo que se mantiene de tu guion
+- Las 3 trampas en el mismo orden: apostar, las demandas y gastar.
+- El casino que no tiene techo y la sala privada sin límite.
+- Los abogados a 2,500 dólares la hora.
+- «El dinero atrae más dinero».
+- Los 6 pasos y «A. Campbell».
+- Steve Jobs como ejemplo de que la riqueza se puede construir.
 
 ---
 
@@ -155,83 +181,33 @@ Con todo eso fuera, quedaría en unos 11 minutos.
 
 | # | Dato | Lo que encontré |
 |---|---|---|
-| 1 | «Los golpes de suerte aumentan más de 1000 % la bancarrota» (tu guion) | No encontré de dónde sale. El estudio serio es de **Hankins, Hoekstra y Skiba (2011)**, con casi 35,000 ganadores de la lotería de Florida: los premios grandes (de 50,000 a 150,000 dólares) **retrasan** la bancarrota pero no la evitan; de 3 a 5 años después, quiebran tanto como los que ganaron poco. Por eso el guion dice «solo la retrasaron unos años». |
-| 2 | «El 70 % de los ganadores quiebra» | Es un mito. La organización a la que se le atribuye (NEFE) aclaró en 2018 que no viene de ningún estudio suyo. |
-| 3 | Síndrome de la riqueza repentina | El nombre lo pusieron **Stephen Goldbart y Joan DiFuria** a finales de los noventa, con millonarios de las empresas de tecnología de Silicon Valley, **no** con ganadores de la lotería (tu guion decía que el estudio fue con ganadores de la lotería). No es un diagnóstico médico oficial. |
-| 4 | Estudio de Suecia | **Lindqvist, Östling y Cesarini (2020)**: los ganadores de premios grandes estaban más satisfechos con su vida incluso de 5 a 22 años después. El efecto en la felicidad del día a día fue menor. |
-| 5 | El blackjack en Las Vegas | Tu guion decía «perder un millón de dólares cada hora». Con estrategia perfecta, el casino gana alrededor del 0.5 % de lo apostado: 50 manos × 500,000 × 0.5 % = **unos 125,000 dólares por hora**. Para perder un millón por hora haría falta jugar mucho peor. También quité el nombre del casino y el tope exacto por mano, porque cambian con los años. |
-| 6 | Stefan Mandel | Ganó 12 veces en Rumania y Australia y, con su grupo de inversionistas, el premio de **27 millones** de Virginia en 1992, comprando casi todas las 7 millones de combinaciones. Las cifras exactas cambian un poco según la fuente; el total de 14 premios es el que más se repite. |
-| 7 | Evelyn Adams | Ganó la lotería de Nueva Jersey en 1985 (3.9 millones) y en 1986 (1.4 millones). Lo perdió en los casinos de Atlantic City, en malos negocios y en regalos; vive en una casa rodante. |
-| 8 | William «Bud» Post | Ganó 16.2 millones en Pensilvania (1988). Tenía 2.46 dólares en el banco al cobrar. Una exnovia le ganó una demanda por una parte del premio y su hermano pagó a un asesino a sueldo (el plan falló). Murió en 2006. |
-| 9 | Abogados a 2,500 dólares la hora | Es lo que cobran algunos socios de los despachos más caros de Estados Unidos. Lo dejé con «hasta». |
-| 10 | Yate a medio millón por semana | Es razonable para un superyate grande en temporada alta, pero los precios varían mucho. Lo dejé con «puede costar». |
-| 11 | El multimillonario alemán del Ferrari | No encontré quién fue, así que el guion lo cuenta como algo que «muchos millonarios» dicen, sin nombre ni marca de auto. |
-| 12 | Jack Whittaker | Ganó 314.9 millones en el Powerball el 25 de diciembre de 2002. En 2003 le robaron 545,000 dólares (un maletín con efectivo y cheques) de su camioneta afuera de un club nocturno; el dinero se recuperó. La frase de que ojalá hubieran roto el boleto es de su esposa, Jewell. |
-| 13 | Edwin Castro | Ganó 2,040 millones en el Powerball (noviembre de 2022), el premio más grande de la historia. En California el nombre del ganador es público por ley. |
-| 14 | «A. Campbell» | Fue en **Jamaica**: compró el boleto en noviembre de 2018 y cobró en **febrero de 2019** unos 158 millones de dólares jamaiquinos (alrededor de 1.2 millones de dólares), con la máscara de una película de terror, capa y guantes. Tu guion decía «mascarilla»; era una máscara de disfraz. En pantalla **no** pongo esa máscara, porque es de una película con derechos: uso un antifaz genérico. |
-| 15 | Fideicomisos que «deben repartir» su dinero | Depende del país y del tipo de fideicomiso. En Estados Unidos, lo que un fideicomiso se guarda paga impuestos muy altos, por eso suelen repartirlo. El guion lo dice con «por lo general». |
-| 16 | Vivir «seis meses y un día» | Es la regla más común (183 días) para que un país te considere residente, pero cada país tiene la suya. Agregué que los ciudadanos de Estados Unidos pagan impuestos allá vivan donde vivan. |
-| 17 | Steve Jobs y Pixar | Compró la división de gráficos de Lucasfilm en 1986 por unos 10 millones y la convirtió en Pixar. Disney la compró en 2006; al morir (2011), sus acciones de Disney valían unos 4,350 millones y las de Apple unos 2,050 millones. |
+| 1 | Melate: 1 entre 32 millones | Se eligen 6 números del 1 al 56: hay 32,468,436 combinaciones. Con 3 sorteos por semana (156 al año), en promedio tardarías unos 208 mil años en ganar. |
+| 2 | Powerball: 1 entre 292 millones | Es la probabilidad oficial del premio mayor (292.2 millones). |
+| 3 | Síndrome de la riqueza repentina | El nombre lo pusieron **Stephen Goldbart y Joan DiFuria** a finales de los noventa, con millonarios de las empresas de tecnología de Silicon Valley. No es un diagnóstico médico oficial. |
+| 4 | El mito del 70 % | La organización a la que se le atribuye (NEFE) aclaró en 2018 que no viene de ningún estudio suyo. |
+| 5 | El estudio de Florida | **Hankins, Hoekstra y Skiba (2011)**, casi 35,000 ganadores: los premios grandes (de 50,000 a 150,000 dólares) retrasan la bancarrota, pero de 3 a 5 años después quiebran tanto como los que ganaron poco. |
+| 6 | El estudio de Suecia | **Lindqvist, Östling y Cesarini (2020)**: los ganadores de premios grandes estaban más satisfechos con su vida de 5 a 22 años después. |
+| 7 | Evelyn Adams | Ganó en Nueva Jersey en 1985 (3.9 millones) y 1986 (1.4 millones). Lo perdió en casinos de Atlantic City, malos negocios y regalos; vive en una casa rodante. |
+| 8 | Blackjack: más de 2 millones de pesos por hora | Con estrategia perfecta el casino gana alrededor del 0.5 % de lo apostado: 50 manos × 500,000 dólares × 0.5 % = unos 125,000 dólares por hora, unos 2.2 millones de pesos (a 18 pesos por dólar). |
+| 9 | Stefan Mandel | Ganó 12 veces en Rumania y Australia; con su grupo, el premio de 27 millones de Virginia en 1992, comprando casi todas las 7 millones de combinaciones. Después varias loterías prohibieron comprar boletos al por mayor. |
+| 10 | William «Bud» Post | 16.2 millones en Pensilvania (1988). Tenía 2.46 dólares en el banco al cobrar. Una exnovia le ganó una demanda y su hermano pagó a un asesino a sueldo (el plan falló). |
+| 11 | Abogados a 2,500 dólares la hora | Lo que cobran algunos socios de los despachos más caros de Estados Unidos. Lo dejé con «hasta». |
+| 12 | Jack Whittaker | 314.9 millones en el Powerball, 25 de diciembre de 2002. En 2003 le robaron 545,000 dólares de su camioneta afuera de un club; el dinero se recuperó. La frase del boleto es de su esposa, Jewell. |
+| 13 | Edwin Castro | 2,040 millones en el Powerball (noviembre de 2022). En California el nombre del ganador es público por ley. |
+| 14 | La escuela de Chiapas | En el sorteo del 15 de septiembre de 2020, el preescolar José María Morelos y Pavón, de Ocosingo, Chiapas, ganó 20 millones de pesos. En 2021, decenas de familias denunciaron que un grupo armado les exigía el dinero y las desplazó (Milenio, Expansión, Vanguardia). El guion no da el nombre de la escuela ni del grupo. |
+| 15 | «A. Campbell» | Jamaica: cobró en febrero de 2019 unos 158 millones de dólares jamaiquinos (alrededor de 1.2 millones de dólares), con máscara de película de terror, capa y guantes. En pantalla uso un antifaz genérico, porque esa máscara tiene derechos. |
+| 16 | Presupuesto del 2 al 5 % | 2 % de 150 millones = 3 millones al año (250 mil al mes); 5 % = 7.5 millones al año (625 mil al mes). |
+| 17 | Vivir «seis meses y un día» | Es la regla más común (183 días) para que un país te considere residente, pero cada país tiene la suya. Por eso el guion manda de regreso al abogado. |
+| 18 | Steve Jobs y Pixar | Compró la división de gráficos de Lucasfilm en 1986 por unos 10 millones. Al morir (2011), sus acciones de Disney valían unos 4,350 millones de dólares y las de Apple unos 2,050 millones. |
 
 **Fuentes principales:**
 - Hankins, Hoekstra y Skiba, *The Ticket to Easy Street?* (Review of Economics and Statistics, 2011).
 - Lindqvist, Östling y Cesarini, *Long-Run Effects of Lottery Wealth on Psychological Well-Being* (Review of Economic Studies, 2020).
 - NEFE, aclaración sobre el «70 %» (enero de 2018).
-- Notas de prensa: CBS News (A. Campbell, Jack Whittaker), NBC News (Edwin Castro), AP y Pittsburgh Post-Gazette (Bud Post), NPR (Stefan Mandel), Fortune y Bloomberg (Steve Jobs).
-
----
-
-## Lo que cambié de tu guion
-
-- **Lo reescribí con nuestras propias palabras.** Tu guion parece la traducción de un video de otro canal (menciona a «Economics Explained» y otros videos suyos). Si se usa tal cual, YouTube lo puede tomar como contenido reutilizado, que es justo lo que queremos evitar. Las ideas y el orden son los tuyos; la redacción, los ejemplos y las curiosidades son nuevos.
-- **Quité las menciones a otros canales y videos** («Economics Explained», «élites sin nación», «vean nuestro video sobre Steve Jobs»), por la regla del canal de no mandar a otros videos.
-- **Quité la grosería tapada** del paso 1 y la nota sobre el subtítulo automático.
-- **«Robinhood» → «una app de inversiones»** y **«Ferrari» → «auto deportivo de edición limitada»**: menos marcas, y en pantalla no aparece ningún logo.
-- **«Ganaste el capitalismo» → «Le ganaste al sistema»:** se entiende igual y suena más natural.
-- **Datos corregidos:** la bancarrota (dato 1), el síndrome (dato 3), el blackjack (dato 5), el alemán del Ferrari (dato 11), la máscara de A. Campbell (dato 14) y los fideicomisos (dato 15).
-- **La frase final de tu texto** («Si prefieres, puedo pasarla a un documento…») parece un resto de otro chat, así que no la usé.
-
-## Ideas originales conservadas
-
-| # | Idea de tu guion | Dónde quedó |
-|---|---|---|
-| 1 | GameStop, Bitcoin o la lotería: millones en tu cuenta. «¿Y ahora qué?» | Sección 0 |
-| 2 | Amigos que reaparecen, cartas con amenazas, familiares con historias tristes | Sección 0 |
-| 3 | El síndrome de la riqueza repentina y el síndrome del impostor | Sección 1 |
-| 4 | También les pasa a empresarios que venden su negocio | Sección 1 |
-| 5 | Las tres amenazas, de la más peligrosa a la menos | Final de la Sección 1 |
-| 6 | Apostar: los que ganan suelen ser tomadores de riesgos | Sección 2 |
-| 7 | 100 millones en 24 horas: es difícil gastarlos; la mansión no te deja en quiebra | Sección 2 |
-| 8 | Las Vegas y el blackjack, y la sala privada sin límite | Sección 2 |
-| 9 | «Hiciste tu dinero con suerte, no tientes a la suerte» | Final de la Sección 2 |
-| 10 | Las demandas y los abogados a 2,500 la hora | Sección 3 |
-| 11 | El dinero atrae dinero: auto, casas, avión y yate que dan ganancias | Sección 4 |
-| 12 | El «Airbnb de yates» y comprar experiencias | Sección 4 |
-| 13 | «No me demandes, misterioso millonario de internet» | Final de la Sección 4 |
-| 14 | Los 6 pasos: silencio, abogados, fideicomiso + empresa, invertir, presupuesto del 2 al 5 %, nuevo país | Sección 5 |
-| 15 | «A. Campbell» y su máscara | Sección 5, paso 1 |
-| 16 | El diálogo «Yo no tengo dinero… solo lo controlo y me beneficio de él» | Sección 5, paso 3 |
-| 17 | El verdadero paso uno: tener el millón, fundando una empresa; Steve Jobs | Sección 6 |
-| 18 | Like y suscripción «para seguir aprendiendo cómo funciona el dinero» | Sección 6 |
-
-## Curiosidades de ganadores de la lotería que agregué
-
-1. **Las probabilidades del Powerball:** 1 entre 292 millones (Sección 1).
-2. **El mito del 70 %** y lo que dice el estudio de Florida (Sección 1).
-3. **El estudio de Suecia:** los ganadores sí están más satisfechos con su vida (Sección 1).
-4. **Evelyn Adams:** ganó dos veces seguidas y lo perdió apostando (Sección 2).
-5. **Stefan Mandel:** el economista que compró todas las combinaciones y ganó 14 veces (Sección 2).
-6. **Bud Post:** demandado por su exnovia y con un hermano que quiso matarlo (Sección 3).
-7. **Jack Whittaker:** el maletín robado y «ojalá hubiéramos roto el boleto» (Sección 4).
-8. **Edwin Castro:** el premio más grande de la historia, sin poder esconder su nombre (Sección 5).
-9. **A. Campbell:** ya estaba en tu guion; le agregué el país, el año y el disfraz completo (Sección 5).
-
-## Lo que agregué y por qué
-
-- **Un gancho con promesa:** al final de la Sección 0 se anuncia que vienen historias reales de ganadores, para que la gente se quede.
-- **El dato de Suecia, después del mito del 70 %:** equilibra el tono; no todo es tragedia.
-- **Cada trampa con una historia real** (Adams, Post y Whittaker): así la idea se recuerda mejor.
-- **Una cuenta sencilla en el paso 5** (con 10 millones, de 200,000 a 500,000 al año), para que el 2 al 5 % se entienda.
-- **La advertencia para los ciudadanos de Estados Unidos** en el paso 6, porque sin ella el consejo es engañoso.
-- **El dato de Pixar** en lugar de mandar a otro video: cierra la idea de Steve Jobs dentro de este mismo video.
-- **La pregunta para comentarios** («¿qué es lo primero que harías?»): es fácil de contestar y suele traer muchos comentarios.
+- Notas de prensa:
+  - Milenio, Expansión y Vanguardia (la escuela de Chiapas);
+  - CBS News (A. Campbell, Jack Whittaker);
+  - NBC News (Edwin Castro);
+  - AP y Pittsburgh Post-Gazette (Bud Post);
+  - NPR (Stefan Mandel);
+  - Fortune y Bloomberg (Steve Jobs).
