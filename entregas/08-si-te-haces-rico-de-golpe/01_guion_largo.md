@@ -4,9 +4,9 @@
 **Narrador:** voz masculina en off (ElevenLabs, voz «BRIAN CM», la misma del canal)
 **Personaje en pantalla:** «Tú», con rostro ilustrado y sudadera mostaza (lo dibujo yo). En este video, «Tú» es quien se acaba de ganar el Melate.
 **Tono:** de amigo a amigo, platicando con quien ve. Divertido en las trampas, con suspenso en las historias de los ganadores y claro en el instructivo.
-**Hilo del video:** al inicio le pido a la gente que cierre los ojos y «se gane» el Melate: 150 millones de pesos. Todo el video juega con ese premio imaginario, y el cierre regresa a ese momento.
+**Hilo del video:** abre con la historia de Bud Post (cobró 16 millones con 2.46 dólares en el banco y al año debía un millón) y cierra con su frase «Era más feliz cuando estaba quebrado». En medio, el público juega con un Melate imaginario de 150 millones de pesos.
 **Audio:** voz en off, música de fondo y efectos de sonido de Epidemic Sound (regla del canal); los efectos nunca superan la voz.
-**Extensión:** unas 1,880 palabras, unos 12 minutos y medio (ver «Conteo» al final).
+**Extensión:** unas 1,920 palabras, unos 13 minutos (ver «Conteo» al final).
 
 > Los subtítulos de sección y todo lo que va entre corchetes **no se narra**.
 > **Indicaciones de locución:**
@@ -19,23 +19,25 @@
 
 ---
 
-## SECCIÓN 0 · Gancho: "Cierra los ojos" · 0:00 – 1:04
+## SECCIÓN 0 · Gancho: "Dos dólares con cuarenta y seis centavos" · 0:00 – 1:20
 
-[MÁS LENTO] Haz algo por mí. Cierra los ojos tres segundos. [PAUSA LARGA] [SUSURRO] Ya puedes abrirlos.
+[TENSO] [MÁS LENTO] Pensilvania, 1988. Un hombre llega a cobrar su premio de la lotería: más de 16 millones de dólares. [PAUSA] En su cuenta del banco tiene… dos dólares con cuarenta y seis centavos.
 
-[ALEGRE] [MÁS RÁPIDO] Felicidades: mientras los tenías cerrados, te ganaste el Melate. Ciento cincuenta millones de pesos. Así, de golpe.
+[MÁS RÁPIDO] Un año después, el premio ya no existe. Debe un millón de dólares. Lo demandaron, le pidieron prestado hasta los que no conocía… [SUSURRO] y su propio hermano contrató a alguien para matarlo.
 
-[PAUSA] A ver, sé honesto… ¿qué fue lo primero que pensaste? [MÁS RÁPIDO] ¿Renunciar a la chamba? ¿La casa para tu mamá? ¿Un viaje a Japón? ¿Salirte por fin del grupo de WhatsApp de la familia?
+[PAUSA LARGA] [MÁS LENTO] Se llamaba William «Bud» Post. [PAUSA] Y no es el único.
 
-[TONO IRÓNICO] Tranquilo, todos pensamos lo mismo. [MÁS LENTO] Pero hoy te voy a contar qué les pasó a personas que de verdad se lo ganaron. [PAUSA] Y te adelanto algo: a muchas no les fue como en tu sueño.
+[MÁS RÁPIDO] Hay una mujer que ganó la lotería dos veces… y terminó viviendo en una casa rodante. Un economista que la ganó catorce veces… sin depender de la suerte. [SORPRENDIDO] Y un señor que fue a cobrar su premio disfrazado de película de terror.
 
-[TENSO] Una mujer que ganó la lotería dos veces… y terminó viviendo en una casa rodante. Un hombre al que su propio hermano quiso matar por la herencia. [SORPRENDIDO] Y otro que fue a cobrar su premio disfrazado de película de terror.
+[TONO IRÓNICO] Y tú pensando que lo difícil era ganar.
 
-[MÁS LENTO] Porque ganar el dinero, resulta, es la parte fácil. [PAUSA] Lo difícil es que no se te vaya.
+[ALEGRE] A ver, hagamos de cuenta que el del boleto eres tú. Te acabas de ganar el Melate: ciento cincuenta millones de pesos. [MÁS RÁPIDO] ¿Qué haces primero? ¿Renuncias a la chamba? ¿Le compras la casa a tu mamá? ¿Te sales por fin del grupo de WhatsApp de la familia?
+
+[MÁS LENTO] Hoy te voy a dar el instructivo que no viene atrás del boleto. [PAUSA] Porque ganar el dinero es la parte fácil. Lo difícil… es que no se te vaya.
 
 ---
 
-## SECCIÓN 1 · "Lo que nadie te dice del premio" · 1:04 – 3:21
+## SECCIÓN 1 · "Lo que nadie te dice del premio" · 1:20 – 3:37
 
 [ALEGRE] Y ojo, que esto no solo le pasa a quien se gana la lotería. [MÁS RÁPIDO] Le pasa a quien hereda del tío que ni conocía. Al que tenía un terreno que nadie quería… hasta que la carretera nueva pasó justo por ahí. O a la familia que le vendió la taquería a una cadena grande.
 
@@ -55,7 +57,7 @@
 
 ---
 
-## SECCIÓN 2 · Trampa 1: "La mesa de juego" · 3:21 – 5:34
+## SECCIÓN 2 · Trampa 1: "La mesa de juego" · 3:37 – 5:50
 
 [TONO IRÓNICO] La primera trampa suena absurda: apostar. ¿Quién se gana la lotería y luego va al casino a arriesgarla? [PAUSA] [MÁS LENTO] Pues tiene lógica. El que compra boletos cada semana es alguien al que le gusta arriesgarse. Y ganar no le quita lo apostador… [ÉNFASIS: confirma] le confirma que la suerte está de su lado.
 
@@ -71,19 +73,19 @@
 
 ---
 
-## SECCIÓN 3 · Trampa 2: "La fila afuera de tu casa" · 5:34 – 6:53
+## SECCIÓN 3 · Trampa 2: "La fila afuera de tu casa" · 5:50 – 6:57
 
 [MÁS RÁPIDO] La segunda trampa llega sola… y hace fila afuera de tu casa. [TONO IRÓNICO] El compadre con un negocio «que no puede fallar». La tía que solo te hablaba en las posadas. El primo que ni sabías que tenías. [PAUSA] Y detrás de todos ellos… los abogados.
 
 [TENSO] Porque cuando tienes mucho dinero y todo el mundo lo sabe, te vuelves un blanco. Exparejas, exsocios, vecinos: cualquiera puede encontrar una razón para demandarte.
 
-[TRISTE] William «Bud» Post se ganó más de 16 millones de dólares en la lotería de Pensilvania, en 1988. El día que fue a cobrar tenía menos de tres dólares en el banco. [MÁS RÁPIDO] Una exnovia lo demandó y se quedó con una parte. Sus familiares le pidieron para negocios que fracasaron. [SUSURRO] Y su propio hermano le pagó a alguien para matarlo y quedarse con la herencia. [PAUSA LARGA] [MÁS LENTO] El plan falló. Pero un año después de ganar, Bud ya debía un millón de dólares. Y años más tarde dijo una frase que se volvió famosa: «Era más feliz cuando estaba quebrado».
+[TRISTE] ¿Te acuerdas de Bud Post, el de los dos dólares en el banco? Él vivió esta trampa completita. [MÁS RÁPIDO] Una exnovia lo demandó y se quedó con una parte del premio. Sus familiares lo convencieron de meterle dinero a negocios que fracasaron. [SUSURRO] Y su hermano, el que contrató al asesino, lo hizo para quedarse con la herencia. [PAUSA] [MÁS LENTO] El plan falló. [PAUSA] El dinero, en cambio, sí se fue.
 
 [TONO IRÓNICO] Claro, tú puedes pagar a los mejores abogados… que cobran hasta 2,500 dólares la hora. [MÁS LENTO] En un pleito largo, hay quien termina pagando más en abogados que lo que le pedían en la demanda.
 
 ---
 
-## SECCIÓN 4 · Trampa 3: "Presumir" · 6:53 – 8:23
+## SECCIÓN 4 · Trampa 3: "Presumir" · 6:57 – 8:26
 
 [ALEGRE] La tercera trampa es la que todos imaginamos primero: gastarlo. [SORPRENDIDO] Y es la menos peligrosa. [PAUSA] Porque, aunque suene a chiste, a esa escala gastar es difícil. [MÁS RÁPIDO] Te compras una casa enorme… y sube de precio. Un coche de colección… y cada año vale más. Un terreno… y te lo quieren comprar al doble. [TONO IRÓNICO] Los millonarios hasta se quejan: «el dinero atrae más dinero». Pobrecitos.
 
@@ -95,7 +97,7 @@
 
 ---
 
-## SECCIÓN 5 · "El instructivo que no viene en el boleto" · 8:23 – 11:22
+## SECCIÓN 5 · "El instructivo que no viene en el boleto" · 8:26 – 11:25
 
 [MÁS RÁPIDO] Paso uno: cierra la boca. [PAUSA] No le cuentes a nadie. Ni a tu mejor amigo, ni al grupo de la familia, ni a tus seguidores. [MÁS LENTO] Por lo menos hasta terminar los otros cinco pasos.
 
@@ -117,24 +119,26 @@
 
 ---
 
-## SECCIÓN 6 · Cierre: "Abre los ojos" · 11:22 – 12:41
+## SECCIÓN 6 · Cierre: "Nadie le dio el instructivo" · 11:25 – 13:02
 
-[MÁS LENTO] ¿Te acuerdas del principio, cuando cerraste los ojos? [PAUSA] Ahora que conoces las trampas, dime la verdad: ¿todavía harías lo primero que se te ocurrió?
+[MÁS LENTO] Claro, para la mayoría de nosotros el verdadero paso uno es otro: [PAUSA] tener el millón. [ALEGRE] Y la forma más común de llegar ahí no es la lotería.
 
-[SORPRENDIDO] Te dejo un último dato curioso. Steve Jobs fundó Apple, que llegó a ser la empresa más valiosa del mundo… pero la mayor parte de su fortuna no vino de ahí. [MÁS LENTO] Vino de un pequeño estudio de animación que compró en 1986 por unos diez millones de dólares: Pixar. Años después se lo vendió a Disney, y las acciones que recibió llegaron a valer el doble que las de Apple.
+[SORPRENDIDO] Un último dato curioso: Steve Jobs fundó Apple, que llegó a ser la empresa más valiosa del mundo… pero la mayor parte de su fortuna no vino de ahí. [MÁS LENTO] Vino de un pequeño estudio de animación que compró en 1986 por unos diez millones de dólares: Pixar. Años después se lo vendió a Disney, y las acciones que recibió llegaron a valer el doble que las de Apple. [PAUSA] Ni lotería, ni herencia: algo que construyó con paciencia, cuando casi nadie creía en eso.
 
-[MÁS LENTO] Ni lotería, ni herencia. [PAUSA] Algo que construyó con paciencia, cuando casi nadie creía en eso. [ALEGRE] Esa es la otra forma de hacerse rico: la más común, y la que menos sale en las noticias.
+[MÁS LENTO] Y regresemos a Bud Post. Años después de perderlo todo, dijo una frase que se volvió famosa: [PAUSA] «Era más feliz cuando estaba quebrado».
 
-[MÁS LENTO] La suerte te puede dar millones en un día. [PAUSA] Pero conservarlos… eso ya no es suerte.
+[PAUSA] Yo no creo que el problema fuera el dinero. El problema es que nadie le dio el instructivo. [PAUSA] [ALEGRE] Tú ya lo tienes.
 
-[ALEGRE] Cuéntame en los comentarios: ¿qué fue lo primero que pensaste con los ojos cerrados? [TONO IRÓNICO] Prometo no contarle a tu tía. [ALEGRE] Y si te gustó, suscríbete. Es gratis… [TONO IRÓNICO] y de todo lo que vimos hoy, es lo único que no te puede dejar en bancarrota.
+[MÁS LENTO] Porque la suerte te puede dar millones en un día. [PAUSA] Pero conservarlos… eso ya no es suerte.
+
+[ALEGRE] Y ahora sí, cuéntame en los comentarios: si mañana te ganas el Melate, ¿qué es lo primero que harías? [TONO IRÓNICO] Y no se vale contestar «contarle a todos»… ya sabes por qué. [ALEGRE] Si te gustó, suscríbete. Es gratis… [TONO IRÓNICO] y de todo lo que vimos hoy, es lo único que no te puede dejar en bancarrota.
 
 ---
 
 ## Conteo
 
-- **Palabras narradas:** unas 1,880.
-- **Duración estimada:** unos 12 minutos y medio, con las pausas y los cambios de velocidad. El tiempo real lo mido cuando grabe la voz.
+- **Palabras narradas:** unas 1,920.
+- **Duración estimada:** unos 13 minutos, con las pausas y los cambios de velocidad. El tiempo real lo mido cuando grabe la voz.
 
 ---
 
@@ -149,7 +153,7 @@
 | Que no se parezca tanto a tu texto: ideas propias, platicar con el público, ingenio, gancho y cierre originales | Lo reescribí desde cero (ver abajo). |
 
 ### Lo nuevo de esta versión
-- **El gancho:** «Cierra los ojos tres segundos… te acabas de ganar el Melate». Luego le pregunto qué pensó primero (renunciar a la chamba, la casa para tu mamá, salirte del grupo de WhatsApp de la familia) y adelanto tres historias para que se quede.
+- **El gancho (cambiado en tu segunda revisión):** arranca en frío con una historia real: Bud Post llega a cobrar 16 millones de dólares con 2.46 dólares en su cuenta; al año debe un millón y su hermano contrató a alguien para matarlo. Luego adelanto las otras historias (la mujer que ganó dos veces, el economista que ganó 14 veces, el señor disfrazado) y hasta después invito al público a imaginarse con el Melate y le pregunto qué haría primero (renunciar a la chamba, la casa para tu mamá, salirte del grupo de WhatsApp de la familia).
 - **Un hilo que atraviesa todo el video:** los 150 millones imaginarios. Están «en el marcador» desde la Sección 1, vuelven en el casino y en el paso 5 («entre 250 mil y 600 mil pesos al mes… creo que sí sale para los tacos»).
 - **Datos que cualquiera entiende:**
   - la probabilidad del Melate (1 entre 32 millones);
@@ -164,7 +168,7 @@
   - «las loterías, muy deportivas, respondieron… cambiando las reglas»;
   - «¿alguien le ha pedido prestado? Nadie sabe»;
   - «regresa al paso dos».
-- **El cierre regresa al gancho:** «¿te acuerdas cuando cerraste los ojos?». Pregunta si todavía harías lo mismo, cierra con «conservarlos ya no es suerte» y pide en comentarios lo que pensaste («prometo no contarle a tu tía»).
+- **El cierre regresa al gancho:** después del dato de Steve Jobs y Pixar, vuelve Bud Post con su frase «Era más feliz cuando estaba quebrado» y el remate: «Yo no creo que el problema fuera el dinero. El problema es que nadie le dio el instructivo. Tú ya lo tienes». En comentarios: «si mañana te ganas el Melate, ¿qué harías primero? Y no se vale contestar "contarle a todos"… ya sabes por qué».
 - **La suscripción con chiste:** «es lo único que no te puede dejar en bancarrota».
 
 ### Lo que se mantiene de tu guion

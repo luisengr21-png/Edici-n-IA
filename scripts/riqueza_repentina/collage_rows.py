@@ -4,34 +4,46 @@
 # Hilo del video: el «marcador» con los 150 millones imaginarios (lo dibujo yo).
 
 # ────────────────────────────────────────────────────────────────
-S('SECCIÓN 0 · Gancho: "Cierra los ojos"')
-R('Haz algo por mí', 'espacio',
-  'Escena lenta entre estrellas. Una nota a mano y una cuenta regresiva dibujada; en la pausa larga la pantalla se oscurece casi por completo.',
-  [], ['estrellas que titilan', 'cuenta regresiva dibujada'], [('cierra los ojos', 'mano'), ('3… 2… 1…', 'marcador')], '⚡')
-R('Felicidades: mientras los tenías cerrados', 'desenfocado',
+S('SECCIÓN 0 · Gancho: "Dos dólares con cuarenta y seis centavos"')
+R('Pensilvania, 1988', 'periódico',
+  'Arranque en frío: ficha de máquina de escribir con el lugar y el año. Cae el boleto con rebote y el titular con el premio.',
+  [('recorte', 'Boleto de lotería genérico, sin marca ni logo (si trae marca, la tapo yo)', 'lottery ticket isolated png generic', 'boleto')],
+  ['nota de papel de color'], [('Pensilvania · 1988', 'mano'), ('$16 MILLONES DE DÓLARES', 'titular')], '⚡')
+R('En su cuenta del banco tiene', 'papel oscuro',
+  'Silencio: un estado de cuenta dibujado y el saldo que se escribe despacio con marcador. Un emoji de cara seria.',
+  [], ['estado de cuenta dibujado', 'emoji de cara seria'], [('saldo: $2.46', 'marcador')], '🪝')
+R('Un año después, el premio ya no existe', 'cuadriculado',
+  'Ritmo rápido: una gráfica cae en picada hasta debajo de cero; entran manos pidiendo desde los bordes.',
+  [('recorte', 'Mano abierta pidiendo, con la palma hacia arriba', 'open hand palm up asking isolated png', 'mano_pide')],
+  ['gráfica que baja'], [('-$1 MILLÓN', 'titular'), ('demandas', 'mano')])
+R('y su propio hermano contrató', 'papel arrugado',
+  'Penumbra: un sobre pasa de una mano a otra. Cae un sello rojo.',
+  [('recorte', 'Sobre de carta de papel, cerrado, un poco viejo', 'paper envelope isolated png vintage', 'sobre')],
+  ['sello rojo'], [('PELIGRO', 'sello')])
+R('Se llamaba William', 'mármol',
+  'Pausa larga: el nombre se escribe con máquina de escribir en una nota de color. Después, una nota a mano que adelanta lo que viene.',
+  [], ['nota de papel de color', 'flecha curva'], [('William «Bud» Post', 'titular'), ('no es el único', 'mano')])
+R('Hay una mujer que ganó la lotería dos veces', 'periódico',
+  'Avance de las historias, rápido: cae una polaroid con dos boletos y luego la casa rodante.',
+  ['=@boleto', ('recorte', 'Casa rodante vieja (tráiler) de las que se ven en parques de casas móviles', 'old trailer home isolated png', 'trailer')],
+  ['marco de polaroid'], [('dos veces', 'mano')], '🪝')
+R('Un economista que la ganó catorce veces', 'papel arrugado',
+  'Caen dos polaroids más, una por frase: una montaña de boletos dibujada y un antifaz.',
+  [('recorte', 'Antifaz de carnaval negro (genérico, no de ninguna película)', 'black masquerade mask isolated png', 'antifaz')],
+  ['marcos de polaroid', 'montaña de boletos dibujada'], [('14 veces', 'mano'), ('disfrazado', 'mano')])
+R('Y tú pensando que lo difícil', 'desenfocado',
   'Golpe de luz: sobre billetes desenfocados entra la tarjeta de la tómbola, «Tú» brinca y cae un sello. Aparece el marcador con el premio.',
   [('foto', 'Montones de billetes de dólar, de cerca (va desenfocada de fondo)', 'pile of dollar bills close up', 'billetes'),
    ('video', 'Tómbola o máquina de lotería mezclando bolas numeradas, de cerca', 'lottery ball machine drawing close up', 'tombola')],
   ['personaje «Tú» feliz', 'marcador dibujado', 'sello'], [('¡PREMIO MAYOR!', 'sello'), ('$150 MILLONES', 'titular')], '⚡')
-R('A ver, sé honesto', 'rayado',
+R('Qué haces primero', 'rayado',
   '«Tú» con un globo de pensamiento. Adentro aparecen, una tras otra, sus ideas con un emoji cada una.',
-  [], ['personaje «Tú» como estampa', 'globo de pensamiento', 'emojis (casa, Japón, celular)'],
-  [('renunciar', 'mano'), ('casa para mamá', 'mano'), ('viaje a Japón', 'mano'), ('salir del grupo', 'marcador')])
-R('Tranquilo, todos pensamos lo mismo', 'cuadriculado',
-  '«Tú» guiña un ojo junto a una tarjeta de color que dice «el sueño». En «Pero hoy te voy a contar», la tarjeta se voltea: del otro lado dice lo que pasó de verdad, con un emoji de ojos bien abiertos.',
-  [], ['personaje «Tú» guiñando', 'tarjeta que se voltea', 'emoji de ojos'], [('el sueño', 'mano'), ('la realidad', 'marcador')])
-R('Una mujer que ganó la lotería dos veces', 'periódico',
-  'Avance de las historias: cae una foto tipo polaroid con dos boletos y luego la casa rodante.',
-  [('recorte', 'Boleto de lotería genérico, sin marca ni logo (si trae marca, la tapo yo)', 'lottery ticket isolated png generic', 'boleto'),
-   ('recorte', 'Casa rodante vieja (tráiler) de las que se ven en parques de casas móviles', 'old trailer home isolated png', 'trailer'),
-   ],
-  ['marco de polaroid'], [('dos veces', 'mano')], '🪝')
-R('Un hombre al que su propio hermano', 'papel arrugado',
-  'Caen dos polaroids más, una por frase: un sobre oscuro y un antifaz.',
-  [('recorte', 'Sobre de carta de papel, cerrado, un poco viejo', 'paper envelope isolated png vintage', 'sobre'),
-   ('recorte', 'Antifaz de carnaval negro (genérico, no de ninguna película)', 'black masquerade mask isolated png', 'antifaz')],
-  ['marcos de polaroid'], [('su hermano', 'mano'), ('disfrazado', 'mano')])
-R('Porque ganar el dinero, resulta', 'papel oscuro',
+  [], ['personaje «Tú» como estampa', 'globo de pensamiento', 'emojis (casa, oficina, celular)'],
+  [('renunciar', 'mano'), ('casa para mamá', 'mano'), ('salir del grupo', 'marcador')])
+R('Hoy te voy a dar el instructivo', 'papel oscuro',
+  'Un instructivo dibujado se despliega junto al boleto, como si viniera pegado atrás.',
+  ['=@boleto'], ['instructivo dibujado'], [('el instructivo', 'marcador')])
+R('Porque ganar el dinero es la parte fácil', 'mármol',
   'Una balanza dibujada: de un lado «ganarlo», del otro «que no se vaya», que pesa mucho más.',
   [], ['balanza dibujada'], [('ganarlo', 'mano'), ('que no se vaya', 'marcador')])
 
@@ -174,19 +186,19 @@ R('Y detrás de todos ellos', 'mármol',
   [('recorte', 'Abogado de traje con portafolio, de cuerpo entero', 'lawyer suit briefcase full body isolated png', 'abogado'),
    ('recorte', 'Mano señalando con el dedo índice', 'hand pointing finger isolated png', 'dedo')],
   ['diana dibujada'], [('los abogados', 'marcador'), ('te vuelves un blanco', 'mano')])
-R('William Bud Post se ganó', 'periódico',
-  'Ficha de máquina de escribir con su nombre, lugar y año. Titular con el premio y una nota con lo que tenía en el banco.',
-  [], ['nota de papel de color'], [('Bud Post · Pensilvania, 1988', 'mano'), ('$16 millones de dólares', 'titular'), ('menos de $3 en el banco', 'marcador')])
+R('Te acuerdas de Bud Post', 'periódico',
+  'Regresa la nota del inicio con su nombre y el boleto. Una flecha curva apunta al saldo dibujado.',
+  ['=@boleto'], ['nota de papel de color', 'flecha curva'], [('Bud Post, otra vez', 'mano'), ('la trampa completita', 'marcador')])
 R('Una exnovia lo demandó', 'papel crema',
   'Cae el recorte de un mazo de juez con golpe. Una lista se escribe rápido.',
   [('recorte', 'Mazo de juez de madera', 'judge gavel isolated png', 'mazo')],
   ['lista a mano'], [('demanda', 'mano'), ('negocios fallidos', 'mano')])
-R('Y su propio hermano le pagó', 'papel oscuro',
-  'Escena en penumbra: un sobre pasa de una mano a otra. Un sello rojo.',
-  ['=@sobre'], ['sello rojo'], [('PELIGRO', 'sello')])
+R('Y su hermano, el que contrató', 'papel oscuro',
+  'Escena en penumbra: regresa el sobre del inicio, ahora sobre un testamento dibujado.',
+  ['=@sobre'], ['testamento dibujado'], [('la herencia', 'marcador')])
 R('El plan falló', 'cuadriculado',
-  'Una palomita en «el plan falló»; luego una gráfica cae en picada hasta debajo de cero y la frase aparece con marcador.',
-  [], ['palomita', 'gráfica que baja'], [('-$1 millón de dólares', 'titular'), ('«Era más feliz cuando estaba quebrado»', 'marcador')])
+  'Una palomita en «el plan falló»; luego los billetes dibujados salen volando del cuadro.',
+  [], ['palomita', 'billetes dibujados que se van'], [('el plan falló', 'mano'), ('el dinero sí se fue', 'marcador')])
 R('Claro, tú puedes pagar a los mejores abogados', 'rayado',
   '«Tú» junto al abogado. Un cronómetro dibujado corre y la tarifa sube.',
   ['=@abogado'], ['personaje «Tú» como estampa', 'cronómetro dibujado'], [('$2,500 dólares la hora', 'titular')])
@@ -260,7 +272,7 @@ R('con máscara de película de terror', 'cuadriculado',
   ['=@antifaz'], ['capa dibujada', 'emoji asustado'], [('capa y guantes negros', 'mano')])
 R('Exagerado, sí', 'rayado',
   'Una mano pidiendo dinero se acerca… y se queda sin saber a quién pedirle. Emoji encogiéndose de hombros.',
-  [('recorte', 'Mano abierta extendida hacia arriba, pidiendo algo', 'open hand reaching asking isolated png', 'mano')],
+  ['=@mano_pide'],
   ['emoji encogiéndose de hombros'], [('nadie sabe', 'marcador')])
 R('Paso dos: rodéate de expertos', 'papel arrugado',
   'Titular del paso. Entra el abogado y le da la mano a «Tú».',
@@ -309,11 +321,11 @@ R('Eso sí, cada país tiene sus reglas', 'papel oscuro',
   ['=@abogado'], ['sello', 'flecha curva'], [('OJO', 'sello'), ('regresa al paso 2', 'marcador')])
 
 # ────────────────────────────────────────────────────────────────
-S('SECCIÓN 6 · Cierre: "Abre los ojos"')
-R('¿Te acuerdas del principio', 'espacio',
-  'Regresan las estrellas del inicio. «Tú» flota con los ojos cerrados; poco a poco los abre.',
-  [], ['estrellas que titilan', 'personaje «Tú» (ojos cerrados → abiertos)'], [('¿todavía lo harías?', 'mano')])
-R('Te dejo un último dato curioso', 'papel oscuro',
+S('SECCIÓN 6 · Cierre: "Nadie le dio el instructivo"')
+R('Claro, para la mayoría de nosotros', 'espacio',
+  'Escena lenta entre estrellas: un «1» dibujado con un signo de pregunta; luego se tacha la palabra lotería.',
+  [], ['estrellas que titilan', 'tachón'], [('el verdadero paso uno', 'mano'), ('tener el millón', 'marcador')])
+R('Un último dato curioso', 'papel oscuro',
   'Entra el recorte de una computadora de escritorio de los años ochenta. Nota a mano.',
   [('recorte', 'Computadora de escritorio de los años 80, beige, sin logos visibles', '1980s vintage computer beige isolated png')],
   [], [('la empresa más valiosa', 'mano')], '⚡')
@@ -329,15 +341,18 @@ R('Ni lotería, ni herencia', 'mármol',
   '«Tú» acomoda bloques de madera que forman una escalera; arriba crece un brote.',
   [('recorte', 'Bloques de madera de construcción apilados', 'wooden building blocks stacked isolated png')],
   ['personaje «Tú» como estampa', 'brote dibujado'], [('algo que se construye', 'marcador')])
-R('Esa es la otra forma de hacerse rico', 'cuadriculado',
-  'Un periódico dibujado con titulares de lotería se hace a un lado; abajo queda una escalera de bloques que sube despacio.',
-  [], ['escalera dibujada'], [('la más común', 'mano'), ('la que no sale en las noticias', 'marcador')])
-R('La suerte te puede dar millones', 'espacio',
+R('Y regresemos a Bud Post', 'periódico',
+  'Regresa la nota con su nombre. La frase se escribe despacio con marcador, entre comillas.',
+  [], ['nota de papel de color'], [('«Era más feliz cuando estaba quebrado»', 'marcador')])
+R('Yo no creo que el problema fuera el dinero', 'mármol',
+  'Se tacha «el dinero». El instructivo del inicio entra y «Tú» lo recibe con una sonrisa.',
+  [], ['tachón', 'instructivo dibujado', 'personaje «Tú» sonriente'], [('el dinero', 'mano'), ('tú ya lo tienes', 'marcador')])
+R('Porque la suerte te puede dar millones', 'espacio',
   'Escena lenta: un trébol dibujado flota entre estrellas. La frase se escribe letra por letra.',
   [], ['trébol dibujado'], [('conservarlos ya no es suerte', 'marcador')], '🪝')
-R('Cuéntame en los comentarios', 'rayado',
-  '«Tú» con un globo de diálogo y la pregunta; abajo, una nota con un emoji guiñando.',
-  [], ['personaje «Tú» como estampa', 'globo de diálogo', 'emoji guiñando'], [('¿qué pensaste primero?', 'mano'), ('no le cuento a tu tía', 'marcador')])
-R('Y si te gustó, suscríbete', 'desenfocado',
+R('Y ahora sí, cuéntame en los comentarios', 'rayado',
+  '«Tú» con un globo de diálogo y la pregunta; abajo, un megáfono tachado con una X roja.',
+  [], ['personaje «Tú» como estampa', 'globo de diálogo', 'emoji de megáfono', 'X roja'], [('¿qué harías primero?', 'mano'), ('contarle a todos', 'marcador')])
+R('Si te gustó, suscríbete', 'desenfocado',
   'Sobre los billetes desenfocados caen un pulgar arriba y un sello. El marcador vuelve a los 150 millones.',
   ['=@billetes'], ['pulgar arriba (emoji)', 'sello', 'marcador dibujado'], [('SUSCRÍBETE', 'sello'), ('lo único que no te deja en bancarrota', 'marcador')])

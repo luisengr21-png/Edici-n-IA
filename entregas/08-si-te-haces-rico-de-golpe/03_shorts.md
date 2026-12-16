@@ -35,11 +35,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
-| 0:00–0:05 | Tarjeta de la tómbola; cae el boleto y un sello «1985» | `escena_002.mp4`, `recorte_005_a.png` | «¿SUERTE DOBLE?» (lo hago yo) |
-| 0:05–0:10 | Segundo boleto encima del primero; sello «¡OTRA VEZ!» y monedas que caen | `recorte_005_a.png`, `recorte_054.png` | — |
-| 0:10–0:16 | Sobre fieltro verde: fichas, dados y una gráfica en zigzag que cae | `recorte_025_a.png`, `recorte_025_b.png` | — |
-| 0:16–0:22 | El malecón de casinos de noche en tarjeta; luego la casa rodante con una nube con lluvia | `foto_030.jpg`, `recorte_005_b.png` | — |
-| 0:22–0:27 | Un trébol dibujado que se marchita sobre el boleto | `recorte_005_a.png` | — |
+| 0:00–0:05 | Tarjeta de la tómbola; cae el boleto y un sello «1985» | `escena_008.mp4`, `recorte_001.png` | «¿SUERTE DOBLE?» (lo hago yo) |
+| 0:05–0:10 | Segundo boleto encima del primero; sello «¡OTRA VEZ!» y monedas que caen | `recorte_001.png`, `recorte_058.png` | — |
+| 0:10–0:16 | Sobre fieltro verde: fichas, dados y una gráfica en zigzag que cae | `recorte_029_a.png`, `recorte_029_b.png` | — |
+| 0:16–0:22 | El malecón de casinos de noche en tarjeta; luego la casa rodante con una nube con lluvia | `foto_034.jpg`, `recorte_006.png` | — |
+| 0:22–0:27 | Un trébol dibujado que se marchita sobre el boleto | `recorte_001.png` | — |
 
 ---
 
@@ -60,10 +60,10 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
-| 0:00–0:05 | Signo de pregunta gigante que gira sobre la tómbola | `escena_002.mp4` | «¿LOTERÍA HACKEADA?» (lo hago yo) |
+| 0:00–0:05 | Signo de pregunta gigante que gira sobre la tómbola | `escena_008.mp4` | «¿LOTERÍA HACKEADA?» (lo hago yo) |
 | 0:05–0:10 | Ficha de máquina de escribir con su nombre y fórmulas dibujadas alrededor | — | — |
-| 0:10–0:16 | Cajas de cartón repletas de boletos; boletos que llueven | `recorte_040.png`, `recorte_005_a.png` | — |
-| 0:16–0:20 | Titular con el premio y monedas que caen | `recorte_054.png` | — |
+| 0:10–0:16 | Cajas de cartón repletas de boletos; boletos que llueven | `recorte_044.png`, `recorte_001.png` | — |
+| 0:16–0:20 | Titular con el premio y monedas que caen | `recorte_058.png` | — |
 | 0:20–0:27 | Catorce palomitas que se dibujan rápido; cae el sello «REGLAS NUEVAS» | — | — |
 
 ---
@@ -85,11 +85,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Qué se ve (estilo collage, vertical) | Recursos (del largo) | Texto arriba |
 |---|---|---|---|
-| 0:00–0:05 | «Tú» se tapa la boca; el boleto entra en un sobre que se cierra | `recorte_005_a.png`, `recorte_006_a.png` | «REGLA #1» (lo hago yo) |
+| 0:00–0:05 | «Tú» se tapa la boca; el boleto entra en un sobre que se cierra | `recorte_001.png`, `recorte_004.png` | «REGLA #1» (lo hago yo) |
 | 0:05–0:12 | Titular con el premio récord sobre papel de periódico | — | — |
-| 0:12–0:17 | Tarjeta de los fotógrafos con flash; sello «NOMBRE PÚBLICO» | `escena_058.mp4` | — |
-| 0:17–0:25 | El antifaz con una capa negra dibujada y un emoji asustado | `recorte_006_b.png` | — |
-| 0:25–0:31 | Manos que piden dinero entran desde los bordes hacia «Tú», cada una con una etiqueta «primo» | `recorte_070.png` | — |
+| 0:12–0:17 | Tarjeta de los fotógrafos con flash; sello «NOMBRE PÚBLICO» | `escena_062.mp4` | — |
+| 0:17–0:25 | El antifaz con una capa negra dibujada y un emoji asustado | `recorte_007.png` | — |
+| 0:25–0:31 | Manos que piden dinero entran desde los bordes hacia «Tú», cada una con una etiqueta «primo» | `recorte_003.png` | — |
 
 ---
 

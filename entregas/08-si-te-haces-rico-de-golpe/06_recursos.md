@@ -25,32 +25,32 @@ Personas y objetos recortados. Son la base del estilo: entran como estampas con 
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
-| ☐ | `recorte_005_a.png` | Boleto de lotería genérico, sin marca ni logo (si trae marca, la tapo yo) | 5, 14, 20, 28, 29, 31, 57, 60 | `lottery ticket isolated png generic` |
-| ☐ | `recorte_005_b.png` | Casa rodante vieja (tráiler) de las que se ven en parques de casas móviles | 5, 30 | `old trailer home isolated png` |
-| ☐ | `recorte_006_a.png` | Sobre de carta de papel, cerrado, un poco viejo | 6, 48 | `paper envelope isolated png vintage` |
-| ☐ | `recorte_006_b.png` | Antifaz de carnaval negro (genérico, no de ninguna película) | 6, 68, 69, 78 | `black masquerade mask isolated png` |
-| ☐ | `recorte_008.png` | Testamento antiguo de papel enrollado, con sello de cera roja | 8 | `old scroll will wax seal isolated png` |
-| ☐ | `recorte_025_a.png` | Fichas de casino apiladas, sin logos | 25, 34, 78 | `casino chips stack isolated png` |
-| ☐ | `recorte_025_b.png` | Dos dados rojos | 25, 31 | `red dice isolated png` |
-| ☐ | `recorte_033_a.png` | Mansión moderna grande, de frente | 33, 53 | `modern luxury mansion isolated png` |
-| ☐ | `recorte_033_b.png` | Auto deportivo clásico rojo, de lado, sin logos visibles | 33, 53 | `classic red sports car side view isolated png` |
-| ☐ | `recorte_040.png` | Cajas de cartón abiertas llenas de papeles o boletos | 40 | `cardboard boxes full of papers isolated png` |
-| ☐ | `recorte_044_a.png` | Dos manos con traje dándose un apretón (cerrar un trato) | 44, 72 | `business handshake isolated png` |
-| ☐ | `recorte_044_b.png` | Piñata mexicana de estrella, de colores | 44 | `mexican star pinata isolated png` |
-| ☐ | `recorte_045_a.png` | Abogado de traje con portafolio, de cuerpo entero | 45, 50, 71, 83 | `lawyer suit briefcase full body isolated png` |
-| ☐ | `recorte_045_b.png` | Mano señalando con el dedo índice | 45 | `hand pointing finger isolated png` |
-| ☐ | `recorte_047.png` | Mazo de juez de madera | 47, 76 | `judge gavel isolated png` |
-| ☐ | `recorte_054.png` | Moneda dorada brillante, de frente, sin ningún logo ni símbolo de marca | 54, 75 | `gold coin isolated png front view` |
-| ☐ | `recorte_059.png` | Maletín abierto lleno de billetes | 59 | `briefcase full of money isolated png` |
-| ☐ | `recorte_070.png` | Mano abierta extendida hacia arriba, pidiendo algo | 70 | `open hand reaching asking isolated png` |
-| ☐ | `recorte_075.png` | Caja fuerte de metal con la puerta abierta, vacía | 75, 76 | `open safe vault isolated png` |
-| ☐ | `recorte_077.png` | Colchón viejo con billetes asomándose por un lado | 77 | `old mattress isolated png` |
-| ☐ | `recorte_079.png` | Calculadora de escritorio | 79 | `calculator isolated png` |
-| ☐ | `recorte_081.png` | Globo terráqueo antiguo de escritorio | 81 | `vintage desk globe isolated png` |
-| ☐ | `recorte_085.png` | Computadora de escritorio de los años 80, beige, sin logos visibles | 85 | `1980s vintage computer beige isolated png` |
-| ☐ | `recorte_086_a.png` | Claqueta de cine | 86 | `film clapperboard isolated png` |
-| ☐ | `recorte_086_b.png` | Carrete de película antiguo | 86 | `vintage film reel isolated png` |
-| ☐ | `recorte_088.png` | Bloques de madera de construcción apilados | 88 | `wooden building blocks stacked isolated png` |
+| ☐ | `recorte_001.png` | Boleto de lotería genérico, sin marca ni logo (si trae marca, la tapo yo) | 1, 6, 10, 18, 24, 32, 33, 35, 50, 61, 64 | `lottery ticket isolated png generic` |
+| ☐ | `recorte_003.png` | Mano abierta pidiendo, con la palma hacia arriba | 3, 74 | `open hand palm up asking isolated png` |
+| ☐ | `recorte_004.png` | Sobre de carta de papel, cerrado, un poco viejo | 4, 52 | `paper envelope isolated png vintage` |
+| ☐ | `recorte_006.png` | Casa rodante vieja (tráiler) de las que se ven en parques de casas móviles | 6, 34 | `old trailer home isolated png` |
+| ☐ | `recorte_007.png` | Antifaz de carnaval negro (genérico, no de ninguna película) | 7, 72, 73, 82 | `black masquerade mask isolated png` |
+| ☐ | `recorte_012.png` | Testamento antiguo de papel enrollado, con sello de cera roja | 12 | `old scroll will wax seal isolated png` |
+| ☐ | `recorte_029_a.png` | Fichas de casino apiladas, sin logos | 29, 38, 82 | `casino chips stack isolated png` |
+| ☐ | `recorte_029_b.png` | Dos dados rojos | 29, 35 | `red dice isolated png` |
+| ☐ | `recorte_037_a.png` | Mansión moderna grande, de frente | 37, 57 | `modern luxury mansion isolated png` |
+| ☐ | `recorte_037_b.png` | Auto deportivo clásico rojo, de lado, sin logos visibles | 37, 57 | `classic red sports car side view isolated png` |
+| ☐ | `recorte_044.png` | Cajas de cartón abiertas llenas de papeles o boletos | 44 | `cardboard boxes full of papers isolated png` |
+| ☐ | `recorte_048_a.png` | Dos manos con traje dándose un apretón (cerrar un trato) | 48, 76 | `business handshake isolated png` |
+| ☐ | `recorte_048_b.png` | Piñata mexicana de estrella, de colores | 48 | `mexican star pinata isolated png` |
+| ☐ | `recorte_049_a.png` | Abogado de traje con portafolio, de cuerpo entero | 49, 54, 75, 87 | `lawyer suit briefcase full body isolated png` |
+| ☐ | `recorte_049_b.png` | Mano señalando con el dedo índice | 49 | `hand pointing finger isolated png` |
+| ☐ | `recorte_051.png` | Mazo de juez de madera | 51, 80 | `judge gavel isolated png` |
+| ☐ | `recorte_058.png` | Moneda dorada brillante, de frente, sin ningún logo ni símbolo de marca | 58, 79 | `gold coin isolated png front view` |
+| ☐ | `recorte_063.png` | Maletín abierto lleno de billetes | 63 | `briefcase full of money isolated png` |
+| ☐ | `recorte_079.png` | Caja fuerte de metal con la puerta abierta, vacía | 79, 80 | `open safe vault isolated png` |
+| ☐ | `recorte_081.png` | Colchón viejo con billetes asomándose por un lado | 81 | `old mattress isolated png` |
+| ☐ | `recorte_083.png` | Calculadora de escritorio | 83 | `calculator isolated png` |
+| ☐ | `recorte_085.png` | Globo terráqueo antiguo de escritorio | 85 | `vintage desk globe isolated png` |
+| ☐ | `recorte_089.png` | Computadora de escritorio de los años 80, beige, sin logos visibles | 89 | `1980s vintage computer beige isolated png` |
+| ☐ | `recorte_090_a.png` | Claqueta de cine | 90 | `film clapperboard isolated png` |
+| ☐ | `recorte_090_b.png` | Carrete de película antiguo | 90 | `vintage film reel isolated png` |
+| ☐ | `recorte_092.png` | Bloques de madera de construcción apilados | 92 | `wooden building blocks stacked isolated png` |
 
 ## 3. Pinturas antiguas (dominio público) → `PINTURAS/` (2)
 
@@ -58,8 +58,8 @@ Van de fondo o como recorte, para el humor visual.
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
-| ☐ | `pintura_043.jpg` | «El abogado del pueblo» de Pieter Brueghel el Joven (hacia 1620): un abogado en su despacho lleno de papeles, con campesinos haciendo fila | 43, 73 | `Pieter Brueghel the Younger village lawyer painting` |
-| ☐ | `pintura_052.jpg` | «El hijo pródigo» de Jan Sanders van Hemessen (1536): un joven gastando su herencia en una taberna, con fiesta y monedas | 52 | `Jan Sanders van Hemessen prodigal son painting` |
+| ☐ | `pintura_047.jpg` | «El abogado del pueblo» de Pieter Brueghel el Joven (hacia 1620): un abogado en su despacho lleno de papeles, con campesinos haciendo fila | 47, 77 | `Pieter Brueghel the Younger village lawyer painting` |
+| ☐ | `pintura_056.jpg` | «El hijo pródigo» de Jan Sanders van Hemessen (1536): un joven gastando su herencia en una taberna, con fiesta y monedas | 56 | `Jan Sanders van Hemessen prodigal son painting` |
 
 ## 4. Fotos → `FOTOS/` (8)
 
@@ -67,14 +67,14 @@ Van dentro de tarjetas con marco blanco.
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
-| ☐ | `foto_002.jpg` | Montones de billetes de dólar, de cerca (va desenfocada de fondo) | 2, 92 | `pile of dollar bills close up` |
-| ☐ | `foto_009.jpg` | Carretera nueva recién pavimentada atravesando un terreno de campo vacío, vista desde arriba | 9 | `new highway through farmland aerial` |
-| ☐ | `foto_010.jpg` | Taquería mexicana de barrio con trompo de pastor, sin letreros ni marcas legibles | 10 | `mexican taco stand al pastor street` |
-| ☐ | `foto_016.jpg` | Oficina de una empresa de tecnología de los años noventa, con computadoras viejas y gente joven trabajando | 16 | `1990s tech startup office computers people` |
-| ☐ | `foto_022.jpg` | Casita roja de madera típica de Suecia junto a un lago, en verano | 22 | `swedish red wooden house lake summer` |
-| ☐ | `foto_030.jpg` | Malecón de madera frente al mar con edificios de casinos iluminados de noche, sin letreros legibles | 30 | `boardwalk casinos night ocean` |
-| ☐ | `foto_066.jpg` | Escuela rural pequeña en una comunidad de México, con patio y montañas, sin niños identificables de cerca | 66 | `rural school mexico village mountains` |
-| ☐ | `foto_081.jpg` | Puerto con barcos en el Mediterráneo, con edificios en la montaña (tipo Mónaco) | 81 | `Monaco harbor aerial` |
+| ☐ | `foto_008.jpg` | Montones de billetes de dólar, de cerca (va desenfocada de fondo) | 8, 97 | `pile of dollar bills close up` |
+| ☐ | `foto_013.jpg` | Carretera nueva recién pavimentada atravesando un terreno de campo vacío, vista desde arriba | 13 | `new highway through farmland aerial` |
+| ☐ | `foto_014.jpg` | Taquería mexicana de barrio con trompo de pastor, sin letreros ni marcas legibles | 14 | `mexican taco stand al pastor street` |
+| ☐ | `foto_020.jpg` | Oficina de una empresa de tecnología de los años noventa, con computadoras viejas y gente joven trabajando | 20 | `1990s tech startup office computers people` |
+| ☐ | `foto_026.jpg` | Casita roja de madera típica de Suecia junto a un lago, en verano | 26 | `swedish red wooden house lake summer` |
+| ☐ | `foto_034.jpg` | Malecón de madera frente al mar con edificios de casinos iluminados de noche, sin letreros legibles | 34 | `boardwalk casinos night ocean` |
+| ☐ | `foto_070.jpg` | Escuela rural pequeña en una comunidad de México, con patio y montañas, sin niños identificables de cerca | 70 | `rural school mexico village mountains` |
+| ☐ | `foto_085.jpg` | Puerto con barcos en el Mediterráneo, con edificios en la montaña (tipo Mónaco) | 85 | `Monaco harbor aerial` |
 
 ## 5. Videos (pocos) → `VIDEOS/` (4)
 
@@ -82,10 +82,10 @@ Solo para momentos humanos. También van dentro de tarjetas.
 
 | ✓ | Archivo | Qué es | Escena(s) | Palabras clave (Envato, inglés) |
 |---|---|---|---|---|
-| ☐ | `escena_002.mp4` | Tómbola o máquina de lotería mezclando bolas numeradas, de cerca | 2, 11, 29, 38 | `lottery ball machine drawing close up` |
-| ☐ | `escena_034.mp4` | Crupier repartiendo cartas en una mesa de blackjack, solo se ven las manos | 34 | `blackjack dealer dealing cards hands` |
-| ☐ | `escena_058.mp4` | Fotógrafos de prensa disparando sus cámaras con flash | 58, 65 | `press photographers camera flashes` |
-| ☐ | `escena_078.mp4` | Pantallas con gráficas y números de la bolsa de valores | 78 | `stock market screens charts numbers` |
+| ☐ | `escena_008.mp4` | Tómbola o máquina de lotería mezclando bolas numeradas, de cerca | 8, 15, 33, 42 | `lottery ball machine drawing close up` |
+| ☐ | `escena_038.mp4` | Crupier repartiendo cartas en una mesa de blackjack, solo se ven las manos | 38 | `blackjack dealer dealing cards hands` |
+| ☐ | `escena_062.mp4` | Fotógrafos de prensa disparando sus cámaras con flash | 62, 69 | `press photographers camera flashes` |
+| ☐ | `escena_082.mp4` | Pantallas con gráficas y números de la bolsa de valores | 82 | `stock market screens charts numbers` |
 
 ---
 
