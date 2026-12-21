@@ -1,11 +1,11 @@
-"""Guion técnico (02) y lista de recursos (06) del video 8 en el estilo collage.
+"""Guion técnico (02) y lista de recursos (06) del video 8 en el estilo editorial.
 Mientras no hay voz grabada, usa tiempos estimados a partir del guion (velocidad según las marcas y pausas);
 cuando exista audio/08-si-te-haces-rico-de-golpe/transcripcion_palabras_largo.json, usa los tiempos reales.
-Uso: python3 scripts/riqueza_repentina/fase1_collage.py"""
+Uso: python3 scripts/riqueza_repentina/fase1.py"""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'scripts', 'estilo'))
-from fase1_collage import generar
+from fase1_editorial import generar
 
 ENT = os.path.join(ROOT, 'entregas', '08-si-te-haces-rico-de-golpe')
 REAL = os.path.join(ROOT, 'audio', '08-si-te-haces-rico-de-golpe', 'transcripcion_palabras_largo.json')
@@ -19,7 +19,7 @@ def estimada(out):
     for i in range(1, len(parts), 2):
         for line in parts[i + 1].split('\n'):
             if not line.strip() or line.startswith('>') or line.strip() == '---': continue
-            line = re.sub(r'\[ÉNFASIS: ([^\]]*)\]', r'\1', line)
+            line = re.sub(r'\[ÉNFASIS: ([^\]]*)\]', r'\1', line).replace('✒️', ' ')
             for tok in re.split(r'(\[[^\]]*\])', line):
                 if tok.startswith('['):
                     tag = tok[1:-1]
@@ -45,5 +45,5 @@ def estimada(out):
 if __name__ == '__main__':
     aprox = not os.path.exists(REAL)
     tr = estimada(os.path.join(os.environ.get('TMPDIR', '/tmp'), 'riqueza8_estimada.json')) if aprox else REAL
-    generar(ENT, os.path.join(HERE, 'collage_rows.py'), tr, '¿Y si te haces rico de golpe?', aprox=aprox,
-            nota_recursos='La mayoría de las cosas son **recortes en PNG sin fondo**; los videos son pocos. Si un recorte no lo encuentras sin fondo, mándalo con fondo y yo se lo quito. **Ojo con las marcas:** nada de logos de casinos, loterías, bancos o autos (si una foto trae un letrero legible, mejor busca otra).')
+    generar(ENT, os.path.join(HERE, 'editorial_rows.py'), tr, '¿Y si te haces rico de golpe?', aprox=aprox,
+            nota_recursos='La mayoría de las cosas son **recortes en PNG sin fondo**; los videos son pocos y con intención. **Ojo con las marcas:** nada de logos de casinos, loterías, bancos o autos (si una foto trae un letrero legible, mejor busca otra).')

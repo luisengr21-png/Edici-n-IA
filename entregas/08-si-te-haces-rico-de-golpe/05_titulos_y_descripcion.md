@@ -25,16 +25,16 @@ Cada título va pensado para una miniatura: la miniatura plantea algo y el títu
 
 ## Descripción
 
-Un hombre fue a cobrar 16 millones de dólares de la lotería… con 2.46 dólares en el banco 🎟️ Un año después debía un millón. ¿Cómo se pierde un premio así? 😳 Hoy vemos qué les pasó de verdad a quienes se hicieron **ricos de golpe**… y por qué conservar el dinero es más difícil que ganarlo.
+Un hombre fue a cobrar 16 millones de dólares de la lotería… con 2.46 dólares en el banco 🎟️ Un año después debía un millón. ¿Cómo se pierde un premio así? 😳 Aquí está lo que les pasó de verdad a quienes se hicieron **ricos de golpe**… y por qué conservar el dinero cuesta más que ganarlo.
 
 En este video 👇
-- el «síndrome de la riqueza repentina» y el mito del 70 % 🧠;
-- las 3 trampas que se comen las fortunas: apostar, la fila de gente afuera de tu casa y presumir 🎲⚖️;
+- el «síndrome de la riqueza repentina» y el famoso «siete de cada diez quiebran» 🧠;
+- las 3 trampas que se comen las fortunas: apostar, la fila de gente afuera de tu casa y presumir 🎲;
 - historias reales: Bud Post, la mujer que ganó dos veces, el economista que compró todos los boletos, la escuela de Chiapas y el ganador que cobró disfrazado 🎭;
 - el instructivo de 6 pasos que no viene atrás del boleto 🔒;
-- y un dato de Steve Jobs que seguro no conocías 🎬
+- y lo que hizo Steve Jobs con la fortuna de Pixar 🎬
 
-Cuéntame en los comentarios: si mañana te ganas el Melate, ¿qué harías primero? Y no se vale contestar «contarle a todos» 😉
+Cuéntame en los comentarios: si mañana te toca a ti, ¿a quién se lo contarías primero? Y no se vale contestar «a todos» 😉
 
 > Este video es solo para entretenerte y aprender cómo funciona el dinero; no es asesoría financiera ni legal.
 
@@ -42,12 +42,12 @@ Cuéntame en los comentarios: si mañana te ganas el Melate, ¿qué harías prim
 
 ⏱️ Capítulos (aproximados; se ajustan al grabar la voz)
 0:00 Dos dólares con cuarenta y seis centavos
-1:20 Lo que nadie te dice del premio
-3:37 Trampa 1: la mesa de juego
-5:50 Trampa 2: la fila afuera de tu casa
-6:57 Trampa 3: presumir
-8:26 El instructivo que no viene en el boleto
-11:25 Nadie le dio el instructivo
+1:15 Lo que nadie te dice del premio
+3:28 Trampa 1: la mesa de juego
+5:44 Trampa 2: la fila afuera de tu casa
+6:48 Trampa 3: presumir
+8:11 El instructivo que no viene en el boleto
+11:08 Nadie le dio el instructivo
 
 > Narración generada con IA (ElevenLabs). Música y efectos de sonido: Epidemic Sound. Imágenes y clips: material con licencia del creador.
 
@@ -70,7 +70,7 @@ Listos para copiar al subir cada short. La miniatura de cada uno se entrega en l
 
 **Título**
 ```
-Ganó la lotería DOS veces… y lo perdió todo 😳
+Ganó la lotería DOS veces seguidas… y terminó en una casa rodante
 ```
 
 **Descripción**
@@ -83,7 +83,7 @@ En 1985 se ganó la lotería. En 1986… ¡otra vez! 🎟️🎟️ Pero había 
 
 **Título**
 ```
-El hombre que compró TODOS los boletos de la lotería 🎟️
+Este hombre se ganó la lotería 14 veces… con matemáticas
 ```
 
 **Descripción**
@@ -92,15 +92,15 @@ El hombre que compró TODOS los boletos de la lotería 🎟️
 #Loteria #Matematicas #Curiosidades #Dinero #Shorts
 ```
 
-### Short 3 · `video/short_03_haz-esto-primero.mp4`
+### Short 3 · `video/short_03_cobro-disfrazado.mp4`
 
 **Título**
 ```
-Si ganas la lotería, haz esto primero 🤫
+Fue a cobrar la lotería disfrazado… y tenía razón
 ```
 
 **Descripción**
 ```
-El premio más grande de la historia… y todo el mundo supo quién lo ganó 😬 Otro ganador lo resolvió con un disfraz 🎭 ¿Tú qué harías?
+Un ganador fue por su cheque con máscara, capa y guantes 🎭 Parece exagerado… hasta que escuchas por qué 🤫
 #Loteria #Dinero #Curiosidades #GanarLaLoteria #Shorts
 ```
