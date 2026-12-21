@@ -44,8 +44,8 @@ Cuéntame en los comentarios: si mañana te toca a ti, ¿a quién se lo contarí
 0:00 Dos dólares con cuarenta y seis centavos
 1:15 Lo que nadie te dice del premio
 3:28 Trampa 1: la mesa de juego
-5:44 Trampa 2: la fila afuera de tu casa
-6:48 Trampa 3: presumir
+5:43 Trampa 2: la fila afuera de tu casa
+6:47 Trampa 3: presumir
 8:11 El instructivo que no viene en el boleto
 11:08 Nadie le dio el instructivo
 

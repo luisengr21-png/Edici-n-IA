@@ -26,7 +26,7 @@ Lo haces tú, con tu diseño. Te digo la pose, el gesto y el formato que necesit
 | ✓ | Archivo | Formato | Pose, gesto y humor | Escena(s) |
 |---|---|---|---|---|
 | ☐ | `personaje_008.gif` | GIF o video corto en bucle, con fondo transparente | Brinca de felicidad abrazando un boleto, la boca abierta de emoción, los pies en el aire. Humor: no lo puede creer. | 8 |
-| ☐ | `personaje_009_1.png + _2.png` | dos poses en PNG sin fondo (la escena pasa de una a otra) | Primero mira de reojo, pensando. Luego saca el celular con una sonrisa traviesa, como quien va a hacer algo prohibido. | 9 |
+| ☐ | `personaje_009_1.png + _2.png` | dos poses en PNG sin fondo (la escena pasa de una a otra) | Primero mira de reojo, pensando. Luego junta las manos junto a la mejilla y mira hacia arriba a la izquierda, soñando despierto. Humor: ya se ve viviendo ahí. | 9 |
 | ☐ | `personaje_017.png` | imagen fija (PNG sin fondo) | Sentado encima de una montaña de billetes, con una sonrisa forzada y nerviosa, una gota de sudor. Humor: debería estar feliz y no sabe por qué no lo está. | 17 |
 | ☐ | `personaje_020.gif` | GIF o video corto en bucle, con fondo transparente | Abraza una caja fuerte con fuerza y mira hacia atrás por encima del hombro, desconfiado, con los ojos muy abiertos. Humor: paranoia exagerada. | 20 |
 | ☐ | `personaje_045.png` | imagen fija (PNG sin fondo) | De pie, sostiene un dado frente a su cara y lo mira con duda, una ceja levantada. Humor: la tentación. | 45 |

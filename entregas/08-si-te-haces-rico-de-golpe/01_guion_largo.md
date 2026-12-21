@@ -30,7 +30,7 @@
 
 [TONO IRÓNICO] Y Bud no está solo en esta historia. [MÁS RÁPIDO] Hay una mujer que ganó la lotería dos veces y acabó en una casa rodante. [SORPRENDIDO] Y hay un señor que fue a cobrar su premio disfrazado de película de terror, para que nadie le viera la cara.
 
-[ALEGRE] Ahora pon que el del boleto eres tú. Te acabas de ganar el Melate: ciento cincuenta millones de pesos. [MÁS RÁPIDO] ¿Qué haces primero? ¿Renuncias a la chamba… o te sales por fin del grupo de WhatsApp de la familia?
+[ALEGRE] Ahora pon que el del boleto eres tú. Te acabas de ganar el Melate: ciento cincuenta millones de pesos. [MÁS RÁPIDO] ¿Qué haces primero? ¿Renuncias a la chamba… o te compras la casa de tus sueños esa misma semana?
 
 [MÁS LENTO] Lo que sigue es el instructivo que no viene atrás del boleto. [PAUSA] Porque ganar es la parte fácil. Lo difícil es que el dinero no se te vaya.
 
@@ -137,7 +137,7 @@
 ## Conteo
 
 - **Palabras narradas:** unas 1 880.
-- **Duración estimada:** 12:44, con las pausas y los cambios de velocidad. El tiempo real lo mido cuando grabe la voz.
+- **Duración estimada:** 12:43, con las pausas y los cambios de velocidad. El tiempo real lo mido cuando grabe la voz.
 
 ---
 

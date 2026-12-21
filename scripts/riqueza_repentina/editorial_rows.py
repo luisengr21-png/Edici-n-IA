@@ -113,11 +113,11 @@ R('Ahora pon que el del boleto eres tú', 'video oscuro',
   comp='personaje en el tercio izquierdo; marcador arriba a la derecha; sello abajo a la derecha',
   son=['bolas de la tómbola', 'campanita de caja registradora', 'cartelitos del marcador al girar'], mark='⚡')
 R('Qué haces primero', 'papel negro',
-  'El personaje mira de reojo y luego saca el celular con sonrisa traviesa. A su lado, un gafete de trabajo tachado y un globo de chat con una X.',
-  [('personaje', 'Primero mira de reojo, pensando. Luego saca el celular con una sonrisa traviesa, como quien va a hacer algo prohibido.', 'poses', 'travieso')],
-  ['gafete dibujado y tachado', 'globo de chat con una X'], [('renunciar', 'nota'), ('salir del grupo', 'nota')],
+  'El personaje mira de reojo, pensando, y luego se queda soñando despierto. A su lado, un gafete de trabajo tachado y una casa dibujada a mano que crece de golpe hasta volverse enorme.',
+  [('personaje', 'Primero mira de reojo, pensando. Luego junta las manos junto a la mejilla y mira hacia arriba a la izquierda, soñando despierto. Humor: ya se ve viviendo ahí.', 'poses', 'travieso')],
+  ['gafete dibujado y tachado', 'casa dibujada a mano que crece de golpe'], [('renunciar', 'nota'), ('¿esta semana?', 'nota')],
   comp='personaje en el tercio derecho; doodles en el tercio izquierdo, uno arriba y otro abajo',
-  son=['marcador al tachar', 'click suave de celular'])
+  son=['marcador al tachar', 'lápiz que dibuja rápido'])
 R('Lo que sigue es el instructivo', 'cartón',
   'El boleto se voltea y por detrás trae pegado un instructivo doblado, que se despliega.',
   ['=@boleto', ('recorte', 'Instructivo o manual de papel doblado, viejo, sin marcas', 'old instruction manual paper folded', 'instructivo')],
