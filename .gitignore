@@ -96,3 +96,11 @@ recursos/sfx/pigmalion/
 out/el-efecto-pigmalion_*
 # Video 8 (si te haces rico de golpe): recursos con licencia de Envato
 recursos/riqueza_repentina/
+public/rico8/
+audio/08-si-te-haces-rico-de-golpe/tomas/
+audio/08-si-te-haces-rico-de-golpe/*.wav
+out/rico8-*
+out/si-te-haces-rico-de-golpe_*
+scripts/riqueza_repentina/__pycache__/
+recursos/musica/rico8/
+recursos/sfx/rico8/

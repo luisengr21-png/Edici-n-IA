@@ -1,17 +1,43 @@
 # ¿Y si te haces rico de golpe? — Pendientes
 
-## Recursos: completos
-- **Envato:** 62 descargas con licencia al proyecto «¿Y si te haces rico de golpe?» (recortes, fotos, videos, la letra Hespera y 13 paquetes de texturas).
-- **Drive:** llegaron las 3 pinturas, las 3 fotos y la impresora de matriz.
-- **Personaje:** 11 apariciones hechas con ElevenLabs a partir del diseño del creador (13 imágenes y 4 animaciones). Las imágenes ya están sin fondo y las animaciones en `.webm` con fondo transparente.
+## Fase 2: lista para subir
+- **Video largo:** `video/si-te-haces-rico-de-golpe.mp4` (11:52 más 12 s de pantalla final, unos 90 MB). Hay una copia en alta calidad en `out/si-te-haces-rico-de-golpe_alta-calidad.mp4` (no se sube al repositorio).
+- **Shorts:** `video/short_01_gano-dos-veces.mp4`, `video/short_02_compro-todos-los-boletos.mp4` y `video/short_03_cobro-disfrazado.mp4`, cada uno con su miniatura (`video/short_0N_miniatura.jpg`).
+- **Títulos y descripciones:** en `05_titulos_y_descripcion.md`. Los de los shorts no cambiaron (sección «Shorts: título y descripción», al final).
+- **Créditos en la descripción:** «Música y efectos de sonido: Epidemic Sound».
 
-## Notas para la edición (Fase 2)
-- **Impresora de matriz (`recorte_043_b`):** trae el logo de una marca. Al hacer el recorte lo tapo, porque no van logos ni marcas reales.
-- **Personaje 008 (brinca con el boleto):** al caer, las piernas se salen por abajo del cuadro. Lo coloco pegado a la orilla de abajo de la pantalla para que se vea natural.
-- **Personaje 067 (se cierra la boca y guiña):** la animación no es un bucle. Se reproduce una vez y se queda en el último cuadro (boca cerrada, guiñando).
-- **Personajes 020 y 097:** el movimiento es suave y se puede repetir en bucle de ida y vuelta.
+## Cómo quedó
+- **Voz:** la de siempre (BRIAN CM, `eleven_v4`), generada por bloques cortos con sus emociones. De cada bloque se hicieron dos tomas y se eligió la más fiel al guion.
+- **Edición:** estilo editorial, 98 escenas. Cada una con su textura (nunca la misma dos veces seguidas), grano y polvo encima de todo, recortes con contorno blanco, fotos pegadas con cinta o rasgadas, sellos, notas a mano, mapas de puntos, gráficas y el marcador del Melate. Corte directo, salvo 6 transiciones con su razón en el guion técnico.
+- **Personaje:** las 11 apariciones hechas con ElevenLabs a partir de tu diseño. Las animaciones (el brinco, los ojos nerviosos, el cierre en la boca y la del final) van con fondo transparente.
+- **Música (Epidemic Sound):** 10 pistas que cambian con la estructura del video:
+  - contrabajo noir en el gancho;
+  - pizzicato juguetón en el premio;
+  - piano preparado en el síndrome;
+  - jazz en el casino;
+  - teclados vintage con Mandel;
+  - fagot cómico en los gastos;
+  - guitarra en la fila;
+  - marimba en el instructivo;
+  - cello en Chiapas;
+  - piano en el cierre.
 
-## Lo que sigue
-- Generar la voz con ElevenLabs.
-- Armar la edición, la música y los efectos.
-- Hacer los shorts y sus miniaturas.
+  Va de 18 a 22 dB por debajo de la voz y baja sola cuando hay voz.
+- **Silencios a propósito:**
+  - en el saldo de Bud;
+  - cuando «la suerte toca la puerta»;
+  - en «Bud se salvó. Su dinero, no.»;
+  - antes de «nadie sabe»;
+  - antes de la frase final de Bud.
+- **Efectos:** 305, sincronizados con lo que entra a la pantalla (cinta, papel, sello, marcador, lápiz, gis) y los del tema (tómbola, fichas, dados, caja registradora, mazo, obturadores, impresora, caja fuerte). El más fuerte queda 8 dB por debajo de la voz. Sin whooshes ni golpes de manual.
+- **Niveles:** −14 LUFS y pico real de −1 dB, en el largo y en los shorts.
+- **Shorts:** subtítulos palabra por palabra en Anton (la palabra que se dice va en amarillo) y una sola pista de música cada uno. En el 1 y el 3 la música se corta en silencio antes de la última frase.
+
+## Notas
+- **Impresora de matriz (`recorte_043_b`):** se le tapó el logo de la marca.
+- **Short 1:** la última frase va en susurro. En pantalla aparece escrita en letra serif junto a la puerta, y por eso esos segundos no llevan subtítulos (para no repetir el mismo texto).
+- **Short 3:** se usa un antifaz genérico, no la máscara de la película.
+- **Tus dibujos del personaje** están en el repositorio, en `personaje_referencia/`. Si prefieres que no estén ahí, dime y los quito.
+
+## De tu lado
+Nada pendiente.

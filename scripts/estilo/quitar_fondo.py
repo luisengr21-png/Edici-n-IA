@@ -25,7 +25,7 @@ def mascara(sess, im):
 def main():
     modelo, salida, *imgs = sys.argv[1:]
     os.makedirs(salida, exist_ok=True)
-    so = ort.SessionOptions(); so.enable_cpu_mem_arena = False; so.intra_op_num_threads = 3
+    so = ort.SessionOptions(); so.enable_cpu_mem_arena = False; so.intra_op_num_threads = int(os.environ.get("HILOS", 3))
     sess = ort.InferenceSession(modelo, so, providers=['CPUExecutionProvider'])
     for f in imgs:
         im = Image.open(f).convert('RGB')

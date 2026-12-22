@@ -1,0 +1,143 @@
+"""Prepara los recursos del video 8 para la edición → public/rico8/ (no se sube al repositorio: tiene licencia).
+- Recortes: les quito el fondo con BiRefNet (scripts/estilo/quitar_fondo.py) y los dejo en PNG de 1400 px o menos.
+  A la impresora (recorte_043_b) le tapo el logo y el nombre del modelo con el color de su carcasa.
+- Fotos y pinturas: JPG de 1920 px o menos.
+- Videos: H.264 1920×1080 a 30 cuadros, sin audio, de 20 s o menos.
+- Personaje: los PNG sin fondo y los .webm con fondo transparente, tal cual.
+- Texturas: 1920×1080, ya oscurecidas o invertidas para que el texto blanco se lea (fondo negro como base).
+- Polvo y grano para la capa de encima de todo.
+Uso: python3 scripts/riqueza_repentina/preparar_recursos.py <birefnet.onnx>"""
+import glob, os, shutil, subprocess, sys
+import numpy as np
+from PIL import Image, ImageEnhance, ImageOps
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
+SRC = os.path.join(ROOT, 'recursos', 'riqueza_repentina'); OUT = os.path.join(ROOT, 'public', 'rico8')
+T = os.path.join(SRC, 'TEXTURAS')
+for d in ('recortes', 'fotos', 'videos', 'personaje', 'texturas', 'fonts'):
+    os.makedirs(os.path.join(OUT, d), exist_ok=True)
+
+
+def cover(im, w=1920, h=1080):
+    return ImageOps.fit(im.convert('RGB'), (w, h), Image.LANCZOS)
+
+
+# ── texturas: nombre → [(archivo, tratamiento)] ──
+def oscuro(f):  # deja el papel negro como está, un poco más oscuro
+    return ImageEnhance.Brightness(cover(Image.open(f))).enhance(0.9)
+def tinta(f):  # manchas grises sobre blanco → manchas claras sobre negro
+    a = np.asarray(ImageOps.grayscale(cover(Image.open(f))), np.float32)
+    v = 17 + (255 - a) * 0.42
+    return Image.fromarray(np.clip(v, 0, 255).astype(np.uint8)).convert('RGB')
+def periodico(f):  # periódico con capa oscura y menos color
+    im = ImageEnhance.Color(cover(Image.open(f))).enhance(0.55)
+    return ImageEnhance.Brightness(im).enhance(0.34)
+def fieltro(f):  # fieltro verde de mesa, oscurecido hacia el verde de la paleta
+    a = np.asarray(cover(Image.open(f)), np.float32) * np.array([0.75, 0.62, 0.72])
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+def claro(f):  # papel envejecido y cartón: se quedan claros (ahí el texto va en negro)
+    return ImageEnhance.Brightness(cover(Image.open(f))).enhance(0.95)
+def verde(f):
+    return ImageEnhance.Brightness(cover(Image.open(f))).enhance(0.85)
+
+TEX = {
+    'papel_negro': [(f'{T}/textura_01_papel_negro/JPG/{n:02d}.jpg', oscuro) for n in (1, 3, 5, 7)],
+    'papel_negro_arrugado': [(f'{T}/textura_02_papel_negro_arrugado/File/{n}.jpg', oscuro) for n in (1, 2, 4, 6)],
+    'fotocopia': [(f, oscuro) for f in sorted(glob.glob(f'{T}/textura_03_fotocopia/Assets/*'))[1:5]],
+    'tinta': [(f'{T}/textura_04_manchas_tinta/Stains-Splashes-Handcrafted-Textures/Black & White/{n}.jpg', tinta) for n in (1, 5, 9, 14)],
+    'periodico': [(f'{T}/textura_07_periodico/{n:02d}.jpg', periodico) for n in (1, 2, 4, 9)],
+    'papel_verde': [(f'{T}/textura_05_papel_verde_doblado/Dark Green Folded {n}.jpg', verde) for n in (1, 2, 3, 4)],
+    'fieltro_verde': [(f'{T}/textura_10_fieltro/colored_Felt ({n}).jpg', fieltro) for n in (16, 18)],
+    'pizarron_verde': [(f, verde) for f in sorted(glob.glob(f'{T}/textura_09_pizarron/*.jpeg'))[:4]],
+    'carton': [(f'{T}/textura_08_carton/Cardboard-Textures/JPG/{n}.jpg', claro) for n in (1, 3, 4)],
+    'papel_envejecido': [(f'{T}/textura_06_papel_envejecido/Aged_paper ({n}).jpg', claro) for n in (2, 5, 8)],
+}
+
+
+def texturas():
+    for k, lst in TEX.items():
+        for i, (f, fn) in enumerate(lst):
+            o = os.path.join(OUT, 'texturas', f'{k}_{i}.jpg')
+            if not os.path.exists(o):
+                fn(f).save(o, quality=86)
+        print('textura', k, len(lst))
+    # polvo y rayones (fondo negro con motas claras): se pone encima de todo con mezcla «screen»
+    for i, n in enumerate((4, 9, 13)):
+        o = os.path.join(OUT, 'texturas', f'polvo_{i}.jpg')
+        if not os.path.exists(o):
+            im = cover(Image.open(f'{T}/textura_11_polvo_rayones/Vintage dust ({n}).jpg'))
+            ImageOps.autocontrast(ImageOps.grayscale(im), cutoff=1).convert('RGB').save(o, quality=85)
+    # orillas rasgadas (PNG con transparencia)
+    for i, f in enumerate(sorted(glob.glob(f'{T}/textura_13_orillas_rasgadas/*/PNG/*.png'))[:4]):
+        shutil.copy(f, os.path.join(OUT, 'texturas', f'rasgado_{i}.png'))
+
+
+def fotos():
+    for f in sorted(glob.glob(f'{SRC}/FOTOS/*_original.*') + glob.glob(f'{SRC}/PINTURAS/*_original.*')):
+        name = os.path.basename(f).replace('_original', '').rsplit('.', 1)[0] + '.jpg'
+        im = Image.open(f).convert('RGB'); im.thumbnail((1920, 1920)); im.save(os.path.join(OUT, 'fotos', name), quality=88)
+    # la pintura rupestre va como foto con orilla rasgada (es una piedra: no se recorta)
+    im = Image.open(f'{SRC}/RECORTES/recorte_015_b_original.jpg').convert('RGB'); im.thumbnail((1600, 1600))
+    im.save(os.path.join(OUT, 'fotos', 'recorte_015_b.jpg'), quality=88)
+    print('fotos listas')
+
+
+def videos():
+    for f in sorted(glob.glob(f'{SRC}/VIDEOS/*_original.*')):
+        name = os.path.basename(f).split('_original')[0] + '.mp4'
+        o = os.path.join(OUT, 'videos', name)
+        if os.path.exists(o): continue
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f, '-t', '20', '-an', '-vf', 'scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p',
+                        '-c:v', 'libx264', '-crf', '21', '-preset', 'medium', '-movflags', '+faststart', o], check=True)
+        print('video', name)
+
+
+def personaje():
+    for f in glob.glob(f'{SRC}/PERSONAJE/personaje_*'):
+        b = os.path.basename(f)
+        if '_original' in b or b.endswith('_base_original.png'): continue
+        shutil.copy(f, os.path.join(OUT, 'personaje', b))
+    shutil.copy(f'{SRC}/FUENTES/fuente_hespera/Hespera.otf', os.path.join(OUT, 'fonts', 'hespera.otf'))
+    print('personaje y letra listos')
+
+
+def recortes(modelo):
+    tmp = os.path.join(OUT, 'recortes', '_tmp')
+    pend = [f for f in sorted(glob.glob(f'{SRC}/RECORTES/*_original.jpg'))
+            if '015_b' not in f and not os.path.exists(os.path.join(OUT, 'recortes', os.path.basename(f).replace('_original.jpg', '.png')))]
+    if pend:
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'estilo', 'quitar_fondo.py'), modelo, tmp, *pend], check=True)
+    for f in glob.glob(os.path.join(tmp, '*.png')):
+        name = os.path.basename(f).replace('_original', '')
+        im = Image.open(f)
+        if name == 'recorte_043_b.png':  # tapa el logo y el nombre del modelo de la impresora
+            src = Image.open(f'{SRC}/RECORTES/recorte_043_b_original.jpg').convert('RGB')
+            im = tapar_logo(src, im)
+        im.thumbnail((1400, 1400)); im.save(os.path.join(OUT, 'recortes', name))
+        os.remove(f)
+    if os.path.isdir(tmp): os.rmdir(tmp)
+    print('recortes', len(glob.glob(os.path.join(OUT, 'recortes', '*.png'))))
+
+
+def tapar_logo(src, cut):
+    """Pinta encima del logo (abajo a la izquierda del frente) con el color de la carcasa, en la imagen original,
+    y vuelve a aplicar la transparencia del recorte."""
+    s = src.copy(); px = np.asarray(s).copy()
+    col = px[318:330, 250:330].reshape(-1, 3).mean(0).astype(np.uint8)  # carcasa beige junto al logo
+    px[335:378, 120:250] = col
+    s = Image.fromarray(px)
+    # ubico el recorte dentro de la original: el recorte conserva la escala (≤2400 px) y solo se cortó por su caja
+    a = np.asarray(cut.split()[-1])
+    W, H = src.size; w, h = cut.size
+    best, pos = None, (0, 0)
+    g = np.asarray(ImageOps.grayscale(src), np.float32); c = np.asarray(ImageOps.grayscale(cut.convert('RGB')), np.float32)
+    for y in range(0, H - h + 1, 2):
+        for x in range(0, W - w + 1, 2):
+            d = np.abs(g[y:y + h:8, x:x + w:8] - c[::8, ::8])[a[::8, ::8] > 128].mean()
+            if best is None or d < best: best, pos = d, (x, y)
+    out = s.crop((pos[0], pos[1], pos[0] + w, pos[1] + h)).convert('RGBA'); out.putalpha(cut.split()[-1])
+    return out
+
+
+if __name__ == '__main__':
+    texturas(); fotos(); personaje(); videos()
+    if len(sys.argv) > 1: recortes(sys.argv[1])

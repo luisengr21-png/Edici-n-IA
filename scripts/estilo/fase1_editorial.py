@@ -121,6 +121,7 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False, d
         a['start'] = 0.0 if a is scenes[0] else max(0.0, tw[a['idx']] - 0.12)
         a['end'] = (tw[b['idx']] - 0.12) if b else END
         a['end_idx'] = b['idx'] if b else len(words)
+        a['wt'] = [(words[i], tw[i]) for i in range(a['idx'], a['end_idx'])]  # palabras de la escena con su tiempo (para el plan de edición)
 
     def fmt(s): return f"{int(s // 60)}:{int(s % 60):02d}"
     def frag(a, b):

@@ -40,6 +40,7 @@ import {PigmalionCollage, pigmalionCollagePlan} from './collage/Pigmalion';
 import {PigmalionCollageMini, PigmalionCollageShort, pigmalionCollageShorts} from './collage/PigmalionShorts';
 import {SubempleoCollageMini, SubempleoCollageShort, subempleoCollageShorts} from './collage/SubempleoShorts';
 import {DedicasCollageMini, DedicasCollageShort, dedicasCollageShorts} from './collage/DedicasShorts';
+import {Rico8, rico8Plan} from './editorial/Rico8';
 import {Thumb2 as BurnoutThumb2, Thumb3Opt as BurnoutThumb3Opt} from './burnout/Thumbs2';
 
 export const Root: React.FC = () => (
@@ -145,6 +146,7 @@ export const Root: React.FC = () => (
       <Composition key={`scm${n}`} id={`ElSubempleoCollageMiniaturaShort${n}`} component={SubempleoCollageMini} defaultProps={{n}} durationInFrames={1} fps={30} width={1080} height={1920} />
     ))}
     <Composition id="ElSubempleoCollage" component={SubempleoCollage} durationInFrames={Math.max(1, Math.round(subempleoCollagePlan.duration * 30))} fps={30} width={1920} height={1080} />
+    <Composition id="SiTeHacesRicoDeGolpe" component={Rico8} durationInFrames={Math.max(1, Math.round(rico8Plan.duration * 30))} fps={30} width={1920} height={1080} />
     <Composition id="ElEfectoPigmalionCollage" component={PigmalionCollage} durationInFrames={Math.max(1, Math.round(pigmalionCollagePlan.duration * 30))} fps={30} width={1920} height={1080} />
     {pigmalionCollageShorts.map((s) => (
       <Composition key={`pc${s.id}`} id={`ElEfectoPigmalionCollage${s.id}`} component={PigmalionCollageShort} defaultProps={{id: s.id}} durationInFrames={Math.round(s.duration * 30)} fps={30} width={1080} height={1920} />

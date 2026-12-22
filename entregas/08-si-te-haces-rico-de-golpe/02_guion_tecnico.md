@@ -1,7 +1,7 @@
 # ¿Y si te haces rico de golpe? — Guion técnico de edición (estilo editorial)
 
-**Formato:** 1920×1080 · 30 fps · **98 escenas** · narración estimada **12:43** (más 10–15 s de pantalla final)
-**Tiempos:** aproximados (todavía no se graba la voz); se ajustan solos con la voz real, sin cambiar los nombres de los archivos.
+**Formato:** 1920×1080 · 30 fps · **98 escenas** · narración real **11:52** (más 10–15 s de pantalla final)
+**Tiempos:** son los reales de la voz ya grabada.
 **Estilo:** editorial, tipo Vox (ver CLAUDE.md, «Estilo de edición»): recortes, texturas, tipografía y metáforas visuales. Corte directo salvo que se diga otra cosa.
 
 ## Leyenda
@@ -19,7 +19,7 @@
 
 > **Música → Contrabajo con arco.** Buscar en Epidemic: «bowed double bass, low suspense, slow pulse, noir». Por qué: el gancho es una historia de suspenso: grave y lento, casi sin melodía
 
-### 1 ⚡ · 0:00–0:08 · periódico
+### 1 ⚡ · 0:00–0:11 · periódico
 > «Pensilvania, 1988. Un hombre entra a cobrar su premio de la lotería. Más de dieciséis millones de dólares.»
 
 - **Composición:** boleto en el tercio derecho, un poco girado; ficha y titular en el tercio izquierdo, arriba
@@ -30,7 +30,7 @@
 - **Texto en pantalla:** «Pensilvania · 1988» (manuscrita) · «$16 MILLONES» (condensada)
 - **Efectos:** ambiente de oficina vieja, muy bajo; cinta adhesiva al pegar el boleto
 
-### 2 🪝 · 0:08–0:15 · fotocopia
+### 2 🪝 · 0:11–0:16 · fotocopia
 > «Ese día, en su cuenta del banco tiene dos dólares con cuarenta y seis centavos.»
 
 - **Metáfora:** la cifra diminuta perdida en una hoja enorme: así de poco tenía
@@ -41,7 +41,7 @@
 - **Texto en pantalla:** «saldo: $2.46» (condensada)
 - **Efectos:** la música se corta: silencio total; un bolígrafo que encierra la cifra
 
-### 3 · 0:15–0:19 · papel negro arrugado
+### 3 · 0:16–0:21 · papel negro arrugado
 > «Doce meses después, debe un millón. Lo demandaron, le pidieron prestado hasta los desconocidos…»
 
 - **Composición:** la línea cruza de arriba a la izquierda hacia abajo a la derecha; las manos entran por el borde inferior
@@ -52,7 +52,7 @@
 - **Texto en pantalla:** «-$1 MILLÓN» (condensada)
 - **Efectos:** regresa el contrabajo; marcador que dibuja la línea; papel al entrar cada mano
 
-### 4 · 0:19–0:24 · tinta
+### 4 · 0:21–0:25 · tinta
 > «y su propio hermano contrató a alguien para matarlo.»
 
 - **Composición:** el sobre se desliza del tercio izquierdo al derecho; el sello cae sobre él, abajo
@@ -63,7 +63,7 @@
 - **Texto en pantalla:** «PELIGRO» (sello)
 - **Efectos:** papel que se arrastra; golpe seco del sello de goma
 
-### 5 · 0:24–0:33 · papel envejecido
+### 5 · 0:25–0:36 · papel envejecido
 > «Se llamaba William Post. Todos le decían Bud. Ganar le tomó un segundo. Perderlo, apenas un año.»
 
 - **Metáfora:** el reloj de arena: un segundo para ganar, un año para perder
@@ -76,7 +76,7 @@
 - **Entrada:** fundido lento desde negro, porque después del susurro viene una pausa larga: la escena tiene que respirar
 - **Efectos:** arena cayendo, muy suave; pausa de música antes de la frase
 
-### 6 · 0:33–0:40 · periódico
+### 6 · 0:36–0:43 · periódico
 > «Y Bud no está solo en esta historia. Hay una mujer que ganó la lotería dos veces y acabó en una casa rodante.»
 
 - **Composición:** los recortes se acomodan en diagonal, del tercio izquierdo arriba al tercio derecho abajo
@@ -87,7 +87,7 @@
 - **Texto en pantalla:** «dos veces» (manuscrita)
 - **Efectos:** tijeras; cinta adhesiva
 
-### 7 · 0:40–0:49 · fotocopia
+### 7 · 0:43–0:48 · fotocopia
 > «Y hay un señor que fue a cobrar su premio disfrazado de película de terror, para que nadie le viera la cara.»
 
 - **Metáfora:** una credencial sin cara: el que gana y no quiere que lo reconozcan
@@ -101,7 +101,7 @@
 
 > **Música → Pizzicato juguetón.** Buscar en Epidemic: «pizzicato strings, marimba, playful, light percussion». Por qué: empieza el juego del Melate imaginario: el tono se vuelve divertido
 
-### 8 ⚡ · 0:49–0:56 · video oscuro
+### 8 ⚡ · 0:48–0:54 · video oscuro
 > «Ahora pon que el del boleto eres tú. Te acabas de ganar el Melate: ciento cincuenta millones de pesos.»
 
 - **Composición:** personaje en el tercio izquierdo; marcador arriba a la derecha; sello abajo a la derecha
@@ -113,7 +113,7 @@
 - **Texto en pantalla:** «¡PREMIO MAYOR!» (sello) · «$150 MILLONES» (condensada)
 - **Efectos:** bolas de la tómbola; campanita de caja registradora; cartelitos del marcador al girar
 
-### 9 · 0:56–1:02 · papel negro
+### 9 · 0:54–1:00 · papel negro
 > «¿Qué haces primero? ¿Renuncias a la chamba… o te compras la casa de tus sueños esa misma semana?»
 
 - **Composición:** personaje en el tercio derecho; doodles en el tercio izquierdo, uno arriba y otro abajo
@@ -124,7 +124,7 @@
 - **Texto en pantalla:** «renunciar» (manuscrita) · «¿esta semana?» (manuscrita)
 - **Efectos:** marcador al tachar; lápiz que dibuja rápido
 
-### 10 · 1:02–1:08 · cartón
+### 10 · 1:00–1:05 · cartón
 > «Lo que sigue es el instructivo que no viene atrás del boleto.»
 
 - **Composición:** boleto y manual en el tercio izquierdo; la palabra en el tercio derecho, abajo
@@ -134,7 +134,7 @@
 - **Texto en pantalla:** «el instructivo» (condensada)
 - **Efectos:** papel que se despliega
 
-### 11 · 1:08–1:15 · papel negro arrugado
+### 11 · 1:05–1:11 · papel negro arrugado
 > «Porque ganar es la parte fácil. Lo difícil es que el dinero no se te vaya.»
 
 - **Metáfora:** la balanza: ganarlo pesa poco, conservarlo pesa mucho
@@ -149,7 +149,7 @@
 
 ## SECCIÓN 1 · "Lo que nadie te dice del premio"
 
-### 12 · 1:15–1:22 · papel envejecido
+### 12 · 1:11–1:17 · papel envejecido
 > «Y no hace falta ganarse la lotería para que te pase. Le pasa al que hereda del tío que nunca conoció.»
 
 - **Composición:** testamento en el tercio izquierdo, inclinado; nota en el tercio derecho, arriba
@@ -159,7 +159,7 @@
 - **Texto en pantalla:** «la herencia del tío» (manuscrita)
 - **Efectos:** papel que se desdobla; cera que cruje
 
-### 13 · 1:22–1:28 · fotocopia
+### 13 · 1:17–1:22 · fotocopia
 > «Y al que tenía un terreno que nadie quería… hasta que la carretera nueva pasó justo por ahí.»
 
 - **Metáfora:** la carretera que «toca» el terreno y lo vuelve oro
@@ -171,7 +171,7 @@
 - **Texto en pantalla:** «el terreno que nadie quería» (manuscrita)
 - **Efectos:** marcador que dibuja la carretera; auto que pasa, lejos
 
-### 14 ⚡ · 1:28–1:39 · pizarrón verde
+### 14 ⚡ · 1:22–1:32 · pizarrón verde
 > «Pero empecemos por la lotería, porque sus números dan vértigo. Para pegarle al premio mayor del Melate tienes una oportunidad entre treinta y dos millones.»
 
 - **Metáfora:** la bolita amarilla perdida entre millones
@@ -182,7 +182,7 @@
 - **Texto en pantalla:** «1 entre 32 millones» (condensada)
 - **Efectos:** gis sobre el pizarrón
 
-### 15 · 1:39–1:46 · papel negro
+### 15 · 1:32–1:39 · papel negro
 > «Si jugaras tres veces por semana, tardarías en promedio unos doscientos mil años en ganar. Ve apartando la fecha.»
 
 - **Metáfora:** la espera es más larga que toda la historia que conocemos
@@ -194,7 +194,7 @@
 - **Texto en pantalla:** «200 mil años» (condensada) · «ve apartando la fecha» (manuscrita)
 - **Efectos:** clicks suaves en cada marca de la línea
 
-### 16 · 1:46–1:54 · fotocopia
+### 16 · 1:39–1:49 · fotocopia
 > «Y en Estados Unidos está peor. En el Powerball, la lotería más famosa de allá, la oportunidad es de una entre casi trescientos millones.»
 
 - **Composición:** mapa en los dos tercios de la izquierda; la cifra a la derecha, arriba
@@ -206,7 +206,7 @@
 
 > **Música → Piano preparado.** Buscar en Epidemic: «prepared piano, minimal, low tension, sparse». Por qué: el síndrome de la riqueza repentina es incómodo: notas sueltas, sin ritmo alegre
 
-### 17 · 1:54–2:01 · papel verde
+### 17 · 1:49–1:56 · papel verde
 > «Ahora supón que, contra todo, te tocó. Lo lógico sería sentirte en la gloria.»
 
 - **Composición:** personaje en el tercio derecho; nota en el tercio izquierdo con mucho espacio negativo
@@ -216,7 +216,7 @@
 - **Texto en pantalla:** «en la gloria» (manuscrita)
 - **Efectos:** billetes que se acomodan
 
-### 18 · 2:01–2:08 · tinta
+### 18 · 1:56–2:03 · tinta
 > «Pues a mucha gente le pasa lo contrario, y hasta tiene nombre: el síndrome de la riqueza repentina.»
 
 - **Composición:** la etiqueta en el tercio izquierdo, inclinada, con espacio negativo a la derecha
@@ -226,7 +226,7 @@
 - **Texto en pantalla:** «síndrome de la riqueza repentina» (condensada)
 - **Efectos:** máquina de escribir al llenar la etiqueta
 
-### 19 · 2:08–2:21 · fotocopia
+### 19 · 2:03–2:13 · fotocopia
 > «Lo describieron dos psicólogos de California a finales de los noventa, cuando un montón de jóvenes de las empresas de computadoras se …»
 
 - **Composición:** foto en los dos tercios de la derecha; mapa y nota a la izquierda, abajo
@@ -237,7 +237,7 @@
 - **Texto en pantalla:** «California, finales de los 90» (manuscrita)
 - **Efectos:** cinta adhesiva; ambiente de oficina con teclados viejos, bajo
 
-### 20 · 2:21–2:26 · papel negro arrugado
+### 20 · 2:13–2:19 · papel negro arrugado
 > «Primero llega la ansiedad. Luego, una desconfianza que no se quita con nadie.»
 
 - **Composición:** personaje en el tercio izquierdo; los ojos lo rodean desde la derecha; textos a la derecha, a distinta altura
@@ -248,7 +248,7 @@
 - **Texto en pantalla:** «ansiedad» (manuscrita) · «desconfianza» (manuscrita)
 - **Efectos:** lápiz que dibuja los ojos, uno por uno
 
-### 21 · 2:26–2:36 · papel negro
+### 21 · 2:19–2:28 · papel negro
 > «Y lo más raro de todo es la culpa, como si ese dinero no fuera tuyo. Es el síndrome del impostor… pero con muchos ceros.»
 
 - **Metáfora:** el disfraz del impostor: sentir que ese dinero no es tuyo
@@ -259,7 +259,7 @@
 - **Texto en pantalla:** «culpa» (condensada) · «el impostor, con muchos ceros» (manuscrita)
 - **Efectos:** un pop suave de juguete al aparecer los lentes
 
-### 22 🪝 · 2:36–2:46 · periódico
+### 22 🪝 · 2:28–2:37 · periódico
 > «Seguro has oído que siete de cada diez ganadores de la lotería acaban en la quiebra. Es un mito. Nadie ha podido demostrar ese número.»
 
 - **Composición:** titular en el tercio superior, cargado a la izquierda; sello abajo a la derecha, girado
@@ -269,7 +269,7 @@
 - **Texto en pantalla:** «7 de cada 10 ganadores quiebran» (condensada) · «MITO» (sello)
 - **Efectos:** periódico que se dobla; golpe del sello
 
-### 23 · 2:46–2:55 · fotocopia
+### 23 · 2:37–2:45 · fotocopia
 > «El peligro, eso sí, es real. Un estudio siguió a unos treinta y cinco mil ganadores de la lotería de Florida.»
 
 - **Composición:** mapa en el tercio derecho; la nota a la izquierda, arriba
@@ -279,7 +279,7 @@
 - **Texto en pantalla:** «35 mil ganadores» (manuscrita)
 - **Efectos:** clicks muy suaves mientras aparecen los puntos
 
-### 24 · 2:55–3:03 · papel negro
+### 24 · 2:45–2:52 · papel negro
 > «Los de premios grandes no se salvaron de la bancarrota. Nada más la retrasaron unos años.»
 
 - **Composición:** gráfica en los dos tercios de la derecha; textos a la izquierda
@@ -289,7 +289,7 @@
 - **Texto en pantalla:** «bancarrota» (condensada) · «solo la retrasaron» (manuscrita)
 - **Efectos:** marcador que dibuja cada línea
 
-### 25 · 3:03–3:13 · papel verde
+### 25 · 2:52–3:01 · papel verde
 > «La buena noticia viene de Suecia. Ahí siguieron a los ganadores durante más de diez años, y los de premios grandes sí vivían más contentos.»
 
 - **Composición:** foto en el tercio derecho, como recorte con orilla rasgada; nota a la izquierda, abajo
@@ -299,7 +299,7 @@
 - **Texto en pantalla:** «más contentos» (manuscrita)
 - **Efectos:** ambiente suave de agua y gaviotas
 
-### 26 · 3:13–3:19 · papel negro arrugado
+### 26 · 3:01–3:07 · papel negro arrugado
 > «O sea que el dinero sí ayuda… mientras no caigas en alguna de estas trampas.»
 
 - **Metáfora:** la trampa con el billete de carnada: lo que te ayuda también te puede atrapar
@@ -311,7 +311,7 @@
 - **Texto en pantalla:** «el dinero sí ayuda» (manuscrita)
 - **Efectos:** resorte de la trampa, tenso, sin soltarse
 
-### 27 · 3:19–3:28 · papel negro
+### 27 · 3:07–3:15 · papel negro
 > «Así que vamos a jugar. Tus ciento cincuenta millones están en el marcador. A ver qué tan rápido se van.»
 
 - **Composición:** marcador en el tercio derecho; la pregunta abajo a la izquierda
@@ -326,7 +326,7 @@
 
 > **Música → Jazz de club.** Buscar en Epidemic: «smoky jazz club, upright bass, brushed drums, mid tempo». Por qué: entramos al casino: suena a sala de juego de noche
 
-### 28 ⚡ · 3:28–3:35 · fieltro verde
+### 28 ⚡ · 3:15–3:23 · fieltro verde
 > «La primera trampa suena absurda: apostar. ¿Quién se gana la lotería y luego se va al casino a arriesgarla?»
 
 - **Composición:** fichas y dados abajo a la izquierda; el nombre arriba a la derecha
@@ -337,7 +337,7 @@
 - **Entrada:** hoja de papel que entra, porque abre la primera trampa, como un capítulo nuevo
 - **Efectos:** fichas que caen sobre el fieltro; dados que ruedan
 
-### 29 · 3:35–3:42 · papel negro arrugado
+### 29 · 3:23–3:30 · papel negro arrugado
 > «Pues tiene su lógica. El que compra boletos cada semana es alguien al que le gusta arriesgarse.»
 
 - **Composición:** calendario en el tercio derecho; la nota a la izquierda, abajo
@@ -348,7 +348,7 @@
 - **Texto en pantalla:** «cada semana» (manuscrita)
 - **Efectos:** cinta adhesiva, una vez por semana
 
-### 30 · 3:42–3:50 · tinta
+### 30 · 3:30–3:36 · tinta
 > «Y ganar no le quita lo apostador. confirma Le confirma que la suerte está de su lado.»
 
 - **Metáfora:** el boleto que se vuelve dado: el que gana sigue apostando
@@ -359,7 +359,7 @@
 - **Texto en pantalla:** «la suerte está de su lado» (manuscrita)
 - **Efectos:** papel que se dobla; dado que cae
 
-### 31 · 3:50–3:56 · periódico
+### 31 · 3:36–3:42 · periódico
 > «Si no, pregúntale a Evelyn Adams. En 1985 se ganó la lotería de Nueva Jersey…»
 
 - **Composición:** ficha en el tercio izquierdo; boleto en el derecho, más abajo
@@ -370,7 +370,7 @@
 - **Texto en pantalla:** «Evelyn Adams» (condensada) · «Nueva Jersey · 1985» (manuscrita)
 - **Efectos:** cinta adhesiva
 
-### 32 · 3:56–4:03 · fotocopia
+### 32 · 3:42–3:49 · fotocopia
 > «y al año siguiente se la volvió a ganar. Más de cinco millones de dólares entre los dos premios.»
 
 - **Composición:** boletos encimados en el tercio derecho; textos escalonados a la izquierda
@@ -381,7 +381,7 @@
 - **Texto en pantalla:** «OTRA VEZ» (sello) · «1986» (manuscrita) · «+5 millones de dólares» (condensada)
 - **Efectos:** golpe del sello
 
-### 33 · 4:03–4:13 · video oscuro
+### 33 · 3:49–3:58 · video oscuro
 > «Pero le encantaba apostar, y el dinero se le fue entre casinos y malos negocios. Años después vivía en una casa rodante.»
 
 - **Metáfora:** las luces del casino contra la casa rodante: de dónde a dónde
@@ -391,7 +391,7 @@
 - **Recursos tuyos:** `escena_033.mp4`, `recorte_006.png`
 - **Efectos:** ambiente de casino a lo lejos
 
-### 34 · 4:13–4:20 · papel envejecido
+### 34 · 3:58–4:04 · papel envejecido
 > «La suerte le tocó la puerta dos veces. Ella siguió apostando a que tocaría una tercera.»
 
 - **Composición:** puerta en el tercio derecho; la frase a la izquierda, con mucho espacio negativo
@@ -401,7 +401,7 @@
 - **Texto en pantalla:** «La suerte le tocó la puerta dos veces.» (serif)
 - **Efectos:** dos toques en una puerta de madera; la música baja casi al silencio
 
-### 35 · 4:20–4:27 · fieltro verde
+### 35 · 4:04–4:13 · fieltro verde
 > «Y el casino tiene algo muy peligroso: no tiene techo. Gastarte ciento cincuenta millones en cosas cuesta trabajo.»
 
 - **Metáfora:** un techo que no aguanta: en el casino no hay límite
@@ -413,7 +413,7 @@
 - **Texto en pantalla:** «no tiene techo» (condensada)
 - **Efectos:** fichas que se apilan, cada vez más rápido
 
-### 36 · 4:27–4:31 · cartón
+### 36 · 4:13–4:17 · cartón
 > «Una casa lleva meses de trámites. Un coche lo puedes volver a vender.»
 
 - **Composición:** casa en el tercio izquierdo, coche en el derecho, a distinta altura
@@ -424,7 +424,7 @@
 - **Texto en pantalla:** «trámites» (manuscrita) · «se revende» (manuscrita)
 - **Efectos:** sello de goma pequeño en cada etiqueta
 
-### 37 · 4:31–4:40 · video oscuro
+### 37 · 4:17–4:25 · video oscuro
 > «En la mesa de blackjack, en cambio, aunque juegues perfecto, el casino se queda con un pedacito de cada apuesta.»
 
 - **Composición:** la nota en el tercio izquierdo, arriba; la flecha baja hacia las manos
@@ -435,7 +435,7 @@
 - **Texto en pantalla:** «un pedacito de cada apuesta» (manuscrita)
 - **Efectos:** cartas que se reparten
 
-### 38 · 4:40–4:49 · pizarrón verde
+### 38 · 4:25–4:32 · pizarrón verde
 > «Con apuestas de medio millón de dólares por mano, ese pedacito es más de dos millones de pesos… cada hora.»
 
 - **Composición:** cuenta en el tercio izquierdo; resultado abajo a la derecha
@@ -445,7 +445,7 @@
 - **Texto en pantalla:** «medio millón por mano» (manuscrita) · «+2 millones de pesos cada hora» (condensada)
 - **Efectos:** gis; caja registradora
 
-### 39 · 4:49–4:55 · pintura
+### 39 · 4:32–4:38 · pintura
 > «Y como ya eres cliente especial, te abren una sala privada sin límite. Qué amables.»
 
 - **Metáfora:** la sala privada como un palacio: te tratan como rey mientras te vacían
@@ -457,7 +457,7 @@
 - **Texto en pantalla:** «SIN LÍMITE» (sello)
 - **Efectos:** puerta pesada que se abre; murmullo de sala
 
-### 40 · 4:55–5:00 · papel negro
+### 40 · 4:38–4:42 · papel negro
 > «Marcador: si te quedaste en el casino, ya ni hace falta seguir contando.»
 
 - **Composición:** marcador en el tercio derecho; la cifra final se enciende en naranja
@@ -469,7 +469,7 @@
 
 > **Música → Teclados vintage.** Buscar en Epidemic: «vintage analog synth arpeggio, curious, mid tempo, no drums». Por qué: Mandel le gana al sistema con matemáticas: suena a cálculo
 
-### 41 · 5:00–5:07 · tinta
+### 41 · 4:42–4:50 · tinta
 > «¿Y nadie le ha ganado nunca al sistema? Uno sí. Un economista rumano que se llamaba Stefan Mandel.»
 
 - **Composición:** el signo en el tercio derecho; la nota pequeña a la izquierda, abajo
@@ -479,7 +479,7 @@
 - **Texto en pantalla:** «¿nadie?» (manuscrita)
 - **Efectos:** marcador grueso
 
-### 42 · 5:07–5:15 · pizarrón verde
+### 42 · 4:50–4:58 · pizarrón verde
 > «Mandel hizo una cuenta muy sencilla. Si compras todas las combinaciones cuando el premio está altísimo, ganas seguro.»
 
 - **Composición:** nombre arriba a la izquierda; cuenta en el centro-derecha; palomita abajo a la derecha
@@ -489,7 +489,7 @@
 - **Texto en pantalla:** «Stefan Mandel» (condensada) · «todas las combinaciones» (manuscrita)
 - **Efectos:** gis; palomita
 
-### 43 · 5:15–5:26 · fotocopia
+### 43 · 4:58–5:11 · fotocopia
 > «En 1992 lo intentó en Virginia, en Estados Unidos. Juntó a cientos de socios, imprimió millones de boletos y los mandó comprar …»
 
 - **Composición:** mapa en el tercio derecho; impresora y cajas abajo a la izquierda
@@ -500,7 +500,7 @@
 - **Texto en pantalla:** «1992» (manuscrita) · «$27 millones de dólares» (condensada)
 - **Efectos:** impresora de matriz de puntos; cajas que se apilan
 
-### 44 · 5:26–5:34 · cartón
+### 44 · 5:11–5:20 · cartón
 > «En su vida, Mandel ganó la lotería catorce veces. Y las loterías, muy deportivas, respondieron cambiando las reglas.»
 
 - **Composición:** los boletos forman una fila en diagonal; la cifra en el tercio izquierdo, arriba
@@ -511,7 +511,7 @@
 - **Texto en pantalla:** «14 veces» (condensada) · «REGLAS NUEVAS» (sello)
 - **Efectos:** cinta adhesiva, rápido, una vez por boleto; golpe del sello
 
-### 45 · 5:34–5:43 · papel verde
+### 45 · 5:20–5:27 · papel verde
 > «Pero tú no eres Mandel. Tú le pegaste por suerte. Y a la suerte no se le pide dos veces.»
 
 - **Composición:** personaje en el tercio izquierdo; frase a la derecha, abajo
@@ -526,7 +526,7 @@
 
 > **Música → Pizzicato y fagot.** Buscar en Epidemic: «pizzicato strings and bassoon, clumsy comedic, mid tempo». Por qué: la fila de gente pidiendo dinero es la parte cómica
 
-### 46 ⚡ · 5:43–5:47 · pintura
+### 46 ⚡ · 5:27–5:31 · pintura
 > «La segunda trampa llega sola, y hace fila afuera de tu casa.»
 
 - **Metáfora:** una pintura de hace 400 años con la misma fila de siempre
@@ -538,7 +538,7 @@
 - **Entrada:** página que se voltea, porque abre la segunda trampa
 - **Efectos:** murmullo de gente
 
-### 47 · 5:47–5:55 · papel negro arrugado
+### 47 · 5:31–5:37 · papel negro arrugado
 > «Ahí está el compadre con un negocio que no puede fallar, y la tía que solo te hablaba en las posadas.»
 
 - **Composición:** personaje en el tercio izquierdo; la fila se forma hacia la derecha
@@ -549,7 +549,7 @@
 - **Texto en pantalla:** «el compadre» (manuscrita) · «la tía de las posadas» (manuscrita)
 - **Efectos:** timbre de casa; papel al entrar cada recorte
 
-### 48 · 5:55–5:58 · fotocopia
+### 48 · 5:37–5:40 · fotocopia
 > «Y hasta atrás, muy pacientes… los abogados.»
 
 - **Composición:** abogado en el tercio derecho, al fondo; el texto en el izquierdo
@@ -559,7 +559,7 @@
 - **Texto en pantalla:** «los abogados» (condensada)
 - **Efectos:** tic tac de reloj
 
-### 49 · 5:58–6:08 · tinta
+### 49 · 5:40–5:50 · tinta
 > «Porque cuando tienes mucho dinero y todo el mundo lo sabe, te vuelves un blanco. Cualquiera puede encontrar una razón para demandarte, empezando por tus ex.»
 
 - **Composición:** diana en el tercio derecho; las manos entran desde la izquierda y desde abajo
@@ -572,7 +572,7 @@
 
 > **Música → Contrabajo con arco (la del inicio).** Buscar en Epidemic: «bowed double bass, low suspense, slow pulse, noir». Por qué: regresa Bud Post: la misma pista del gancho lo conecta con el principio
 
-### 50 · 6:08–6:16 · papel envejecido
+### 50 · 5:50–5:57 · papel envejecido
 > «¿Te acuerdas de Bud Post, el de los dos dólares en el banco? Él cayó en esta trampa completita.»
 
 - **Composición:** ficha en el tercio izquierdo, igual que al inicio
@@ -583,7 +583,7 @@
 - **Texto en pantalla:** «Bud Post, otra vez» (manuscrita)
 - **Efectos:** papel
 
-### 51 · 6:16–6:23 · periódico
+### 51 · 5:57–6:04 · periódico
 > «Una exnovia lo demandó y se quedó con una parte del premio. Sus familiares lo convencieron de meterle dinero a negocios que tronaron.»
 
 - **Composición:** mazo en el tercio derecho, abajo; lista a la izquierda
@@ -594,7 +594,7 @@
 - **Texto en pantalla:** «demanda» (manuscrita) · «negocios que tronaron» (manuscrita)
 - **Efectos:** golpe del mazo; lápiz
 
-### 52 · 6:23–6:27 · tinta
+### 52 · 6:04–6:08 · tinta
 > «Y su hermano contrató al asesino para quedarse con la herencia.»
 
 - **Composición:** sobre y testamento en el tercio izquierdo; la nota a la derecha, arriba
@@ -604,7 +604,7 @@
 - **Texto en pantalla:** «la herencia» (manuscrita)
 - **Efectos:** papel que se arrastra, despacio
 
-### 53 · 6:27–6:33 · papel negro
+### 53 · 6:08–6:13 · papel negro
 > «El plan falló. Bud se salvó. Su dinero, no.»
 
 - **Composición:** la frase en el tercio izquierdo; los billetes se van por el borde derecho
@@ -616,7 +616,7 @@
 
 > **Música → Pizzicato y fagot (regresa).** Buscar en Epidemic: «pizzicato strings and bassoon, clumsy comedic, mid tempo». Por qué: regresa el tono irónico de la fila
 
-### 54 · 6:33–6:39 · papel verde
+### 54 · 6:13–6:19 · papel verde
 > «Claro, tú puedes pagar a los mejores abogados. Algunos cobran dos mil quinientos dólares la hora.»
 
 - **Composición:** personaje en el tercio izquierdo, abogado detrás; cifra arriba a la derecha
@@ -628,7 +628,7 @@
 - **Texto en pantalla:** «$2,500 dólares la hora» (condensada)
 - **Efectos:** clicks del taxímetro; caja registradora
 
-### 55 · 6:39–6:47 · fotocopia
+### 55 · 6:19–6:26 · fotocopia
 > «Y en un pleito largo, hay quien termina pagando más en abogados que lo que le pedían en la demanda.»
 
 - **Composición:** barras en el tercio derecho; la X sobre la más alta
@@ -641,7 +641,7 @@
 
 ## SECCIÓN 4 · Trampa 3: "Presumir"
 
-### 56 ⚡ · 6:47–6:54 · pintura
+### 56 ⚡ · 6:26–6:32 · pintura
 > «La tercera trampa es la primera que todos imaginamos: gastarlo. Y es la menos peligrosa.»
 
 - **Composición:** el nombre abajo a la izquierda, sin tapar la escena de la taberna
@@ -652,7 +652,7 @@
 - **Entrada:** hoja de papel que entra, porque abre la tercera trampa
 - **Efectos:** risas de taberna, lejos
 
-### 57 · 6:54–7:04 · cartón
+### 57 · 6:32–6:43 · cartón
 > «Porque, aunque suene a chiste, a esa escala gastar cuesta. Te compras una casa enorme… y sube de precio. Te compras un …»
 
 - **Composición:** casa a la izquierda, coche a la derecha; las flechas suben por el tercio derecho
@@ -663,7 +663,7 @@
 - **Texto en pantalla:** «vale más» (manuscrita)
 - **Efectos:** clicks en cada flecha
 
-### 58 · 7:04–7:10 · papel negro arrugado
+### 58 · 6:43–6:49 · papel negro arrugado
 > «Los millonarios hasta se quejan de que el dinero atrae más dinero. Pobrecitos.»
 
 - **Composición:** monedas en el tercio izquierdo; el sello cae a la derecha, girado
@@ -673,7 +673,7 @@
 - **Texto en pantalla:** «el dinero atrae más dinero» (manuscrita) · «POBRECITOS» (sello)
 - **Efectos:** monedas que chocan; golpe del sello
 
-### 59 · 7:10–7:21 · tinta
+### 59 · 6:49–6:58 · tinta
 > «Lo que de verdad vacía la cuenta es lo que se usa y se acaba. Las fiestas, los regalos… y sobre todo, presumir.»
 
 - **Metáfora:** el pavo real: presumir es abrir la cola para que te vean
@@ -685,7 +685,7 @@
 
 > **Música → Guitarra con trémolo.** Buscar en Epidemic: «clean electric guitar, tremolo, reverb, melancholic, slow». Por qué: Whittaker es la historia más triste: una guitarra sola le da el tono
 
-### 60 · 7:21–7:32 · periódico
+### 60 · 6:58–7:09 · periódico
 > «Jack Whittaker se ganó más de trescientos millones de dólares en el Powerball, el día de Navidad de 2002. Era el premio …»
 
 - **Composición:** ficha en el tercio izquierdo; el boleto con listón en el derecho
@@ -696,7 +696,7 @@
 - **Texto en pantalla:** «Jack Whittaker» (condensada) · «Navidad · 2002» (manuscrita) · «+300 millones de dólares» (condensada)
 - **Efectos:** cinta adhesiva
 
-### 61 · 7:32–7:37 · video oscuro
+### 61 · 7:09–7:14 · video oscuro
 > «Salió en todos los noticieros y cargaba efectivo a todos lados, como si quisiera que lo vieran.»
 
 - **Composición:** la nota en el tercio izquierdo, abajo
@@ -706,7 +706,7 @@
 - **Texto en pantalla:** «para que lo vieran» (manuscrita)
 - **Efectos:** obturadores de cámara
 
-### 62 · 7:37–7:45 · papel negro
+### 62 · 7:14–7:20 · papel negro
 > «Una noche, afuera de un club, le robaron de la camioneta un maletín con más de medio millón de dólares.»
 
 - **Composición:** maletín en el tercio derecho, abajo; cifra a la izquierda, arriba, en naranja
@@ -716,7 +716,7 @@
 - **Texto en pantalla:** «medio millón de dólares» (condensada)
 - **Efectos:** vidrio que se rompe, lejos; alarma de auto, muy baja
 
-### 63 · 7:45–7:49 · fotocopia
+### 63 · 7:20–7:25 · fotocopia
 > «Fue el primero de muchos robos, demandas y tragedias en su familia.»
 
 - **Composición:** los recortes se acumulan en el tercio derecho; la nota a la izquierda
@@ -726,7 +726,7 @@
 - **Texto en pantalla:** «una y otra vez» (manuscrita)
 - **Efectos:** cinta adhesiva, cada vez más rápido
 
-### 64 · 7:49–7:54 · papel envejecido
+### 64 · 7:25–7:31 · papel envejecido
 > «Años después, su esposa dijo que ojalá hubieran roto ese boleto.»
 
 - **Composición:** boleto en el tercio derecho; la frase a la izquierda con mucho aire
@@ -738,7 +738,7 @@
 
 > **Música → Marimba y piano.** Buscar en Epidemic: «marimba, wooden percussion, piano, steady, warm». Por qué: el instructivo es la parte práctica: ritmo constante y claro
 
-### 65 · 7:54–8:01 · papel verde
+### 65 · 7:31–7:37 · papel verde
 > «Ya viste por dónde se escapa el dinero. Ahora vamos con el instructivo.»
 
 - **Composición:** instructivo en el tercio izquierdo; el título a la derecha
@@ -749,7 +749,7 @@
 - **Entrada:** página que se voltea, porque el instructivo se abre como un cuadernillo
 - **Efectos:** papel que se despliega
 
-### 66 · 8:01–8:11 · papel negro
+### 66 · 7:37–7:46 · papel negro
 > «Aviso: esto no es asesoría financiera. Y si te ganas el Melate después de ver este video, mi comisión es voluntaria… pero bien recibida.»
 
 - **Composición:** sello arriba a la izquierda; nota abajo a la derecha
@@ -762,7 +762,7 @@
 
 ## SECCIÓN 5 · "El instructivo que no viene en el boleto"
 
-### 67 ⚡ · 8:11–8:15 · papel negro arrugado
+### 67 ⚡ · 7:46–7:50 · papel negro arrugado
 > «Paso uno: cierra la boca. No le cuentes a nadie.»
 
 - **Composición:** personaje en el tercio derecho; el paso a la izquierda
@@ -772,7 +772,7 @@
 - **Texto en pantalla:** «PASO 1: CIERRA LA BOCA» (condensada)
 - **Efectos:** cierre que se sube
 
-### 68 · 8:15–8:23 · tinta
+### 68 · 7:50–7:57 · tinta
 > «Ni a tu mejor amigo… y mucho menos al grupo de la familia. Por lo menos hasta terminar los otros cinco pasos.»
 
 - **Composición:** celular en el tercio izquierdo, un poco girado; nota a la derecha
@@ -783,7 +783,7 @@
 - **Texto en pantalla:** «el grupo de la familia» (manuscrita)
 - **Efectos:** notificaciones de chat, varias; marcador al tachar
 
-### 69 · 8:23–8:31 · periódico
+### 69 · 7:57–8:03 · periódico
 > «Edwin Castro se ganó el premio más grande de la historia, más de dos mil millones de dólares, en 2022.»
 
 - **Composición:** ficha en el tercio derecho; el premio a la izquierda, arriba
@@ -794,7 +794,7 @@
 - **Texto en pantalla:** «Edwin Castro · California, 2022» (manuscrita) · «+2 mil millones de dólares» (condensada)
 - **Efectos:** cinta adhesiva
 
-### 70 · 8:31–8:38 · video oscuro
+### 70 · 8:03–8:10 · video oscuro
 > «Pero en California el nombre del ganador es público. Muy pronto, todo el mundo sabía quién era.»
 
 - **Composición:** sello en el tercio izquierdo, girado
@@ -807,7 +807,7 @@
 
 > **Música → Cello y drone.** Buscar en Epidemic: «solo cello, low drone, sad, very slow». Por qué: la historia de Chiapas pide respeto: todo baja
 
-### 71 · 8:38–8:50 · papel envejecido
+### 71 · 8:10–8:21 · papel envejecido
 > «Y aquí en México también hay historias. En 2020, en la rifa del avión presidencial, un kínder de una comunidad de Chiapas …»
 
 - **Composición:** mapa en el tercio izquierdo; foto en el derecho, pegada con cinta
@@ -818,7 +818,7 @@
 - **Texto en pantalla:** «Chiapas, 2020» (manuscrita) · «20 millones de pesos» (condensada)
 - **Efectos:** la música baja; cinta adhesiva
 
-### 72 · 8:50–8:57 · papel negro
+### 72 · 8:21–8:28 · papel negro
 > «Tiempo después, varias familias denunciaron que un grupo armado les exigía ese dinero, y tuvieron que dejar sus casas.»
 
 - **Metáfora:** la maleta: las familias que tuvieron que irse
@@ -831,7 +831,7 @@
 
 > **Música → Marimba y piano (regresa).** Buscar en Epidemic: «marimba, wooden percussion, piano, steady, warm». Por qué: regresa el instructivo después de la pausa triste
 
-### 73 · 8:57–9:08 · fotocopia
+### 73 · 8:28–8:37 · fotocopia
 > «Por eso hay quien se lo toma muy en serio. En 2019, en Jamaica, un ganador que solo dio el nombre de …»
 
 - **Composición:** credencial en el tercio derecho; ficha a la izquierda
@@ -842,7 +842,7 @@
 - **Texto en pantalla:** «Jamaica, 2019» (manuscrita) · ««A. Campbell»» (condensada)
 - **Efectos:** máquina de escribir
 
-### 74 · 9:08–9:12 · papel negro arrugado
+### 74 · 8:37–8:42 · papel negro arrugado
 > «con una máscara de película de terror, capa y guantes negros.»
 
 - **Composición:** antifaz y capa en el tercio izquierdo, grandes; nota a la derecha, abajo
@@ -853,7 +853,7 @@
 - **Texto en pantalla:** «capa y guantes negros» (manuscrita)
 - **Efectos:** tela que ondea
 
-### 75 · 9:12–9:17 · papel verde
+### 75 · 8:42–8:46 · papel verde
 > «Exagerado, sí. ¿Pero alguien le ha pedido prestado? Nadie sabe.»
 
 - **Composición:** la mano entra por la derecha y gira, perdida; la pregunta a la izquierda
@@ -864,7 +864,7 @@
 - **Texto en pantalla:** «¿alguien le ha pedido prestado?» (manuscrita)
 - **Efectos:** silencio corto antes de «nadie sabe»
 
-### 76 · 9:17–9:21 · papel negro arrugado
+### 76 · 8:46–8:51 · papel negro arrugado
 > «Paso dos: rodéate de expertos. Un buen abogado y un buen asesor financiero.»
 
 - **Composición:** los dos en el tercio derecho; el paso a la izquierda
@@ -874,7 +874,7 @@
 - **Texto en pantalla:** «PASO 2: EXPERTOS» (condensada)
 - **Efectos:** pasos sobre piso
 
-### 77 · 9:21–9:26 · tinta
+### 77 · 8:51–8:54 · tinta
 > «Expertos de verdad, ¿eh? No tu compadre el que vende seguros.»
 
 - **Composición:** apretón a la izquierda; nota a la derecha, abajo
@@ -885,7 +885,7 @@
 - **Texto en pantalla:** «no tu compadre el de los seguros» (manuscrita)
 - **Efectos:** marcador al tachar
 
-### 78 · 9:26–9:36 · pintura
+### 78 · 8:54–9:02 · pintura
 > «Hay despachos que llevan décadas ayudando a nuevos millonarios a cuidar su dinero. Y lo primero que te van a decir es el paso tres.»
 
 - **Composición:** la nota abajo a la derecha, con la flecha hacia el abogado
@@ -896,7 +896,7 @@
 - **Texto en pantalla:** «décadas de experiencia» (manuscrita)
 - **Efectos:** murmullo
 
-### 79 · 9:36–9:49 · fotocopia
+### 79 · 9:02–9:13 · fotocopia
 > «Paso tres: separa tu dinero de tu nombre. Para eso existe el fideicomiso, que funciona como una caja fuerte legal. El dinero …»
 
 - **Metáfora:** la etiqueta que se despega: el dinero ya no está a tu nombre
@@ -908,7 +908,7 @@
 - **Texto en pantalla:** «PASO 3: FIDEICOMISO» (condensada) · «tu nombre» (manuscrita)
 - **Efectos:** etiqueta que se despega; puerta de caja fuerte
 
-### 80 · 9:49–9:58 · papel negro
+### 80 · 9:13–9:21 · papel negro
 > «Así, al que quiera demandarte le cuesta mucho más trabajo llegar a él. Las familias ricas lo hacen desde hace generaciones.»
 
 - **Composición:** caja en el tercio derecho; mazo que rebota desde la izquierda
@@ -918,7 +918,7 @@
 - **Texto en pantalla:** «así lo hacen las familias ricas» (manuscrita)
 - **Efectos:** golpe metálico
 
-### 81 · 9:58–10:11 · papel verde
+### 81 · 9:21–9:33 · papel verde
 > «Paso cuatro: ponlo a trabajar. El dinero que duerme en el colchón se encoge un poquito cada año, por la inflación. Y …»
 
 - **Composición:** colchón en el tercio derecho, abajo; el paso arriba a la izquierda
@@ -929,7 +929,7 @@
 - **Texto en pantalla:** «PASO 4: PONLO A TRABAJAR» (condensada) · «inflación» (manuscrita)
 - **Efectos:** resortes de colchón
 
-### 82 · 10:11–10:19 · video oscuro
+### 82 · 9:33–9:41 · video oscuro
 > «Invierte en cosas sólidas y aburridas. Si una inversión te emociona demasiado… probablemente es el casino disfrazado.»
 
 - **Metáfora:** las fichas con antifaz: el casino disfrazado de inversión
@@ -940,7 +940,7 @@
 - **Texto en pantalla:** «el casino disfrazado» (manuscrita)
 - **Efectos:** murmullo de oficina de bolsa, bajo
 
-### 83 · 10:19–10:30 · pizarrón verde
+### 83 · 9:41–9:50 · pizarrón verde
 > «Paso cinco: págate un sueldo. La regla que usan muchos es gastar cada año entre el dos y el cinco por ciento …»
 
 - **Composición:** calculadora en el tercio izquierdo, abajo; la regla a la derecha
@@ -951,7 +951,7 @@
 - **Texto en pantalla:** «PÁGATE UN SUELDO» (condensada) · «del 2 al 5 % al año» (manuscrita)
 - **Efectos:** teclas de calculadora; gis
 
-### 84 · 10:30–10:33 · papel verde
+### 84 · 9:50–9:53 · papel verde
 > «y dejar que lo demás siga creciendo.»
 
 - **Composición:** la maceta abajo a la izquierda; la planta crece hacia arriba, con aire a la derecha
@@ -961,7 +961,7 @@
 - **Texto en pantalla:** «lo demás sigue creciendo» (manuscrita)
 - **Efectos:** tierra, muy suave
 
-### 85 · 10:33–10:44 · papel negro arrugado
+### 85 · 9:53–10:03 · papel negro arrugado
 > «Con tus ciento cincuenta millones, eso da entre doscientos cincuenta mil y seiscientos mil pesos al mes… para siempre. Creo que sí sale para los tacos.»
 
 - **Composición:** personaje en el tercio derecho; cifra a la izquierda, arriba; nota abajo
@@ -971,7 +971,7 @@
 - **Texto en pantalla:** «de 250 mil a 600 mil al mes» (condensada) · «para siempre» (manuscrita)
 - **Efectos:** caja registradora suave; ambiente de taquería, bajo
 
-### 86 · 10:44–10:51 · papel envejecido
+### 86 · 10:03–10:11 · papel envejecido
 > «Y paso seis: piensa bien dónde vivir. Muchos millonarios se mudan a lugares con pocos impuestos, como Mónaco o las Bahamas.»
 
 - **Composición:** globo en el tercio izquierdo; foto a la derecha, pegada con cinta
@@ -981,7 +981,7 @@
 - **Texto en pantalla:** «PASO 6: DÓNDE VIVIR» (condensada)
 - **Efectos:** globo que gira
 
-### 87 · 10:51–10:59 · papel negro
+### 87 · 10:11–10:17 · papel negro
 > «En muchos países basta con vivir ahí seis meses y un día al año para que te consideren residente.»
 
 - **Composición:** calendario en el tercio derecho; nota a la izquierda, abajo
@@ -991,7 +991,7 @@
 - **Texto en pantalla:** «6 meses y 1 día» (manuscrita)
 - **Efectos:** marcador, tachones rápidos
 
-### 88 · 10:59–11:08 · tinta
+### 88 · 10:17–10:27 · tinta
 > «Eso sí, cada país tiene sus reglas, y mudarte para pagar menos tiene su ciencia. Así que… regresa al paso dos.»
 
 - **Composición:** abogado en el tercio izquierdo; la flecha nace a la derecha y da la vuelta
@@ -1007,7 +1007,7 @@
 
 > **Música → Piano y cuerdas.** Buscar en Epidemic: «solo piano, soft strings, reflective, warm, slow». Por qué: el cierre baja el ritmo para que las últimas frases se escuchen
 
-### 89 · 11:08–11:19 · papel verde
+### 89 · 10:27–10:38 · papel verde
 > «Claro, para casi todos nosotros el verdadero paso uno es otro: tener el millón. Y la forma más común de llegar ahí …»
 
 - **Composición:** el uno en el tercio izquierdo; los textos a la derecha, uno arriba y otro abajo
@@ -1018,7 +1018,7 @@
 - **Entrada:** fundido lento desde negro, porque empieza el cierre: baja el ritmo
 - **Efectos:** marcador grueso
 
-### 90 ⚡ · 11:19–11:29 · papel negro
+### 90 ⚡ · 10:38–10:46 · papel negro
 > «Steve Jobs fundó Apple, que llegó a ser la empresa más valiosa del mundo. Pero la mayor parte de su fortuna no vino de ahí.»
 
 - **Composición:** computadora en el tercio derecho; nota a la izquierda
@@ -1028,7 +1028,7 @@
 - **Texto en pantalla:** «la empresa más valiosa» (manuscrita)
 - **Efectos:** teclado viejo
 
-### 91 · 11:29–11:37 · cartón
+### 91 · 10:46–10:55 · cartón
 > «Vino de un estudio de animación chiquito que compró en 1986 por unos diez millones de dólares. Se llamaba Pixar.»
 
 - **Composición:** claqueta a la izquierda, carrete a la derecha más abajo; textos arriba
@@ -1038,7 +1038,7 @@
 - **Texto en pantalla:** «1986» (manuscrita) · «$10 millones de dólares» (condensada)
 - **Efectos:** claqueta; proyector, muy bajo
 
-### 92 · 11:37–11:47 · fotocopia
+### 92 · 10:55–11:01 · fotocopia
 > «Años después se lo vendió a Disney, y las acciones que le dieron llegaron a valer el doble que las de Apple.»
 
 - **Composición:** barras en el tercio derecho; la palabra grande arriba a la izquierda
@@ -1048,7 +1048,7 @@
 - **Texto en pantalla:** «animación» (manuscrita) · «computadoras» (manuscrita) · «el doble» (condensada)
 - **Efectos:** clicks de la gráfica
 
-### 93 · 11:47–11:53 · papel verde
+### 93 · 11:01–11:08 · papel verde
 > «Ni lotería, ni herencia. Algo que fue construyendo, cuando casi nadie creía en eso.»
 
 - **Metáfora:** la escalera de bloques: la riqueza que se arma pieza por pieza
@@ -1060,7 +1060,7 @@
 - **Texto en pantalla:** «algo que se construye» (manuscrita)
 - **Efectos:** bloques de madera, uno por uno
 
-### 94 🪝 · 11:53–12:05 · papel envejecido
+### 94 🪝 · 11:08–11:20 · papel envejecido
 > «Y regresemos con Bud Post. Años después de perderlo todo, dijo una frase que se hizo famosa. «Era más feliz cuando estaba quebrado».»
 
 - **Composición:** la frase en el tercio izquierdo con mucho aire; la ficha pequeña abajo a la derecha
@@ -1070,7 +1070,7 @@
 - **Texto en pantalla:** ««Era más feliz cuando estaba quebrado»» (serif)
 - **Efectos:** la música se queda en una nota; silencio antes de la frase
 
-### 95 · 12:05–12:14 · papel negro
+### 95 · 11:20–11:27 · papel negro
 > «Yo no creo que a Bud le sobrara el dinero. Le faltó el instructivo. Tú ya lo tienes.»
 
 - **Composición:** personaje en el tercio derecho; los textos a la izquierda, el tachado arriba
@@ -1082,7 +1082,7 @@
 - **Texto en pantalla:** «el dinero» (manuscrita) · «el instructivo» (condensada)
 - **Efectos:** marcador al tachar; papel
 
-### 96 · 12:14–12:24 · tinta
+### 96 · 11:27–11:35 · tinta
 > «La suerte te puede dar millones en una sola noche. Conservarlos se hace a la luz del día, con decisiones chiquitas y aburridas.»
 
 - **Metáfora:** la noche es la suerte; el día son las decisiones
@@ -1094,7 +1094,7 @@
 - **Texto en pantalla:** «Conservarlos se hace a la luz del día.» (serif)
 - **Efectos:** grillos que se vuelven pájaros, muy suave
 
-### 97 · 12:24–12:34 · papel verde
+### 97 · 11:35–11:44 · papel verde
 > «Y si mañana te toca a ti, ¿a quién se lo contarías primero? Piénsalo bien… ya sabes cómo acaban los que se lo cuentan a todos.»
 
 - **Composición:** personaje en el tercio izquierdo; pregunta a la derecha
@@ -1104,7 +1104,7 @@
 - **Texto en pantalla:** «¿a quién se lo contarías primero?» (manuscrita)
 - **Efectos:** lápiz
 
-### 98 · 12:34–12:43 · papel negro
+### 98 · 11:44–11:52 · papel negro
 > «Suscribirte es una de esas decisiones chiquitas: no cuesta nada, y de todo lo que vimos, es lo que menos te puede dejar en bancarrota.»
 
 - **Composición:** botón en el tercio derecho, abajo; nota a la izquierda
