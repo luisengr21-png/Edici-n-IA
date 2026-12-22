@@ -2,7 +2,7 @@
 
 ## Fase 2: lista para subir
 - **Video largo:** `video/si-te-haces-rico-de-golpe.mp4` (11:52 más 12 s de pantalla final, unos 90 MB). Hay una copia en alta calidad en `out/si-te-haces-rico-de-golpe_alta-calidad.mp4` (no se sube al repositorio).
-- **Shorts:** `video/short_01_gano-dos-veces.mp4`, `video/short_02_compro-todos-los-boletos.mp4` y `video/short_03_cobro-disfrazado.mp4`, cada uno con su miniatura (`video/short_0N_miniatura.jpg`).
+- **Shorts:** `video/short_01_gano-dos-veces.mp4`, `video/short_02_compro-todos-los-boletos.mp4` y `video/short_03_cobro-disfrazado.mp4`, unos 57 MB cada uno, con su miniatura (`video/short_0N_miniatura.jpg`).
 - **Títulos y descripciones:** en `05_titulos_y_descripcion.md`. Los de los shorts no cambiaron (sección «Shorts: título y descripción», al final).
 - **Créditos en la descripción:** «Música y efectos de sonido: Epidemic Sound».
 
@@ -22,7 +22,7 @@
   - cello en Chiapas;
   - piano en el cierre.
 
-  Va de 18 a 22 dB por debajo de la voz y baja sola cuando hay voz.
+  Queda unos 21 dB por debajo de la voz (medido en la mezcla), baja sola cuando hay voz y sube un poco en las pausas.
 - **Silencios a propósito:**
   - en el saldo de Bud;
   - cuando «la suerte toca la puerta»;
@@ -30,7 +30,7 @@
   - antes de «nadie sabe»;
   - antes de la frase final de Bud.
 - **Efectos:** 305, sincronizados con lo que entra a la pantalla (cinta, papel, sello, marcador, lápiz, gis) y los del tema (tómbola, fichas, dados, caja registradora, mazo, obturadores, impresora, caja fuerte). El más fuerte queda 8 dB por debajo de la voz. Sin whooshes ni golpes de manual.
-- **Niveles:** −14 LUFS y pico real de −1 dB, en el largo y en los shorts.
+- **Niveles medidos:** −14 LUFS en el largo y en los shorts. El pico más alto queda en −2.3 dB en el largo y en −1.9 dB en los shorts (la regla pide −1 dB como máximo).
 - **Shorts:** subtítulos palabra por palabra en Anton (la palabra que se dice va en amarillo) y una sola pista de música cada uno. En el 1 y el 3 la música se corta en silencio antes de la última frase.
 
 ## Notas

@@ -15,19 +15,18 @@ mkdir -p "$OUT"
 QUE=${1:-todo}
 dur() { ffprobe -v error -show_entries format=duration -of csv=p=0 "$1"; }
 
-norm() { # norm <entrada> <duración> <salida.m4a>: −14 LUFS, pico real −1 dB, en dos pasadas
-  local J
-  J=$(ffmpeg -hide_banner -i "$1" -af "apad,atrim=0:$2,loudnorm=I=-14:TP=-1:LRA=9:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p')
-  local k; declare -A M
-  for k in input_i input_tp input_lra input_thresh target_offset; do
-    M[$k]=$(echo "$J" | python3 -c "import sys,json;print(json.load(sys.stdin)['$k'])")
-  done
-  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-1:LRA=9:measured_I=${M[input_i]}:measured_TP=${M[input_tp]}:measured_LRA=${M[input_lra]}:measured_thresh=${M[input_thresh]}:offset=${M[target_offset]}:linear=true,aresample=192000,alimiter=limit=0.85:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 256k -ar 48000 "$3"
+norm() { # norm <entrada> <duración> <salida.m4a>: −14 LUFS integrados y pico real por debajo de −1 dB
+  # Se mide el volumen, se sube o baja de una vez (lineal, sin cambiar la dinámica) y un limitador muy rápido
+  # (con sobremuestreo) frena solo los picos. El techo va en −2.9 dB porque el AAC agrega casi 1 dB en los picos.
+  local I G
+  I=$(ffmpeg -hide_banner -i "$1" -af "apad,atrim=0:$2,loudnorm=I=-14:TP=-1:LRA=9:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p' | python3 -c "import sys,json;print(json.load(sys.stdin)['input_i'])")
+  G=$(python3 -c "print(round(-14.0 - float('$I'), 2))")
+  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,volume=${G}dB,aresample=192000,alimiter=limit=0.72:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 256k -ar 48000 "$3"
 }
 
 mezcla() { # mezcla <voz.wav> <music.wav> <sfx.wav> <duración> <salida.m4a>
   ffmpeg -y -hide_banner -loglevel error -i "$1" -i "$2" -i "$3" -filter_complex \
-    "[0]aresample=48000,aformat=channel_layouts=stereo,acompressor=threshold=-24dB:ratio=2.5:attack=8:release=150:makeup=2,apad,asplit=2[v][k];[1]aresample=48000,aformat=channel_layouts=stereo[m];[m][k]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=700:makeup=1[md];[2]aresample=48000,aformat=channel_layouts=stereo[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=shortest,atrim=0:$4[a]" \
+    "[0]aresample=48000,aformat=channel_layouts=stereo,acompressor=threshold=-24dB:ratio=2.5:attack=8:release=150:makeup=2,apad,asplit=2[v][k];[1]aresample=48000,aformat=channel_layouts=stereo[m];[m][k]sidechaincompress=threshold=0.06:ratio=2:attack=40:release=700:makeup=1[md];[2]aresample=48000,aformat=channel_layouts=stereo[fx];[v][md][fx]amix=inputs=3:normalize=0:duration=shortest,atrim=0:$4[a]" \
     -map "[a]" -c:a pcm_f32le out/rico8-tmp-mezcla.wav
   norm out/rico8-tmp-mezcla.wav "$4" "$5"
   rm -f out/rico8-tmp-mezcla.wav
@@ -77,7 +76,7 @@ if [[ $QUE == shorts || $QUE == todo ]]; then
   for n in 1 2 3; do
     V=out/rico8-short$n-mudo.mp4; T=$(dur "$V")
     mezcla $AUD/short_0${n}_narracion.wav out/rico8-short$n-music.wav out/rico8-short$n-sfx.wav "$T" out/rico8-short$n-mezcla.m4a
-    ffmpeg -y -hide_banner -loglevel error -i "$V" -i out/rico8-short$n-mezcla.m4a -map 0:v:0 -map 1:a:0 -t "$T" -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -c:a copy -movflags +faststart "$OUT/${NAME[$n]}.mp4"
+    ffmpeg -y -hide_banner -loglevel error -i "$V" -i out/rico8-short$n-mezcla.m4a -map 0:v:0 -map 1:a:0 -t "$T" -c:v libx264 -preset slow -crf 20 -maxrate 14M -bufsize 28M -pix_fmt yuv420p -c:a copy -movflags +faststart "$OUT/${NAME[$n]}.mp4"
     echo "short $n: $OUT/${NAME[$n]}.mp4"
   done
 fi

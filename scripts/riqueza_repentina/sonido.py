@@ -16,7 +16,7 @@ import sonido as S
 S.SFX = os.path.join(ROOT, 'recursos', 'sfx', 'rico8'); S.MUS = os.path.join(ROOT, 'recursos', 'musica', 'rico8')
 AUD = os.path.join(ROOT, 'audio', '08-si-te-haces-rico-de-golpe'); OUT = os.path.join(ROOT, 'out')
 SR = S.SR
-MUSICA_REL = -19.0  # nivel de la música respecto a la voz antes del ducking (bajo la voz queda ≈ −21 dB)
+MUSICA_REL = -14.0  # nivel de la música respecto a la voz antes del ducking (bajo la voz queda ≈ −20 dB)
 
 # pista por escena donde entra (del guion técnico) → (archivo, desde qué segundo de la pista)
 CUES = {1: ('m_nemesis', 0.0), 8: ('m_small_suggestion', 0.0), 17: ('m_rain_show', 0.0), 28: ('m_not_that_serious', 4.0),
