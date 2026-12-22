@@ -241,15 +241,16 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False, d
         for x in por[kind]:
             c = CAT[x]
             if x in descargados:
-                t_, u = descargados[x]; out.append(f"| ☑ | `{x}` | {c['desc']} | {esc(c)} | lo descargué yo: [{t_}]({u}) |")
+                t_, u = descargados[x]; out.append(f"| ☑ | `{x}` | {c['desc']} | {esc(c)} | " + (f"lo descargué yo: [{t_}]({u})" if u else t_) + " |")
             else:
                 out.append(f"| ☐ | `{x}` | {c['desc']} | {esc(c)} | {enlace(c['kw'])} |")
         return out
     Mx = [f'# {titulo} — Recursos que necesito (estilo editorial)\n']
     if nota_recursos: Mx.append(nota_recursos + '\n')
     Mx.append(f'**Envato:** lo que está en Envato lo busco y lo descargo yo con el conector, con la licencia a tu cuenta para el proyecto «{titulo}». Lo que ya bajé está marcado con ☑ y con el enlace a lo que descargué. Tú no tienes que hacer nada con eso.\n')
-    Mx.append('**Lo que me tienes que mandar tú** es solo lo marcado con ☐: el personaje y lo que no hay en Envato. Donde dice «buscar», te dejo las palabras para encontrarlo.')
-    Mx.append('1. Crea una carpeta en Google Drive con las subcarpetas que hagan falta (`PERSONAJE`, `PINTURAS`, `FOTOS`…).')
+    Mx.append('**El personaje** lo hago yo con ElevenLabs a partir de tu diseño (tus dibujos de referencia).\n')
+    Mx.append('**Lo que me tienes que mandar tú** es solo lo marcado con ☐: lo que no hay en Envato. Donde dice «buscar», te dejo las palabras para encontrarlo.')
+    Mx.append('1. Crea una carpeta en Google Drive con las subcarpetas que hagan falta (`PINTURAS`, `FOTOS`, `RECORTES`…).')
     Mx.append('2. Guarda cada archivo con el **nombre exacto** de la lista.')
     Mx.append('3. Compártela como «Cualquier persona con el enlace» y pásame el enlace.\n')
     Mx.append('**Reglas para todo:**')
@@ -262,11 +263,12 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False, d
     Mx.append('\n---')
     if por['personaje']:
         Mx.append(f"\n## 1. Personaje → `PERSONAJE/` ({len(por['personaje'])})\n")
-        Mx.append('Lo haces tú, con tu diseño. Te digo la pose, el gesto y el formato que necesito en cada aparición para que se vea vivo y con humor. Siempre **sin fondo**. Si es GIF, también me sirve un video `.webm` o `.mov` con fondo transparente, de 1 a 3 s en bucle.\n')
+        Mx.append('Es tu diseño; las poses y animaciones las hago yo con ElevenLabs a partir de tus dibujos de referencia. Aquí está la pose, el gesto y el formato de cada aparición para que se vea vivo y con humor. Las imágenes van **sin fondo** y los GIF como video `.webm` con fondo transparente.\n')
         Mx.append('| ✓ | Archivo | Formato | Pose, gesto y humor | Escena(s) |')
         Mx.append('|---|---|---|---|---|')
         for x in por['personaje']:
-            c = CAT[x]; Mx.append(f"| ☐ | `{x}` | {FORMATO[c['kw']]} | {c['desc']} | {esc(c)} |")
+            c = CAT[x]; hecho = x in descargados
+            Mx.append(f"| {'☑' if hecho else '☐'} | `{x}` | {FORMATO[c['kw']]} | {c['desc']}" + (f" ({descargados[x][0]})" if hecho else '') + f" | {esc(c)} |")
     Mx += tabla('recorte', '2. Recortes PNG sin fondo → `RECORTES/`', 'Personas y objetos recortados. Son la base del estilo: se pegan con cinta, caen o se deslizan.')
     Mx += tabla('pintura', '3. Pinturas antiguas (dominio público) → `PINTURAS/`', 'Van de fondo o como recorte, para el humor visual.')
     Mx += tabla('foto', '4. Fotos → `FOTOS/`', 'Van como recorte de papel o fotocopia, pegadas con cinta.')

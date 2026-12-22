@@ -6,10 +6,10 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 > El creador pidió videos menos genéricos y con más oficio. Por eso:
 > - el guion se escribe para el oído, con gancho específico y sin frases de relleno (sección «Escritura del guion»);
 > - la edición es editorial, estilo Vox: recortes, texturas, tipografía y metáforas visuales, con una paleta fija (sección «Estilo de edición»);
-> - el personaje principal lo hace el creador; yo le digo qué pose, gesto y formato necesito;
+> - el personaje principal es diseño del creador; yo hago sus poses y animaciones con ElevenLabs a partir de sus dibujos de referencia;
 > - los recursos de Envato (fotos, clips, recortes, texturas y letras) los busco y los descargo yo con el conector;
 > - la música y los efectos de Epidemic Sound siguen la estructura del video, con niveles de referencia (sección 2);
-> - no se generan imágenes con ElevenLabs.
+> - no se generan imágenes con ElevenLabs, salvo las del personaje.
 >
 > Los videos 1 a 7 se hicieron con reglas anteriores (resumidas al final, solo como historial). No se rehacen.
 
@@ -19,7 +19,7 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 
 ## Canal "sin cara" (qué significa exactamente)
 - **El creador nunca aparece**: ni su rostro, ni fotos ni videos suyos, ni avatares que lo representen.
-- **El personaje principal ilustrado SÍ lleva rostro**, con expresiones según la escena. **Desde el 8.º video lo hace el creador** (ver sección 1, «Personaje»).
+- **El personaje principal ilustrado SÍ lleva rostro**, con expresiones según la escena. **Desde el 8.º video el diseño es del creador y las poses las hago yo con ElevenLabs** (ver sección 1, «Personaje»).
 - **Rostros en fotos y clips de stock: permitidos.** El creador tiene licencia de todos los recursos que manda, así que se usan completos aunque se vean caras de otras personas. No se recortan ni se le pide cambiarlos por eso. (Decisión del creador, noviembre 2026, en el 4.º video.)
 - En `06_recursos.md` ya no hace falta pedir «sin rostro». Solo se describe lo que debe verse.
 
@@ -28,7 +28,7 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 - **Cada video nuevo toma el siguiente número, con dos dígitos** (`05-…`, `06-…`, `10-…`), para que el orden no se rompa después del 9. Donde estas reglas dicen `entregas/<video>/`, `<video>` es ese nombre con número.
 
 ## 1. Recursos: los bajo yo de Envato; el resto lo pone el creador
-- **Las fotos, clips, recortes, texturas y letras salen de Envato y los descargo yo** (ver «Envato»). **El personaje, las pinturas y lo que no esté en Envato se los pido al creador.** Nunca los genero con IA ni los saco de otro lado.
+- **Las fotos, clips, recortes, texturas y letras salen de Envato y los descargo yo** (ver «Envato»). **Las pinturas y lo que no esté en Envato se los pido al creador.** El personaje lo hago yo con ElevenLabs a partir del diseño del creador (ver «Personaje»). Fuera del personaje, nunca genero recursos con IA ni los saco de otro lado.
 - **Entregable de la Fase 1: `entregas/<video>/06_recursos.md`.** Es la lista completa de lo que necesito, escena por escena. Para cada recurso indica:
   - escena y tiempo aproximado;
   - qué es, con descripción concreta (ej.: «foto de un perro dormido en un sillón, sin personas», «video de una persona enojada de espaldas golpeando un escritorio»);
@@ -41,12 +41,18 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
   - Los archivos van a `recursos/<carpeta del video>/` (`RECORTES/`, `FOTOS/`, `VIDEOS/`, `FUENTES/`, `TEXTURAS/`), con el nombre de la lista y `_original` (ej.: `recorte_007_original.jpg`). Los ZIP los descomprimo en su propia carpeta.
   - En `06_recursos.md` y `08_fuentes_y_texturas.md` lo descargado va marcado con ☑ y con el enlace a lo que bajé. Lo que falta va con ☐.
   - Si no hay nada bueno en Envato, dejo la descripción y las palabras clave en inglés para que lo consiga el creador.
-- **Lo demás (el personaje, las pinturas y lo que no hay en Envato) el creador lo sube a una carpeta de Google Drive.** Yo lo descargo a `recursos/` y lo integro en la Fase 2.
+- **Lo demás (las pinturas y lo que no hay en Envato) el creador lo sube a una carpeta de Google Drive.** Yo lo descargo a `recursos/` y lo integro en la Fase 2.
 - **Si falta algún recurso,** no lo invento ni lo genero con IA. La escena queda con una solución sobria (texto sobre fondo con textura o el recurso de la escena anterior) y lo aviso en `PENDIENTES.md`, para que me lo mande y vuelva a renderizar solo esa escena.
 - **Los recursos con licencia no se suben al repositorio** (están en `.gitignore`).
 
-### Personaje principal: lo hace el creador (desde el 8.º video)
-- **Ya no dibujo al personaje con código.** El creador lo hace y me lo manda.
+### Personaje principal: diseño del creador, poses con ElevenLabs (desde el 8.º video, actualizado en diciembre 2026)
+- **El diseño es del creador:** hombre de pelo negro ondulado y barba corta, sudadera amarilla bajo chamarra negra abierta, jeans grises y tenis negros con suela naranja. Sus dibujos de referencia están en `entregas/08-si-te-haces-rico-de-golpe/personaje_referencia/` (hoja de cuerpo completo, hoja de expresiones y una pose). Si el creador manda un diseño nuevo, se usa ese.
+- **Las poses y animaciones las hago yo con ElevenLabs** (pedido del creador, diciembre 2026, en el 8.º video). No lo dibujo con código.
+  - **Imágenes fijas:** modelo `gemini-3-pro-image`, con la hoja de cuerpo completo y la de expresiones como referencia. El prompt pide conservar cara, pelo, ropa, colores y el estilo plano con contorno negro, y describe la pose, el gesto y el humor. Fondo blanco liso; yo le quito el fondo con código (PNG sin fondo).
+  - **GIF o videos en bucle:** primero una imagen base sobre verde liso (#00FF00) y después la animo con un modelo de video de ElevenLabs. El verde lo quito con código para dejar fondo transparente (`.webm` o `.mov`).
+  - **Antes de generar, reviso el costo** con la estimación y se lo digo al creador. Genero una sola vez cada pose y no repito una generación para reintentar sin avisar.
+  - Reviso cada resultado: que se parezca al diseño, que no tenga texto, logos ni marcas, y que el fondo salga limpio.
+  - Los archivos van a `recursos/<carpeta del video>/PERSONAJE/` (`personaje_NNN_original.png` y `personaje_NNN.png` ya sin fondo).
 - En `06_recursos.md` va una sección «Personaje» con cada aparición:
   - el nombre del archivo (`personaje_NNN.png`, o `.webm`/`.mov` con fondo transparente si se mueve);
   - el formato que conviene: **imagen** fija (PNG sin fondo), **GIF o video corto en bucle** (cuando el gesto es el chiste o la emoción) o **secuencia de 2–3 poses** (cuando cambia de emoción en la escena);
@@ -99,8 +105,8 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 - **Créditos:** en la descripción, «Música y efectos de sonido: Epidemic Sound». Epidemic Sound está vinculado al canal, sin reclamos de Content ID.
 - Las pistas y efectos descargados no se suben al repositorio (`recursos/musica/` y `recursos/sfx/` están en `.gitignore`).
 
-## 3. Imágenes: no generar con ElevenLabs
-- **No usar ElevenLabs para generar imágenes** (gasta muchos créditos). ElevenLabs se sigue usando **solo para la voz**.
+## 3. Imágenes: no generar con ElevenLabs (salvo el personaje)
+- **No usar ElevenLabs para generar imágenes** (gasta muchos créditos). ElevenLabs se usa **para la voz y para las poses y animaciones del personaje** (sección 1, «Personaje»). Nada más: ni recursos de stock, ni fondos, ni miniaturas.
 - **Miniaturas del video largo:** entregar **10 ideas** en `entregas/<video>/04_miniaturas.md`, en el repositorio de GitHub. Cada idea lleva:
   - el concepto;
   - la composición;

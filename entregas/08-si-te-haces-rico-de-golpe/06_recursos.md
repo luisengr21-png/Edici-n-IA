@@ -4,8 +4,10 @@ La mayoría de las cosas son **recortes en PNG sin fondo**; los videos son pocos
 
 **Envato:** lo que está en Envato lo busco y lo descargo yo con el conector, con la licencia a tu cuenta para el proyecto «¿Y si te haces rico de golpe?». Lo que ya bajé está marcado con ☑ y con el enlace a lo que descargué. Tú no tienes que hacer nada con eso.
 
-**Lo que me tienes que mandar tú** es solo lo marcado con ☐: el personaje y lo que no hay en Envato. Donde dice «buscar», te dejo las palabras para encontrarlo.
-1. Crea una carpeta en Google Drive con las subcarpetas que hagan falta (`PERSONAJE`, `PINTURAS`, `FOTOS`…).
+**El personaje** lo hago yo con ElevenLabs a partir de tu diseño (tus dibujos de referencia).
+
+**Lo que me tienes que mandar tú** es solo lo marcado con ☐: lo que no hay en Envato. Donde dice «buscar», te dejo las palabras para encontrarlo.
+1. Crea una carpeta en Google Drive con las subcarpetas que hagan falta (`PINTURAS`, `FOTOS`, `RECORTES`…).
 2. Guarda cada archivo con el **nombre exacto** de la lista.
 3. Compártela como «Cualquier persona con el enlace» y pásame el enlace.
 
@@ -21,21 +23,21 @@ La mayoría de las cosas son **recortes en PNG sin fondo**; los videos son pocos
 
 ## 1. Personaje → `PERSONAJE/` (11)
 
-Lo haces tú, con tu diseño. Te digo la pose, el gesto y el formato que necesito en cada aparición para que se vea vivo y con humor. Siempre **sin fondo**. Si es GIF, también me sirve un video `.webm` o `.mov` con fondo transparente, de 1 a 3 s en bucle.
+Es tu diseño; las poses y animaciones las hago yo con ElevenLabs a partir de tus dibujos de referencia. Aquí está la pose, el gesto y el formato de cada aparición para que se vea vivo y con humor. Las imágenes van **sin fondo** y los GIF como video `.webm` con fondo transparente.
 
 | ✓ | Archivo | Formato | Pose, gesto y humor | Escena(s) |
 |---|---|---|---|---|
-| ☐ | `personaje_008.gif` | GIF o video corto en bucle, con fondo transparente | Brinca de felicidad abrazando un boleto, la boca abierta de emoción, los pies en el aire. Humor: no lo puede creer. | 8 |
-| ☐ | `personaje_009_1.png + _2.png` | dos poses en PNG sin fondo (la escena pasa de una a otra) | Primero mira de reojo, pensando. Luego junta las manos junto a la mejilla y mira hacia arriba a la izquierda, soñando despierto. Humor: ya se ve viviendo ahí. | 9 |
-| ☐ | `personaje_017.png` | imagen fija (PNG sin fondo) | Sentado encima de una montaña de billetes, con una sonrisa forzada y nerviosa, una gota de sudor. Humor: debería estar feliz y no sabe por qué no lo está. | 17 |
-| ☐ | `personaje_020.gif` | GIF o video corto en bucle, con fondo transparente | Abraza una caja fuerte con fuerza y mira hacia atrás por encima del hombro, desconfiado, con los ojos muy abiertos. Humor: paranoia exagerada. | 20 |
-| ☐ | `personaje_045.png` | imagen fija (PNG sin fondo) | De pie, sostiene un dado frente a su cara y lo mira con duda, una ceja levantada. Humor: la tentación. | 45 |
-| ☐ | `personaje_047.png` | imagen fija (PNG sin fondo) | Se asoma con miedo por una puerta entreabierta, solo se ve medio cuerpo, los ojos muy abiertos. Humor: «¿y ahora quién es?». | 47 |
-| ☐ | `personaje_054.png` | imagen fija (PNG sin fondo) | Con lentes oscuros y los brazos cruzados, muy seguro de sí mismo, sonrisa de lado. Humor: se siente intocable. | 54 |
-| ☐ | `personaje_067.gif` | GIF o video corto en bucle, con fondo transparente | Se cierra la boca con un cierre de chamarra, de un jalón, y guiña un ojo. Humor: secreto de estado. | 67 |
-| ☐ | `personaje_085.png` | imagen fija (PNG sin fondo) | Sentado, comiendo un taco con los ojos cerrados de felicidad, relajado, con otro taco esperando en la mano. Humor: la paz total. | 85 |
-| ☐ | `personaje_095.png` | imagen fija (PNG sin fondo) | De pie, tranquilo, sostiene el instructivo doblado contra el pecho y mira a la cámara con una sonrisa serena. Humor: confianza, sin presumir. | 95 |
-| ☐ | `personaje_097.gif` | GIF o video corto en bucle, con fondo transparente | Con un dedo en la barbilla, pensando, y mira de reojo a la cámara con complicidad. Humor: «¿a quién le diría?». | 97 |
+| ☑ | `personaje_008.gif` | GIF o video corto en bucle, con fondo transparente | Brinca de felicidad abrazando un boleto, la boca abierta de emoción, los pies en el aire. Humor: no lo puede creer. (hecho por mí con ElevenLabs a partir de tu diseño (`personaje_008.webm`, fondo transparente)) | 8 |
+| ☑ | `personaje_009_1.png + _2.png` | dos poses en PNG sin fondo (la escena pasa de una a otra) | Primero mira de reojo, pensando. Luego junta las manos junto a la mejilla y mira hacia arriba a la izquierda, soñando despierto. Humor: ya se ve viviendo ahí. (hecho por mí con ElevenLabs a partir de tu diseño) | 9 |
+| ☑ | `personaje_017.png` | imagen fija (PNG sin fondo) | Sentado encima de una montaña de billetes, con una sonrisa forzada y nerviosa, una gota de sudor. Humor: debería estar feliz y no sabe por qué no lo está. (hecho por mí con ElevenLabs a partir de tu diseño) | 17 |
+| ☑ | `personaje_020.gif` | GIF o video corto en bucle, con fondo transparente | Abraza una caja fuerte con fuerza y mira hacia atrás por encima del hombro, desconfiado, con los ojos muy abiertos. Humor: paranoia exagerada. (hecho por mí con ElevenLabs a partir de tu diseño (`personaje_020.webm`, fondo transparente)) | 20 |
+| ☑ | `personaje_045.png` | imagen fija (PNG sin fondo) | De pie, sostiene un dado frente a su cara y lo mira con duda, una ceja levantada. Humor: la tentación. (hecho por mí con ElevenLabs a partir de tu diseño) | 45 |
+| ☑ | `personaje_047.png` | imagen fija (PNG sin fondo) | Se asoma con miedo por una puerta entreabierta, solo se ve medio cuerpo, los ojos muy abiertos. Humor: «¿y ahora quién es?». (hecho por mí con ElevenLabs a partir de tu diseño) | 47 |
+| ☑ | `personaje_054.png` | imagen fija (PNG sin fondo) | Con lentes oscuros y los brazos cruzados, muy seguro de sí mismo, sonrisa de lado. Humor: se siente intocable. (hecho por mí con ElevenLabs a partir de tu diseño) | 54 |
+| ☑ | `personaje_067.gif` | GIF o video corto en bucle, con fondo transparente | Se cierra la boca con un cierre de chamarra, de un jalón, y guiña un ojo. Humor: secreto de estado. (hecho por mí con ElevenLabs a partir de tu diseño (`personaje_067.webm`, fondo transparente)) | 67 |
+| ☑ | `personaje_085.png` | imagen fija (PNG sin fondo) | Sentado, comiendo un taco con los ojos cerrados de felicidad, relajado, con otro taco esperando en la mano. Humor: la paz total. (hecho por mí con ElevenLabs a partir de tu diseño) | 85 |
+| ☑ | `personaje_095.png` | imagen fija (PNG sin fondo) | De pie, tranquilo, sostiene el instructivo doblado contra el pecho y mira a la cámara con una sonrisa serena. Humor: confianza, sin presumir. (hecho por mí con ElevenLabs a partir de tu diseño) | 95 |
+| ☑ | `personaje_097.gif` | GIF o video corto en bucle, con fondo transparente | Con un dedo en la barbilla, pensando, y mira de reojo a la cámara con complicidad. Humor: «¿a quién le diría?». (hecho por mí con ElevenLabs a partir de tu diseño (`personaje_097.webm`, fondo transparente)) | 97 |
 
 ## 2. Recortes PNG sin fondo → `RECORTES/` (42)
 
@@ -62,7 +64,7 @@ Personas y objetos recortados. Son la base del estilo: se pegan con cinta, caen 
 | ☑ | `recorte_036_a.png` | Casa grande y elegante (mansión), de frente | 36, 57 | lo descargué yo: [Large Suburban Home with Landscaped Yard](https://app.envato.com/photos/8dffd901-fa46-47b7-914b-593716df8206) |
 | ☑ | `recorte_036_b.png` | Coche clásico de colección, sin logos visibles | 36, 57 | lo descargué yo: [Stylish Light Blue Car With Luggage Rack](https://app.envato.com/photos/69567448-31f4-43a6-bd04-924ae0ad59c0) |
 | ☑ | `recorte_043_a.png` | Cajas de cartón abiertas llenas de papeles o boletos | 43 | lo descargué yo: [Large Stack of Tied Documents Next to Open Cardboard Box](https://app.envato.com/photos/c0afdab5-6a17-43b6-97c6-e3d60e6c22ac) |
-| ☐ | `recorte_043_b.png` | Impresora vieja de matriz de puntos, de los años 80 o 90 | 43 | buscar: `dot matrix printer vintage` |
+| ☑ | `recorte_043_b.png` | Impresora vieja de matriz de puntos, de los años 80 o 90 | 43 | me lo mandaste por Drive |
 | ☑ | `recorte_047_a.png` | Dos manos con traje dándose un apretón (cerrar un trato) | 47, 77 | lo descargué yo: [Two Men in Suits Shake Hands](https://app.envato.com/photos/062ee0f3-eb4d-48b7-85fa-f8bfb9b05150) |
 | ☑ | `recorte_047_b.png` | Piñata mexicana de colores | 47 | lo descargué yo: [Vibrant Colorful Star Shaped Pinata Isolated on White Background](https://app.envato.com/photos/20c3b40b-37f7-4719-aa31-5569d8d3da75) |
 | ☑ | `recorte_048.png` | Abogado de traje con portafolio, de cuerpo entero | 48, 54, 76, 88 | lo descargué yo: [Professional Man with Briefcase Wearing Business Attire](https://app.envato.com/photos/337f8af2-04bb-488f-bf32-acbab7d92bc3) |
@@ -92,9 +94,9 @@ Van de fondo o como recorte, para el humor visual.
 
 | ✓ | Archivo | Qué es | Escena(s) | En Envato |
 |---|---|---|---|---|
-| ☐ | `pintura_039.jpg` | Salón de palacio lujoso, pintura antigua de dominio público (por ejemplo, interiores de Versalles o un salón barroco) | 39 | buscar: `palace interior painting baroque` |
-| ☐ | `pintura_046.jpg` | «El abogado del pueblo» de Pieter Brueghel el Joven (hacia 1620): un abogado en su despacho lleno de papeles, con campesinos haciendo fila | 46, 78 | buscar: `Pieter Brueghel village lawyer` |
-| ☐ | `pintura_056.jpg` | «El hijo pródigo» de Jan Sanders van Hemessen (1536): el hijo de fiesta en una taberna, gastándose la herencia | 56 | buscar: `Jan van Hemessen prodigal son painting` |
+| ☑ | `pintura_039.jpg` | Salón de palacio lujoso, pintura antigua de dominio público (por ejemplo, interiores de Versalles o un salón barroco) | 39 | me lo mandaste por Drive |
+| ☑ | `pintura_046.jpg` | «El abogado del pueblo» de Pieter Brueghel el Joven (hacia 1620): un abogado en su despacho lleno de papeles, con campesinos haciendo fila | 46, 78 | me lo mandaste por Drive |
+| ☑ | `pintura_056.jpg` | «El hijo pródigo» de Jan Sanders van Hemessen (1536): el hijo de fiesta en una taberna, gastándose la herencia | 56 | me lo mandaste por Drive |
 
 ## 4. Fotos → `FOTOS/` (5)
 
@@ -102,10 +104,10 @@ Van como recorte de papel o fotocopia, pegadas con cinta.
 
 | ✓ | Archivo | Qué es | Escena(s) | En Envato |
 |---|---|---|---|---|
-| ☐ | `foto_013.jpg` | Terreno baldío visto desde arriba, con tierra y algo de hierba, sin casas | 13 | buscar: `aerial empty land plot` |
-| ☐ | `foto_019.jpg` | Oficina de una empresa de computadoras de los años 90, con gente joven trabajando en monitores viejos | 19 | buscar: `1990s office computers people` |
+| ☑ | `foto_013.jpg` | Terreno baldío visto desde arriba, con tierra y algo de hierba, sin casas | 13 | me lo mandaste por Drive |
+| ☑ | `foto_019.jpg` | Oficina de una empresa de computadoras de los años 90, con gente joven trabajando en monitores viejos | 19 | me lo mandaste por Drive |
 | ☑ | `foto_025.jpg` | Casas de colores junto al agua en un pueblo de Suecia, día soleado | 25 | lo descargué yo: [Small Village On Lake Malaren Near Stockholm In Sweden](https://app.envato.com/photos/e13ed422-8ede-456d-b760-acbaff882b0a) |
-| ☐ | `foto_071.jpg` | Escuela rural pequeña en un pueblo de montaña de México, sin letreros legibles | 71 | buscar: `rural school mexico village` |
+| ☑ | `foto_071.jpg` | Escuela rural pequeña en un pueblo de montaña de México, sin letreros legibles | 71 | me lo mandaste por Drive |
 | ☑ | `foto_086.jpg` | Puerto con barcos en el Mediterráneo, con edificios en la montaña (tipo Mónaco) | 86 | lo descargué yo: [Monaco from above](https://app.envato.com/photos/f2222a56-0b01-49d3-8690-bccb69327417) |
 
 ## 5. Videos → `VIDEOS/` (5)
