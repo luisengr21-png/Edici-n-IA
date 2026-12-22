@@ -45,5 +45,6 @@ def estimada(out):
 if __name__ == '__main__':
     aprox = not os.path.exists(REAL)
     tr = estimada(os.path.join(os.environ.get('TMPDIR', '/tmp'), 'riqueza8_estimada.json')) if aprox else REAL
-    generar(ENT, os.path.join(HERE, 'editorial_rows.py'), tr, '¿Y si te haces rico de golpe?', aprox=aprox,
+    bajados = json.load(open(os.path.join(HERE, 'descargados_envato.json')))
+    generar(ENT, os.path.join(HERE, 'editorial_rows.py'), tr, '¿Y si te haces rico de golpe?', aprox=aprox, descargados=bajados,
             nota_recursos='La mayoría de las cosas son **recortes en PNG sin fondo**; los videos son pocos y con intención. **Ojo con las marcas:** nada de logos de casinos, loterías, bancos o autos (si una foto trae un letrero legible, mejor busca otra).')

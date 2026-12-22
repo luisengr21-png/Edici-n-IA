@@ -7,6 +7,7 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 > - el guion se escribe para el oído, con gancho específico y sin frases de relleno (sección «Escritura del guion»);
 > - la edición es editorial, estilo Vox: recortes, texturas, tipografía y metáforas visuales, con una paleta fija (sección «Estilo de edición»);
 > - el personaje principal lo hace el creador; yo le digo qué pose, gesto y formato necesito;
+> - los recursos de Envato (fotos, clips, recortes, texturas y letras) los busco y los descargo yo con el conector;
 > - la música y los efectos de Epidemic Sound siguen la estructura del video, con niveles de referencia (sección 2);
 > - no se generan imágenes con ElevenLabs.
 >
@@ -26,18 +27,21 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 - Cada video tiene su carpeta en `entregas/`, con el número del video al inicio para que queden en orden: `01-pobreza-de-lujo`, `02-el-personaje-del-miedo`, `03-no-es-pereza-es-burnout`, `04-la-riqueza-de-otros`…
 - **Cada video nuevo toma el siguiente número, con dos dígitos** (`05-…`, `06-…`, `10-…`), para que el orden no se rompa después del 9. Donde estas reglas dicen `entregas/<video>/`, `<video>` es ese nombre con número.
 
-## 1. Recursos: las imágenes las pone el creador
-- **Las fotos, clips, recortes, pinturas, ilustraciones y texturas se los pido al creador.** No los genero con IA ni los saco de otro lado.
+## 1. Recursos: los bajo yo de Envato; el resto lo pone el creador
+- **Las fotos, clips, recortes, texturas y letras salen de Envato y los descargo yo** (ver «Envato»). **El personaje, las pinturas y lo que no esté en Envato se los pido al creador.** Nunca los genero con IA ni los saco de otro lado.
 - **Entregable de la Fase 1: `entregas/<video>/06_recursos.md`.** Es la lista completa de lo que necesito, escena por escena. Para cada recurso indica:
   - escena y tiempo aproximado;
   - qué es, con descripción concreta (ej.: «foto de un perro dormido en un sillón, sin personas», «video de una persona enojada de espaldas golpeando un escritorio»);
   - tipo: `recorte` (PNG sin fondo), `video`, `foto`, `pintura`, `textura` o `personaje`;
   - **nombre exacto del archivo**: `recorte_NNN.png`, `escena_NNN.mp4`, `foto_NNN.jpg`, `personaje_NNN.png`, etc.;
   - la carpeta donde va.
-- **Envato (desde el 8.º video):** yo busco cada recurso en Envato con el conector y pongo en `06_recursos.md` el **enlace directo** al que mejor encaja, para que el creador solo lo abra y lo descargue.
-  - El conector solo busca: no puede descargar. Descargar necesita la cuenta del creador, que es la que registra la licencia.
-  - Si no hay nada bueno en Envato, dejo la descripción y las palabras clave en inglés.
-- **El creador sube todo a una carpeta de Google Drive.** Yo lo descargo a `recursos/` y lo integro en la Fase 2.
+- **Envato (desde el 8.º video, actualizado en diciembre 2026):** yo busco **y descargo** cada recurso con el conector de Envato (`download_stock_item`), sin que el creador tenga que hacer nada.
+  - La licencia queda a la cuenta del creador, con el **nombre del video como proyecto** (por ejemplo, «¿Y si te haces rico de golpe?»).
+  - **Cada descarga gasta una del creador:** bajo cada recurso una sola vez y reuso el archivo. Antes de descargar, reviso que sea el que encaja (si hace falta, lo veo con `view_items`).
+  - Los archivos van a `recursos/<carpeta del video>/` (`RECORTES/`, `FOTOS/`, `VIDEOS/`, `FUENTES/`, `TEXTURAS/`), con el nombre de la lista y `_original` (ej.: `recorte_007_original.jpg`). Los ZIP los descomprimo en su propia carpeta.
+  - En `06_recursos.md` y `08_fuentes_y_texturas.md` lo descargado va marcado con ☑ y con el enlace a lo que bajé. Lo que falta va con ☐.
+  - Si no hay nada bueno en Envato, dejo la descripción y las palabras clave en inglés para que lo consiga el creador.
+- **Lo demás (el personaje, las pinturas y lo que no hay en Envato) el creador lo sube a una carpeta de Google Drive.** Yo lo descargo a `recursos/` y lo integro en la Fase 2.
 - **Si falta algún recurso,** no lo invento ni lo genero con IA. La escena queda con una solución sobria (texto sobre fondo con textura o el recurso de la escena anterior) y lo aviso en `PENDIENTES.md`, para que me lo mande y vuelva a renderizar solo esa escena.
 - **Los recursos con licencia no se suben al repositorio** (están en `.gitignore`).
 
@@ -218,7 +222,7 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 - **Nunca la misma textura en dos escenas seguidas.**
 - **Una capa sutil de grano o polvo encima de todo el video.**
 - Sobre las texturas muy cargadas va una capa oscura o clara para que el texto se lea.
-- El creador manda un paquete de texturas por video, de Envato (`08_fuentes_y_texturas.md`, con enlaces directos que busco yo).
+- Las texturas son paquetes de Envato que busco y descargo yo para cada video (lista en `08_fuentes_y_texturas.md`).
 - **Prohibidos:** los degradados morados, los fondos lisos sin textura y los degradados genéricos de «presentación».
 
 ### Tipografía

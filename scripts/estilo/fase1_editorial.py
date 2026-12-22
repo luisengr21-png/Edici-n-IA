@@ -71,7 +71,9 @@ def leer_guion(ent):
     return clean, words
 
 
-def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False):
+def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False, descargados=None):
+    """descargados: {archivo: [título, enlace]} con lo que ya bajé yo de Envato con el conector (se marca ☑ en 06_recursos.md)."""
+    descargados = descargados or {}
     clean, words = leer_guion(ent)
     w2c = []
     for ci, c in enumerate(clean):
@@ -237,15 +239,19 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False):
         if not por[kind]: return []
         out = [f"\n## {titulo_sec} ({len(por[kind])})\n", intro, '', '| ✓ | Archivo | Qué es | Escena(s) | En Envato |', '|---|---|---|---|---|']
         for x in por[kind]:
-            c = CAT[x]; out.append(f"| ☐ | `{x}` | {c['desc']} | {esc(c)} | {enlace(c['kw'])} |")
+            c = CAT[x]
+            if x in descargados:
+                t_, u = descargados[x]; out.append(f"| ☑ | `{x}` | {c['desc']} | {esc(c)} | lo descargué yo: [{t_}]({u}) |")
+            else:
+                out.append(f"| ☐ | `{x}` | {c['desc']} | {esc(c)} | {enlace(c['kw'])} |")
         return out
     Mx = [f'# {titulo} — Recursos que necesito (estilo editorial)\n']
     if nota_recursos: Mx.append(nota_recursos + '\n')
-    Mx.append('**Cómo pasármelos:**')
-    Mx.append('1. Crea una carpeta en Google Drive con estas subcarpetas: `PERSONAJE`, `RECORTES`, `PINTURAS`, `FOTOS`, `VIDEOS`, `FUENTES` y `TEXTURAS`.')
+    Mx.append(f'**Envato:** lo que está en Envato lo busco y lo descargo yo con el conector, con la licencia a tu cuenta para el proyecto «{titulo}». Lo que ya bajé está marcado con ☑ y con el enlace a lo que descargué. Tú no tienes que hacer nada con eso.\n')
+    Mx.append('**Lo que me tienes que mandar tú** es solo lo marcado con ☐: el personaje y lo que no hay en Envato. Donde dice «buscar», te dejo las palabras para encontrarlo.')
+    Mx.append('1. Crea una carpeta en Google Drive con las subcarpetas que hagan falta (`PERSONAJE`, `PINTURAS`, `FOTOS`…).')
     Mx.append('2. Guarda cada archivo con el **nombre exacto** de la lista.')
     Mx.append('3. Compártela como «Cualquier persona con el enlace» y pásame el enlace.\n')
-    Mx.append('**Envato:** ya busqué cada cosa y te dejo el **enlace directo** a la que mejor encaja. Solo ábrelo y descárgalo con tu cuenta (el conector me deja buscar, pero no descargar: la descarga tiene que ser con tu cuenta para que quede registrada tu licencia). Si un enlace no te convence, cualquier opción parecida sirve. Donde dice «buscar», no encontré algo bueno y te dejo las palabras para buscarlo.\n')
     Mx.append('**Reglas para todo:**')
     Mx.append('- **Recortes:** PNG **sin fondo**, de buena calidad (1000 px o más del lado largo). Si solo lo encuentras con fondo, mándalo así y yo se lo quito. El contorno blanco se lo pongo yo.')
     Mx.append('- **Pinturas:** antiguas y de **dominio público** (de autores que murieron hace más de 70 años). Horizontales, 1920 px o más.')
