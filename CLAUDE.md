@@ -291,7 +291,7 @@ Se revisa **escena por escena, viendo los cuadros**, antes de entregar cualquier
 - **Elementos simples:** nada de íconos de línea, siluetas, recuadros grises, credenciales o periódicos de mentira con rayas. Se usan fotos, recortes reales o un gráfico elaborado (con escala, detalle y color).
 - **Escenas pobres:** un signo de interrogación y una palabra no son una escena. Si faltan elementos, se agregan los que cuenten algo.
 - **Encimados:** ningún texto, sello o nota tapa una foto, un recorte, otro texto o la línea de una gráfica. El círculo a mano rodea el dato completo, sin pisarlo.
-- **Letras cortadas:** ningún texto pierde la orilla de la última letra (pasaba con la letra manuscrita y con los años).
+- **Letras cortadas:** ningún texto pierde la orilla de la última letra (pasaba con la letra manuscrita y con los años). La franja amarilla de los títulos cubre las letras completas, de arriba a abajo.
 - **Sellos apagados:** tinta sólida, sobre una placa y grandes. Se leen a la primera.
 - **Colores:** la cifra importante lleva un color que resalte, no blanco sobre un fondo cargado. Nada de fondos con manchas detrás de una frase.
 - **Los datos van donde les toca:** el saldo va dentro del estado de cuenta, el año aparece cuando se dice y la persona, cuando se le nombra (no tres segundos después).

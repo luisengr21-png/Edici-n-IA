@@ -78,7 +78,7 @@ SH = {
      ('stefan', TX('papel_negro_arrugado', 1), [
          photo(REAL('mandel_periodico'), 0.05, 540, 380, 900, 640, rot=2, out='@si', exit='fade'),
          cut(R('083'), '@cuenta', 540, 900, h=440, out='@si', exit='fade'),
-         dict(k='combos', at='@si+0.2', area=[70, 90, 1010, 1100], cols=2, rows=9, dur=2.0, win=dict(i=9, at='@ganas'))]),
+         dict(k='combos', at='@si+0.2', area=[130, 90, 970, 1100], cols=2, rows=9, dur=2.0, win=dict(i=9, at='@ganas'))]),
      ('en', TX('carton', 0), [
          path(0.05, P.contorno(P.VA_R, P.proyecta(P.VA_R, (90, 90, 990, 470))), color='#111111', w=5, dur=0.9, fill='#3a5f8a', fillOp=0.95),
          cut(R('n_socios'), '@juntó', 540, 690, w=880, enter='slide-l'),
@@ -179,18 +179,18 @@ MINIS = {
  'Short1': mini(TX('tinta', 3), [
      photo(REAL('adams'), 0, 540, 420, 980, 680, rot=-2, enter='none'),
      cut(BOLETO, 0, 330, 930, h=330, rot=-9, enter='none'), cut(BOLETO, 0, 750, 960, h=330, rot=8, enter='none'),
-     imp('¿Y LA', 0, 70, 1290, 200, color='white'), imp('TERCERA?', 0, 70, 1510, 230, hl='yellow')]),
+     imp('¿Y LA', 0, 70, 1290, 190, color='white'), imp('TERCERA?', 0, 70, 1555, 230, hl='yellow')]),
  # título: «Este hombre se ganó la lotería 14 veces… con matemáticas»
  'Short2': mini(TX('pizarron_verde', 2), [
      photo(REAL('mandel'), 0, 540, 430, 980, 700, rot=-2, enter='none'),
      *[cut(BOLETO, 0, 640 + (i % 2) * 230, 860 + (i // 2) * 130, h=150, rot=(i % 3 - 1) * 8, enter='none') for i in range(6)],
      cut(R('083'), 0, 300, 960, h=460, rot=-6, enter='none'),
-     imp('CERO', 0, 70, 1330, 230, color='white'), imp('SUERTE', 0, 70, 1570, 250, hl='orange', hlInk='#111111')]),
+     imp('CERO', 0, 70, 1335, 210, color='white'), imp('SUERTE', 0, 70, 1615, 250, hl='orange', hlInk='#111111')]),
  # título: «Fue a cobrar la lotería disfrazado… y tenía razón»
  'Short3': mini(TX('fotocopia', 0), [
      photo(REAL('campbell_mesa'), 0, 540, 600, 1000, 1040, rot=-2, pos='38% 50%', enter='none'),
      circ(0, 560, 545, 190, 230, w=18, dur=0.01),
-     imp('NADIE', 0, 70, 1290, 220, color='white'), imp('DEBE SABER', 0, 70, 1520, 200, hl='yellow')]),
+     imp('NADIE', 0, 70, 1285, 210, color='white'), imp('DEBE SABER', 0, 70, 1545, 200, hl='yellow')]),
 }
 
 
