@@ -190,7 +190,7 @@ const Impact: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, 
   return (
     <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(${tx}, -50%) rotate(${e.rot ?? 0}deg) scale(${sc})`, transformOrigin: align, opacity: op * outO,
       clipPath: clipR ? `inset(-20% ${clipR}% -20% -5%)` : undefined}}>
-      {e.hl && <div style={{position: 'absolute', left: -size * 0.14, right: -size * 0.14, top: '8%', bottom: '4%', background: (P as any)[e.hl] ?? e.hl, transformOrigin: 'left', transform: `scaleX(${hlP}) skewX(-4deg)`}} />}
+      {e.hl && <div style={{position: 'absolute', left: -size * 0.14, right: -size * 0.14, top: '-13%', bottom: '-7%', background: (P as any)[e.hl] ?? e.hl, transformOrigin: 'left', transform: `scaleX(${hlP}) skewX(-4deg)`}} />}
       <div style={{position: 'relative', fontFamily: F.anton, fontSize: size, lineHeight: e.lh ?? 1.02, color, whiteSpace: e.maxW ? 'normal' : 'pre', width: e.maxW, textAlign: align as any, letterSpacing: 0.5,
         textShadow: e.hl || light ? undefined : '4px 5px 0 rgba(0,0,0,0.55)'}}>
         {e.acc ? text.split(' ').map((w, i) => <span key={i} style={{color: e.acc.includes(w) ? col(e.accColor ?? 'yellow', light) : undefined}}>{w}{' '}</span>) : text}

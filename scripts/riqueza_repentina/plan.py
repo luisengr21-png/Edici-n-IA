@@ -157,7 +157,7 @@ S = {
      ficha(0.05, 640, 330, 900, 380, 'FICHA · LOTERÍA', [('Pensilvania · 1988', '@pensilvania', 'hand', 124)]),
      cut(R('n_bolas'), '@hombre', 1490, 640, w=780, enter='drop', out='@lotería', exit='fade'),
      cut(BOLETO, '@lotería+0.1', 1480, 540, h=400, rot=8, enter='drop'),
-     imp('$16 MILLONES', '@dieciséis', 170, 800, 180, hl=Y)]),
+     imp('$16 MILLONES', '@dieciséis', 170, 880, 180, hl=Y)]),
  2: dict(els=[
      paper(0.05, 960, 540, 1000, 900, [L('ESTADO DE CUENTA', 0.05, 70, 50, 66), BAR(0.1, 70, 150, 860, 6, color='#e65b25'),
             L('Fecha', 0.15, 70, 180, 34, color='#777777'), L('Concepto', 0.15, 290, 180, 34, color='#777777'), L('Cargo', 0.15, 800, 180, 34, color='#777777'),
