@@ -441,7 +441,7 @@ S = {
      photo(REAL('jack'), 0.05, 410, 540, 580, 830, rot=-2),
      imp('Jack Whittaker', 0.3, 780, 200, 120),
      imp('+300 millones de dólares', '@trescientos', 780, 480, 130, maxW=740, lh=1.1, color=Y),
-     cut(R('n_arbol'), '@navidad', 1700, 590, h=900, enter='slide-b'),
+     cut(R('n_arbol'), '@navidad', 1660, 590, h=850, enter='slide-b'),
      imp('2002', '@2002', 780, 820, 220)]),
  61: dict(els=[
      photo(V('061'), 0.05, 1220, 470, 1160, 660, rot=-1, off=1),
@@ -454,7 +454,7 @@ S = {
  63: dict(els=[
      photo(REAL('jack'), 0.05, 960, 500, 560, 780, rot=1),
      cut(R('n_sicario'), '@robos', 330, 660, h=840, enter='slide-l'),
-     cut(R('051'), '@demandas', 1640, 320, w=700, enter='slide-r', flip=True),
+     cut(R('051'), '@demandas', 1570, 320, w=610, enter='slide-r', flip=True),
      photo(FO('foto_n_patrulla'), '@tragedias', 1560, 800, 620, 400, rot=4, enter='drop')]),
  64: dict(cam=[0.04, 0.3, 0.5], els=[
      cut(BOLETO, 0.1, 1360, 540, h=420, rot=3, half='l', splitAt='@roto', enter='none'),
