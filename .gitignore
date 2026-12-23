@@ -100,6 +100,7 @@ public/rico8/
 audio/08-si-te-haces-rico-de-golpe/tomas/
 audio/08-si-te-haces-rico-de-golpe/*.wav
 out/rico8-*
+out/tramos/
 out/si-te-haces-rico-de-golpe_*
 scripts/riqueza_repentina/__pycache__/
 recursos/musica/rico8/
