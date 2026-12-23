@@ -574,7 +574,7 @@ S = {
      cut(R('n_uno'), 0.05, 480, 540, h=960, enter='slide-b'),
      note('el verdadero paso', '@verdadero', 880, 270, 110),
      imp('TENER EL MILLÓN', '@tener', 880, 500, 145),
-     cut(BOLETO, '@no#2', 1330, 810, h=300, rot=-5, enter='drop'),
+     cut(BOLETO, '@no#2', 1330, 810, h=300, rot=-5, enter='slide-b'),
      xm('@lotería', 1330, 810, 330, w=24)]),
  90: dict(els=[
      photo(REAL('jobs'), 0.05, 1430, 540, 660, 920, rot=2),
