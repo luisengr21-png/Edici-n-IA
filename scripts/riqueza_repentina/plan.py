@@ -364,9 +364,9 @@ S = {
      imp('$27 millones de dólares', '@veintisiete', 1240, 800, 128, maxW=640, lh=1.1, color=Y)]),
  44: dict(els=[
      photo(REAL('mandel'), 0.05, 470, 400, 740, 540, rot=-2),
-     *[cut(BOLETO, f'@catorce+{i * 0.12:.2f}', 1000 + i * 54, 180 + i * 42, h=170, rot=(i % 3 - 1) * 9, sobre=True) for i in range(14)],
+     *[cut(BOLETO, f'@catorce+{i * 0.12:.2f}', 1000 + i * 54, 150 + i * 34, h=170, rot=(i % 3 - 1) * 9) for i in range(14)],
      imp('14 veces', '@catorce', 130, 850, 170),
-     stamp('REGLAS NUEVAS', '@reglas', 1300, 900, size=130, rot=-5, sobre=True)]),
+     stamp('REGLAS NUEVAS', '@reglas', 1240, 900, size=130, rot=-5)]),
  45: dict(els=[pers('045', 0.05, 960, 560, 960)]),
  # ── 3 · Trampa 2: la fila ──
  46: dict(els=[imp('TRAMPA 2: LA FILA', 0.5, 1800, 170, 130, align='right', hl=Y, enter='wipe')]),
