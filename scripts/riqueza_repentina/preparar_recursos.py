@@ -96,8 +96,28 @@ def personaje():
         b = os.path.basename(f)
         if '_original' in b or b.endswith('_base_original.png'): continue
         shutil.copy(f, os.path.join(OUT, 'personaje', b))
+    salto()
     shutil.copy(f'{SRC}/FUENTES/fuente_hespera/Hespera.otf', os.path.join(OUT, 'fonts', 'hespera.otf'))
     print('personaje y letra listos')
+
+
+def salto():
+    """personaje_008: en la animación original las piernas salen cortadas al bajar. Se usan solo los cuadros con el
+    cuerpo completo (de ida y vuelta) y el brinco se hace aquí, dentro de un lienzo más alto donde siempre cabe entero."""
+    f = f'{SRC}/PERSONAJE/personaje_008.webm'; W, H, FPS = 1284, 716, 24
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-c:v', 'libvpx-vp9', '-i', f, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-'], capture_output=True, check=True).stdout
+    q = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 4)
+    n = 0
+    while n < len(q) and q[n][-6:, :, 3].max() < 20: n += 1  # hasta el primer cuadro que toca la orilla de abajo
+    q = q[:n]; xs = np.nonzero(q[:, :, :, 3].max(axis=(0, 1)) > 20)[0]; x0, x1 = max(0, xs.min() - 20), min(W, xs.max() + 20); x1 -= (x1 - x0) % 2
+    ida = list(range(n)) + list(range(n - 2, 0, -1)); alto, per, total = 150, 0.75, 6.0  # brinco de 150 px cada 0.75 s
+    HH = H + alto; out = []
+    for i in range(int(total * FPS)):
+        fase = (i / FPS % per) / per; y = int(alto * (1 - 4 * fase * (1 - fase)))  # parábola: arriba a la mitad
+        c = np.zeros((HH, x1 - x0, 4), np.uint8); c[y:y + H] = q[ida[i % len(ida)]][:, x0:x1]; out.append(c)
+    p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{x1 - x0}x{HH}', '-r', str(FPS), '-i', '-', '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p',
+                          '-crf', '18', '-b:v', '0', '-auto-alt-ref', '0', os.path.join(OUT, 'personaje', 'personaje_008.webm')], stdin=subprocess.PIPE)
+    p.communicate(np.stack(out).tobytes()); print('salto', n, 'cuadros completos ·', x1 - x0, 'x', HH)
 
 
 def recortes(modelo):

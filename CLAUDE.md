@@ -244,7 +244,7 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 
 ### Composición
 - **Composición equilibrada.** Con tres o más elementos, asimétrica y con regla de tercios. **Con uno o dos elementos, van al centro y grandes** (actualizado por el creador, diciembre 2026): nada arrinconado ni medio cuadro vacío «porque sí».
-- Nada en el borde: manos, sellos y textos quedan hacia adentro, y el personaje sale completo aunque brinque.
+- Nada en el borde: manos, sellos y textos quedan hacia adentro, y el personaje sale completo aunque brinque. Sus animaciones se revisan cuadro por cuadro: si las piernas o la cabeza salen cortadas en el archivo, centrarlo no lo arregla.
 - En el guion técnico, cada escena dice dónde va el elemento principal (tercio izquierdo, tercio derecho, abajo…).
 
 ### Recortes, fotos y clips
@@ -299,7 +299,7 @@ Se revisa **escena por escena, viendo los cuadros**, antes de entregar cualquier
 - **El instructivo** es una hoja blanca con el título «Instructivo».
 
 ### Revisión automática
-- **`python3 scripts/estilo/revisar_escenas.py <plan.json>`** (desde el 8.º video) mide cada escena ya armada y se detiene si hay fondo solo más de 1 s, un texto pegado a la orilla o cortado, un texto encimado o el personaje fuera de la pantalla. También avisa si un tercio de la pantalla queda vacío. Se corre antes de generar el video, **y además se ven cuadros de todas las escenas**: el programa no juzga si la imagen explica bien la idea.
+- **`python3 scripts/estilo/revisar_escenas.py <plan.json>`** (desde el 8.º video) mide cada escena ya armada y se detiene si hay fondo solo más de 1 s, un texto pegado a la orilla o cortado, un texto encimado o el personaje fuera de la pantalla. También avisa si un tercio de la pantalla queda vacío o si pasan más de 5 segundos sin que cambie nada. Se corre antes de generar el video, **y además se ven cuadros de todas las escenas**: el programa no juzga si la imagen explica bien la idea.
 
 `scripts/estilo/fase1_editorial.py` genera el guion técnico y la lista de recursos, y se detiene si:
 - dos escenas seguidas tienen la misma textura;

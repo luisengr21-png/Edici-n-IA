@@ -13,6 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 PUB = os.path.join(ROOT, 'public')
 Q = 4; W, H = 1920 // Q, 1080 // Q
 VACIO = 1.0; MARGEN = 30  # segundos de fondo solo que se permiten; px libres a la orilla para textos
+QUIETO = 5.0  # segundos sin que cambie nada (aviso)
 
 
 def _woff(p):
@@ -135,6 +136,16 @@ def revisar(plan):
             if e['k'] == 'pers':
                 f = 1 - (m & dentro).sum() / m.sum()
                 if f > 0.004: err.append(f"{n}: el personaje se sale de la pantalla ({f * 100:.1f} %)")
+        # 6. escena quieta: nada entra, sale ni cambia en más de QUIETO s (lo que ya se mueve solo no cuenta)
+        solo = s['bg'].get('video') or any(e['k'] in ('counter', 'combos', 'dots', 'serif', 'crash') or str(e.get('src', '')).endswith(('.mp4', '.webm')) for e in s['els'])
+        if not solo:
+            ts = {a, min(b, plan['audioEnd'])}
+            for e in s['els']:
+                ts |= {e[k] for k in ('at', 'out', 'moveAt', 'grow', 'rotAt', 'splitAt') if isinstance(e.get(k), (int, float)) and e[k] > a}
+                for g in ('lines', 'marks', 'msgs', 'bars', 'series'): ts |= {x['at'] for x in e.get(g) or [] if isinstance(x, dict) and isinstance(x.get('at'), (int, float))}
+            ts = sorted(x for x in ts if a <= x <= min(b, plan['audioEnd']))
+            for x, y in zip(ts, ts[1:]):
+                if y - x > QUIETO: av.append(f'{n}: escena quieta {y - x:.1f} s (de {x - a:.1f} a {y - a:.1f} s)')
         # 5. tercios vacíos al final de la escena
         if not vivo and els:
             tot = np.zeros_like(dentro)

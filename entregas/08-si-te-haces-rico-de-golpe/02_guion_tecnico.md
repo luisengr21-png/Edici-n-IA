@@ -23,8 +23,8 @@
 ### 1 ⚡ · 0:00–0:11 · periódico
 > «Pensilvania, 1988. Un hombre entra a cobrar su premio de la lotería. Más de dieciséis millones de dólares.»
 
-- **Qué se ve, en orden:** hoja de papel «FICHA · LOTERÍA / Pensilvania · 1988» (0.1 s) · Boleto de lotería genérico (6.3 s)
-- **Archivos:** `recorte_001.png`
+- **Qué se ve, en orden:** hoja de papel «FICHA · LOTERÍA / Pensilvania · 1988» (0.1 s) · Bolas doradas de lotería (4.6 s) · Boleto de lotería genérico (6.4 s)
+- **Archivos:** `recorte_n_bolas.png`, `recorte_001.png`
 - **Texto en pantalla:** «$16 MILLONES» (condensada)
 - **Fondo:** Periódico viejo con una capa oscura encima · base gris
 
@@ -165,8 +165,8 @@
 ### 19 · 2:03–2:13 · fotocopia
 > «Lo describieron dos psicólogos de California a finales de los noventa, cuando un montón de jóvenes de las empresas de computadoras se …»
 
-- **Qué se ve, en orden:** Oficina de una empresa de computadoras de los años 90 (0.1 s) · mapa o camino (1.7 s)
-- **Archivos:** `foto_019.jpg`
+- **Qué se ve, en orden:** Oficina de una empresa de computadoras de los años 90 (0.1 s) · mapa o camino (1.7 s) · Seis socios de pie (7.2 s) · Billetes de cien dólares cayendo (7.5 s)
+- **Archivos:** `foto_019.jpg`, `recorte_n_socios.png`, `recorte_n_billetes.png`
 - **Texto en pantalla:** «California, finales de los 90» (manuscrita)
 - **Fondo:** Fotocopia gastada: negro con grano y manchas grises · base negro y gris
 
@@ -211,9 +211,9 @@
 ### 25 · 2:52–3:01 · papel verde
 > «La buena noticia viene de Suecia. Ahí siguieron a los ganadores durante más de diez años, y los de premios grandes sí vivían más contentos.»
 
-- **Qué se ve, en orden:** Casas de colores junto al agua en un pueblo de Suecia (0.0 s)
-- **Archivos:** `foto_025.jpg`
-- **Texto en pantalla:** «más contentos» (manuscrita)
+- **Qué se ve, en orden:** Casas de colores junto al agua en un pueblo de Suecia (0.0 s) · Seis socios de pie (2.4 s) · Pareja que recibe las llaves de su casa (6.0 s)
+- **Archivos:** `foto_025.jpg`, `recorte_n_socios.png`, `foto_n_llaves.jpg`
+- **Texto en pantalla:** «+10 AÑOS» (condensada) · «más contentos» (manuscrita)
 - **Fondo:** Papel verde con textura · base verde
 
 ### 26 · 3:01–3:07 · papel negro arrugado
@@ -238,8 +238,8 @@
 ### 28 ⚡ · 3:15–3:23 · fieltro verde
 > «La primera trampa suena absurda: apostar. ¿Quién se gana la lotería y luego se va al casino a arriesgarla?»
 
-- **Qué se ve, en orden:** Fichas de casino apiladas (0.7 s) · Dos dados rojos (6.0 s)
-- **Archivos:** `recorte_028_a.png`, `recorte_028_b.png`
+- **Qué se ve, en orden:** Fichas de casino apiladas (0.7 s) · Boleto de lotería genérico (4.4 s) · Dos dados rojos (6.0 s)
+- **Archivos:** `recorte_028_a.png`, `recorte_001.png`, `recorte_028_b.png`
 - **Texto en pantalla:** «TRAMPA 1: APOSTAR» (condensada)
 - **Fondo:** Fieltro verde de mesa de juego · base verde
 - **Entrada:** hoja de papel que entra, porque abre la primera trampa, como un capítulo nuevo
@@ -469,8 +469,8 @@
 ### 56 ⚡ · 6:26–6:32 · pintura
 > «La tercera trampa es la primera que todos imaginamos: gastarlo. Y es la menos peligrosa.»
 
-- **Qué se ve, en orden:** de fondo: «El hijo pródigo» de Jan Sanders van Hemessen
-- **Archivos:** `pintura_056.jpg`
+- **Qué se ve, en orden:** de fondo: «El hijo pródigo» de Jan Sanders van Hemessen · Billetes de cien dólares cayendo (3.8 s)
+- **Archivos:** `pintura_056.jpg`, `recorte_n_billetes.png`
 - **Texto en pantalla:** «TRAMPA 3: PRESUMIR» (condensada)
 - **Fondo:** Pintura antigua de fondo (con una capa oscura) · base el color de la pintura · **color extra: los rojos y dorados de la pintura**, porque es la fiesta del que derrocha
 - **Entrada:** hoja de papel que entra, porque abre la tercera trampa
@@ -478,8 +478,8 @@
 ### 57 · 6:32–6:43 · cartón
 > «Porque, aunque suene a chiste, a esa escala gastar cuesta. Te compras una casa enorme… y sube de precio. Te compras un …»
 
-- **Qué se ve, en orden:** Casa grande y elegante (0.1 s) · Coche clásico de colección (0.1 s) · flecha (6.6 s)
-- **Archivos:** `recorte_036_a.png`, `recorte_036_b.png`
+- **Qué se ve, en orden:** Billetes de cien dólares cayendo (0.1 s) · Casa grande y elegante (5.0 s) · flecha (6.6 s) · Coche clásico de colección (7.9 s)
+- **Archivos:** `recorte_n_billetes.png`, `recorte_036_a.png`, `recorte_036_b.png`
 - **Texto en pantalla:** «vale más» (manuscrita)
 - **Fondo:** Cartón corrugado · base kraft · **color extra: kraft del cartón**, porque regresan las compras grandes de la trampa 1
 
@@ -651,16 +651,16 @@
 ### 78 · 8:54–9:02 · pintura
 > «Hay despachos que llevan décadas ayudando a nuevos millonarios a cuidar su dinero. Y lo primero que te van a decir es el paso tres.»
 
-- **Qué se ve, en orden:** de fondo: «El abogado del pueblo» de Pieter Brueghel el Joven · flecha (1.8 s)
-- **Archivos:** `pintura_046.jpg`
+- **Qué se ve, en orden:** de fondo: «El abogado del pueblo» de Pieter Brueghel el Joven · flecha (1.8 s) · Billetes de cien dólares cayendo (3.6 s)
+- **Archivos:** `pintura_046.jpg`, `recorte_n_billetes.png`
 - **Texto en pantalla:** «décadas de experiencia» (manuscrita)
 - **Fondo:** Pintura antigua de fondo (con una capa oscura) · base el color de la pintura · **color extra: los ocres de la pintura**, porque regresa el despacho del abogado del pueblo
 
 ### 79 · 9:02–9:13 · fotocopia
 > «Paso tres: separa tu dinero de tu nombre. Para eso existe el fideicomiso, que funciona como una caja fuerte legal. El dinero …»
 
-- **Qué se ve, en orden:** Caja fuerte de metal con la puerta abierta (0.2 s)
-- **Archivos:** `recorte_079.png`
+- **Qué se ve, en orden:** Billetes de cien dólares cayendo (0.2 s) · Caja fuerte de metal con la puerta abierta (5.0 s) · Billetes de cien dólares cayendo (6.5 s)
+- **Archivos:** `recorte_n_billetes.png`, `recorte_079.png`
 - **Texto en pantalla:** «PASO 3: FIDEICOMISO» (condensada) · «tu nombre» (manuscrita)
 - **Fondo:** Fotocopia gastada: negro con grano y manchas grises · base negro y gris
 
@@ -691,8 +691,8 @@
 ### 83 · 9:41–9:50 · pizarrón verde
 > «Paso cinco: págate un sueldo. La regla que usan muchos es gastar cada año entre el dos y el cinco por ciento …»
 
-- **Qué se ve, en orden:** Calculadora de escritorio vieja (0.2 s) · subrayado (7.6 s)
-- **Archivos:** `recorte_083.png`
+- **Qué se ve, en orden:** Calculadora de escritorio vieja (0.2 s) · Billetes de cien dólares cayendo (2.0 s) · subrayado (7.6 s)
+- **Archivos:** `recorte_083.png`, `recorte_n_billetes.png`
 - **Texto en pantalla:** «PÁGATE UN SUELDO» (condensada) · «del 2 al 5 % al año» (manuscrita)
 - **Fondo:** Pizarrón verde con restos de gis · base verde
 

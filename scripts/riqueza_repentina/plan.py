@@ -155,7 +155,8 @@ S = {
  # ── 0 · Gancho ──
  1: dict(cam=[0.05, 0.7, 0.55], els=[
      ficha(0.05, 640, 330, 900, 380, 'FICHA · LOTERÍA', [('Pensilvania · 1988', '@pensilvania', 'hand', 124)]),
-     cut(BOLETO, '@lotería', 1480, 540, h=400, rot=8, enter='drop'),
+     cut(R('n_bolas'), '@hombre', 1490, 640, w=780, enter='drop', out='@lotería', exit='fade'),
+     cut(BOLETO, '@lotería+0.1', 1480, 540, h=400, rot=8, enter='drop'),
      imp('$16 MILLONES', '@dieciséis', 170, 800, 180, hl=Y)]),
  2: dict(els=[
      paper(0.05, 960, 540, 1000, 900, [L('ESTADO DE CUENTA', 0.05, 70, 50, 66), BAR(0.1, 70, 150, 860, 6, color='#e65b25'),
@@ -190,7 +191,7 @@ S = {
      photo(REAL('campbell_mesa'), 0.05, 1190, 480, 1120, 720, rot=1),
      photo(REAL('campbell_cheque'), '@disfrazado', 500, 700, 760, 400, rot=-5, enter='drop')]),
  8: dict(els=[
-     pers('008', 0.05, 960, 560, 800),
+     pers('008', 0.05, 960, 545, 980, len=6),
      stamp('¡PREMIO MAYOR!', '@ganar', 360, 520, color=Y, rot=-8, size=82),
      counter('@melate', 1540, 520, size=58)]),
  9: dict(els=[
@@ -246,7 +247,9 @@ S = {
            *[BAR(0.5 + i * 0.35, 60, 150 + i * 44, 1160 - (i % 3) * 160, 16) for i in range(3)],
            L('síndrome de la riqueza repentina', '@síndrome', 60, 300, 82, maxW=1220)], paper='aged', rot=-3, rule=108)]),
  19: dict(els=[
-     photo(FO('foto_019'), 0.1, 1270, 480, 1060, 700, rot=2),
+     photo(FO('foto_019'), 0.1, 1270, 480, 1060, 700, rot=2, out='@hicieron-0.2', exit='r'),
+     cut(R('n_socios'), '@hicieron', 1270, 760, w=1000, enter='slide-r'),
+     cut(R('n_billetes'), '@millonarios', 1270, 270, h=460, rot=66, enter='drop'),
      path('@california', contorno(CA_R, CA_F), color=W, w=5, dur=1.2),
      note('California, finales de los 90', '@noventa', 100, 900, 84, maxW=560)]),
  20: dict(els=[
@@ -276,7 +279,10 @@ S = {
      imp('BANCARROTA', '@bancarrota', 110, 400, 118, color=O),
      note('solo la retrasaron', '@retrasaron', 110, 600, 92)]),
  25: dict(els=[
-     photo(FO('foto_025'), 0.05, 960, 440, 1500, 760, rot=1, torn=True),
+     photo(FO('foto_025'), 0.05, 960, 440, 1500, 760, rot=1, torn=True, out='@siguieron', exit='fade'),
+     cut(R('n_socios'), '@siguieron', 960, 690, w=1240, enter='slide-b', out='@premios', exit='fade'),
+     imp('+10 AÑOS', '@durante', 960, 200, 170, align='center', color=Y, out='@premios', exit='fade'),
+     photo(FO('foto_n_llaves'), '@premios', 960, 440, 1080, 760, rot=-2),
      note('más contentos', '@contentos', 960, 955, 130, align='center')]),
  26: dict(els=[
      pers('017', 0.05, 520, 580, 880),
@@ -289,6 +295,7 @@ S = {
  28: dict(els=[
      imp('TRAMPA 1: APOSTAR', 0.3, 1800, 170, 140, align='right', hl=Y, enter='wipe'),
      cut(R('028_a'), 0.7, 500, 660, h=700),
+     cut(BOLETO, '@gana', 1360, 690, h=420, rot=6, enter='drop', out='@casino', exit='fade'),
      cut(R('028_b'), '@casino', 1360, 720, w=760, rot=-6)]),
  29: dict(els=[
      dict(k='calendar', at=0.1, x=1220, y=470, cols=7, rows=4, cw=160, ch=160, marks=[dict(i=7 * k, at=f'@boletos+{0.2 + k * 0.4:.2f}', src=BOLETO) for k in range(4)]),
@@ -408,13 +415,15 @@ S = {
      dict(k='bars', at=0.05, x=690, base=890, bw=240, gap=130, bars=[
          dict(h=250, color='#bdbdbd', label='te pedían', at='@pleito', size=70), dict(h=690, color=O, label='abogados', at='@pagando', size=70, dur=1.8)])]),
  # ── 4 · Trampa 3: presumir ──
- 56: dict(els=[imp('TRAMPA 3: PRESUMIR', 0.5, 140, 930, 130, hl=Y, enter='wipe')]),
+ 56: dict(els=[imp('TRAMPA 3: PRESUMIR', 0.5, 140, 930, 130, hl=Y, enter='wipe'),
+     cut(R('n_billetes'), '@gastarlo', 1440, 250, h=640, rot=66, enter='drop')]),
  57: dict(els=[
-     cut(R('036_a'), 0.1, 520, 560, w=720, enter='none'),
-     cut(R('036_b'), 0.1, 1360, 780, w=600, enter='none'),
-     arrow('@sube', 900, 760, 980, 300, color=O, bend=0.1),
-     arrow('@vale', 1700, 640, 1760, 300, color=O, bend=-0.1),
-     note('vale más', '@vale', 1280, 230, 130)]),
+     cut(R('n_billetes'), 0.1, 960, 540, h=860, rot=66, enter='none', out='@compras', exit='fade'),
+     cut(R('036_a'), '@compras', 580, 680, w=960, enter='slide-l'),
+     arrow('@sube', 640, 430, 720, 150, color=O, bend=0.1),
+     cut(R('036_b'), '@coche-0.3', 1490, 720, w=720, enter='slide-r'),
+     arrow('@vale', 1640, 440, 1720, 150, color=O, bend=-0.1),
+     note('vale más', '@vale', 1180, 300, 130)]),
  58: dict(els=[
      cut(R('058'), 0.05, 520, 560, h=360, enter='pop'),
      cut(R('058'), '@atrae+0.2', 300, 380, h=200, enter='slide-l'),
@@ -510,11 +519,14 @@ S = {
      cut(R('047_a'), 0.05, 960, 680, h=800, enter='slide-b'),
      xm('@compadre', 960, 600, 560, w=28)]),
  78: dict(els=[
+     cut(R('n_billetes'), '@cuidar', 330, 640, h=680, enter='drop'),
      note('décadas de experiencia', '@décadas', 1800, 920, 84, align='right', paper='postit'),
      arrow('@décadas+0.5', 1350, 840, 980, 560)]),
  79: dict(els=[
      imp('PASO 3: FIDEICOMISO', 0.1, 1800, 160, 130, align='right', enter='wipe'),
-     cut(R('079'), 0.2, 700, 640, h=720, enter='pop'),
+     cut(R('n_billetes'), 0.2, 660, 660, h=860, rot=66, enter='pop', out='@funciona', exit='fade'),
+     cut(R('079'), '@funciona', 700, 640, h=720, enter='pop'),
+     cut(R('n_billetes'), '@legal', 560, 770, h=400, rot=66, enter='pop', sobre=True),
      note('tu nombre', '@nombre', 400, 480, 120, paper='postit', rot=-6, out='@nombre#2', exit='r', sobre=True)]),
  80: dict(els=[
      cut(R('079'), 0.05, 1330, 560, h=740, enter='none'),
@@ -533,6 +545,7 @@ S = {
  83: dict(els=[
      imp('PÁGATE UN SUELDO', 0.1, 1800, 200, 120, align='right', enter='wipe'),
      cut(R('083'), 0.2, 480, 600, h=760),
+     cut(R('n_billetes'), '@sueldo', 1380, 650, h=760, rot=66, enter='drop', grow='@gastar', growTo=0.5, out='@dos', exit='fade'),
      note('del 2 al 5 % al año', '@dos', 940, 560, 136, color=W),
      und('@ciento', 940, 650, 1760, 655)]),
  84: dict(els=[

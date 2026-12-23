@@ -160,7 +160,7 @@ Descargados por mí con el conector, con la licencia del proyecto «¿Y si te ha
 |---|---|---|---|---|
 | ☑ | `recorte_n_sicario.png` | Hombre encapuchado con un arma | [abrir](https://app.envato.com/photos/a3d588ed-f15f-4361-89e2-f6199de4b48a) | 4, 52, 53, 63 |
 | ☑ | `recorte_n_renuncia.png` | Hombre que renuncia, con sus cosas en una caja | [abrir](https://app.envato.com/photos/f75e51af-dfa9-4a1d-b290-f28c4f6760da) | 9 |
-| ☑ | `foto_n_llaves.jpg` | Pareja que recibe las llaves de su casa | [abrir](https://app.envato.com/photos/943975e8-ff3a-48d6-82e0-02e48a9395c9) | 9 |
+| ☑ | `foto_n_llaves.jpg` | Pareja que recibe las llaves de su casa | [abrir](https://app.envato.com/photos/943975e8-ff3a-48d6-82e0-02e48a9395c9) | 9, 25 |
 | ☑ | `foto_n_privado.jpg` | Sala privada de un casino | [abrir](https://app.envato.com/photos/7281f6a7-6edf-4df4-8726-470ce7619671) | 39 |
 | ☑ | `recorte_n_pesos.png` | Billetes mexicanos | [abrir](https://app.envato.com/photos/4841b8ab-4640-49af-aedb-46d2f3f7b742) | 12, 21 |
 | ☑ | `recorte_n_tia.png` | Señora mayor con los brazos abiertos (la tía) | [abrir](https://app.envato.com/photos/19a5fd06-d075-4f45-b60b-2bd3ad72795d) | 47 |
@@ -170,9 +170,9 @@ Descargados por mí con el conector, con la licencia del proyecto «¿Y si te ha
 | ☑ | `recorte_n_regalo.png` | Caja de regalo real | [abrir](https://app.envato.com/photos/8ef6c69e-3a4d-4974-9a01-3b4b246a057f) | 59 |
 | ☑ | `recorte_n_arbol.png` | Árbol de Navidad | [abrir](https://app.envato.com/photos/5ff7fee9-40b4-4caa-a7ce-7f15010ac890) | 60 |
 | ☑ | `recorte_n_celular.png` | Mano con celular (no se usó: el celular del video lo hice yo) | [abrir](https://app.envato.com/photos/e222d42b-45c6-413d-87f5-b13742f13736) | — |
-| ☑ | `recorte_n_billetes.png` | Billetes de cien dólares cayendo | [abrir](https://app.envato.com/photos/cfcdf0b2-8c58-4dff-94ff-10430bfc7f8f) | 4, 11, 13, 17, 26, 43, 52, 59, 61, 65, 81, 94, 95, 96 |
-| ☑ | `recorte_n_bolas.png` | Bolas doradas de lotería | [abrir](https://app.envato.com/photos/44d9d7ca-2e16-42e7-a527-09a713bc3dfa) | 11, 12, 14, 16, 41 |
-| ☑ | `recorte_n_socios.png` | Seis socios de pie | [abrir](https://app.envato.com/photos/f771a08d-4507-4f8d-b2db-948806a84adc) | 23, 43 |
+| ☑ | `recorte_n_billetes.png` | Billetes de cien dólares cayendo | [abrir](https://app.envato.com/photos/cfcdf0b2-8c58-4dff-94ff-10430bfc7f8f) | 4, 11, 13, 17, 19, 26, 43, 52, 56, 57, 59, 61, 65, 78, 79, 81, 83, 94, 95, 96 |
+| ☑ | `recorte_n_bolas.png` | Bolas doradas de lotería | [abrir](https://app.envato.com/photos/44d9d7ca-2e16-42e7-a527-09a713bc3dfa) | 1, 11, 12, 14, 16, 41 |
+| ☑ | `recorte_n_socios.png` | Seis socios de pie | [abrir](https://app.envato.com/photos/f771a08d-4507-4f8d-b2db-948806a84adc) | 19, 23, 25, 43 |
 | ☑ | `foto_n_casa_sola.jpg` | Casa de adobe abandonada | [abrir](https://app.envato.com/photos/8eec8909-2168-4bcf-813f-56510d89256b) | 72 |
 | ☑ | `recorte_n_familia.png` | Familia de espaldas con maletas | [abrir](https://app.envato.com/photos/8dc7a775-135a-4682-a463-9039570112af) | 72 |
 | ☑ | `foto_n_armados.jpg` | Siluetas de un grupo armado | [abrir](https://app.envato.com/photos/4c03da7c-0fb2-4049-ae8e-fe9807062d2d) | 72 |
