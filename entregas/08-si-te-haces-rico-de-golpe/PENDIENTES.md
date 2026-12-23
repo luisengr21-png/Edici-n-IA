@@ -4,7 +4,7 @@
 
 ## Fase 2: lista para subir
 - **Video largo:** `video/si-te-haces-rico-de-golpe.mp4` (11:52 más 12 s de pantalla final, unos 90 MB). Hay una copia en alta calidad en `out/si-te-haces-rico-de-golpe_alta-calidad.mp4` (no se sube al repositorio).
-- **Shorts:** `video/short_01_gano-dos-veces.mp4`, `video/short_02_compro-todos-los-boletos.mp4` y `video/short_03_cobro-disfrazado.mp4`, unos 57 MB cada uno, con su miniatura (`video/short_0N_miniatura.jpg`).
+- **Shorts:** `video/short_01_gano-dos-veces.mp4`, `video/short_02_compro-todos-los-boletos.mp4` y `video/short_03_cobro-disfrazado.mp4`, de 9 a 14 MB cada uno, con su miniatura (`video/short_0N_miniatura.jpg`).
 - **Títulos y descripciones:** en `05_titulos_y_descripcion.md`. Los de los shorts no cambiaron (sección «Shorts: título y descripción», al final). Los capítulos ya tienen los tiempos exactos.
 - **Créditos en la descripción:** música y efectos de Epidemic Sound, y las fotos reales que piden crédito.
 
@@ -24,15 +24,15 @@
   - cello en Chiapas;
   - piano en el cierre.
 
-  Queda unos 21 dB por debajo de la voz (medido en la mezcla), baja sola cuando hay voz y sube un poco en las pausas.
+  Queda unos 20 dB por debajo de la voz (medido en la mezcla), baja sola cuando hay voz y sube un poco en las pausas.
 - **Silencios a propósito:**
   - en el saldo de Bud;
   - cuando «la suerte toca la puerta»;
   - en «Bud se salvó. Su dinero, no.»;
   - antes de «nadie sabe»;
   - antes de la frase final de Bud.
-- **Efectos:** 358, sincronizados con lo que entra a la pantalla (cinta, papel, sello, marcador, lápiz, gis) y los del tema (tómbola, fichas, dados, caja registradora, mazo, avisos de mensaje, obturadores, impresora, caja fuerte). El más fuerte queda 8 dB por debajo de la voz. Sin whooshes ni golpes de manual.
-- **Niveles medidos:** −14 LUFS en el largo y en los shorts. El pico más alto queda en −2.3 dB en el largo y en −1.9 dB en los shorts (la regla pide −1 dB como máximo).
+- **Efectos:** 360, sincronizados con lo que entra a la pantalla (cinta, papel, sello, marcador, lápiz, gis) y los del tema (tómbola, fichas, dados, caja registradora, mazo, avisos de mensaje, obturadores, impresora, caja fuerte). El más fuerte queda 8 dB por debajo de la voz. Sin whooshes ni golpes de manual.
+- **Niveles medidos:** −14 LUFS en el largo y en los shorts. El pico más alto queda en −2.4 dB en el largo y en −2.8 dB en los shorts (la regla pide −1 dB como máximo).
 - **Shorts:** subtítulos palabra por palabra en Anton (la palabra que se dice va en amarillo) y una sola pista de música cada uno. En el 1 y el 3 la música se corta en silencio antes de la última frase.
 
 ## Notas

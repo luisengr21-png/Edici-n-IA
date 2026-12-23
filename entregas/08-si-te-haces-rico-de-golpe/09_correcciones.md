@@ -11,7 +11,7 @@ Cada punto lleva el número de tu lista. Las reglas para que no se repitan está
 | 5 | Foto real de Bud Post. |
 | 6 | Quité el recuadro gris. Está Bud, luego la foto de la mujer que ganó dos veces, sus dos boletos y la casa rodante. |
 | 7 | Fotos reales de A. Campbell con la máscara, firmando y con su cheque. |
-| 8 | El personaje está centrado y brinca completo dentro de la pantalla. |
+| 8 | Las piernas venían cortadas en la animación misma. Rehíce el brinco: el personaje sale siempre completo y al centro. |
 | 9 | Sin texto. Un empleado que se va con sus cosas en una caja y una pareja que recibe las llaves de su casa. |
 | 10 | Hoja blanca con el título «Instructivo». |
 | 11 | Escena nueva: bolas de lotería para «ganar» y, para «conservar», una mano a la que se le van los billetes. |
@@ -78,6 +78,9 @@ Cada punto lleva el número de tu lista. Las reglas para que no se repitan está
 | 72 | El sol es una imagen real con llamaradas y el fondo ya no tiene manchas. |
 
 ## Lo que corregí además, sin que lo pidieras
+- La franja amarilla de los títulos («TRAMPA 1: APOSTAR», «PRESUMIR»…) ahora cubre las letras completas; antes se perdía la parte de arriba.
+- Les puse más movimiento a 8 escenas que se quedaban quietas (la 19, 25, 28, 56, 57, 78, 79 y 83).
+- Acomodé el boleto del cierre, el árbol de Navidad y el mazo, que tapaban un texto o se cortaban en la orilla.
 - Agrandé textos y elementos en unas 25 escenas que no estaban en tu lista (por ejemplo, la 28, la 35, la 66 y la 84) porque tenían los mismos problemas.
 - Ajusté los tiempos de los capítulos en la descripción: los anteriores eran aproximados.
 - Rehíce los tres shorts y sus miniaturas con las fotos reales y sin los mismos errores.

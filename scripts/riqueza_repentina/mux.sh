@@ -38,12 +38,13 @@ mezcla() { # mezcla <voz.wav> <music.wav> <sfx.wav> <duración> <salida.m4a>
 vf() {
   VF=(-map 0:v:0)
   [[ -f out/rico8-parches.txt ]] || return 0
-  local k=$1 fc="" prev="0:v" i=0 f f0
-  VF=()
+  # todo pasa antes al mismo rango de color: si no, los parches salen más apagados que el resto
+  local R="scale=in_range=pc:out_range=tv,format=yuv420p" k=$1 fc="" prev="base" i=0 f f0
+  VF=(); fc="[0:v]$R[base];"
   while read -r f f0; do
     [[ -z $f ]] && continue
     VF+=(-i "$f")
-    fc+="[$((k + i)):v]setpts=PTS-STARTPTS+$f0/30/TB[p$i];[$prev][p$i]overlay=eof_action=pass:repeatlast=0[o$i];"
+    fc+="[$((k + i)):v]$R,setpts=PTS-STARTPTS+$f0/30/TB[p$i];[$prev][p$i]overlay=eof_action=pass:repeatlast=0[o$i];"
     prev="o$i"; i=$((i + 1))
   done < out/rico8-parches.txt
   VF+=(-filter_complex "${fc%;}" -map "[$prev]")
