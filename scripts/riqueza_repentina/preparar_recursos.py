@@ -138,6 +138,40 @@ def tapar_logo(src, cut):
     return out
 
 
+def reales():
+    """Fotos reales de las personas, empresas y sucesos que se nombran (origen de cada una en 06_recursos.md)."""
+    S, O = os.path.join(SRC, 'REALES'), os.path.join(OUT, 'reales'); os.makedirs(O, exist_ok=True)
+    def sv(im, n): im.convert('RGB').save(os.path.join(O, n + '.jpg'), quality=92)
+    op = lambda n: Image.open(os.path.join(S, n))
+    sv(op('castro_a.jpg').crop((0, 134, 508, 720)), 'castro')
+    sv(ImageOps.autocontrast(ImageOps.grayscale(op('adams.jpg').convert('RGB')), cutoff=1), 'adams')
+    sv(op('mandel_c.png'), 'mandel'); sv(op('mandel_d.webp'), 'mandel_periodico')
+    sv(op('jack_b.jpg').crop((470, 0, 960, 700)), 'jack')
+    for n, o in (('castro_b.jpg', 'castro_pesca'), ('scream_a.jpg', 'campbell_cheque'), ('scream_c.jpg', 'campbell_mesa'), ('avion.jpg', 'avion'), ('luxo.jpg', 'luxo'), ('jobs_b.jpg', 'jobs')):
+        sv(op(n), o)
+    op('bud_post_recorte.png').save(os.path.join(O, 'bud.png'))
+    print('fotos reales', len(os.listdir(O)))
+
+
+def arreglos():
+    """Recortes que el quitafondos no deja bien: la diana (se le hacen huecos en lo blanco) y el sol (llamaradas sobre negro)."""
+    from PIL import ImageDraw
+    R = os.path.join(OUT, 'recortes')
+    o = Image.open(f'{SRC}/RECORTES/recorte_n_diana_original.jpg').convert('RGB'); o.thumbnail((2400, 2400))
+    c = Image.open(os.path.join(R, 'recorte_n_diana.png')); W, H = c.size
+    m = Image.new('L', (W * 2, H * 2)); dd = ImageDraw.Draw(m); top = H - W  # la argolla de arriba queda fuera del círculo
+    dd.ellipse([2, top * 2 + 2, W * 2 - 2, H * 2 - 2], fill=255); m = m.resize((W, H), Image.LANCZOS)
+    base = Image.new('RGBA', (W, H), (226, 214, 184, 255)); base.putalpha(m); base.alpha_composite(c); base.save(os.path.join(R, 'recorte_n_diana.png'))
+    # El sol con llamaradas: se conserva lo que brilla y el cielo se vuelve transparente (alfa por luminosidad)
+    import numpy as np
+    s = Image.open(f'{SRC}/RECORTES/recorte_n_sol2_original.jpg').convert('RGB'); s.thumbnail((1920, 1080))
+    a = np.asarray(s).astype(float); lum = a.max(axis=2); al = np.clip((lum - 62) / 90, 0, 1)
+    H, W = lum.shape; yy, xx = np.mgrid[0:H, 0:W]; cx, r = W * 0.5, W * 0.462  # el disco del sol va siempre macizo
+    al = np.maximum(al, np.clip((r - np.hypot(xx - cx, yy - (H * 0.44 + r))) / 6, 0, 1))
+    al *= np.clip(np.minimum(xx, W - 1 - xx) / 90, 0, 1)
+    Image.fromarray(np.dstack([a, al * 255]).astype('uint8'), 'RGBA').save(os.path.join(R, 'recorte_n_sol.png'))
+
+
 if __name__ == '__main__':
-    texturas(); fotos(); personaje(); videos()
-    if len(sys.argv) > 1: recortes(sys.argv[1])
+    texturas(); fotos(); reales(); personaje(); videos()
+    if len(sys.argv) > 1: recortes(sys.argv[1]); arreglos()

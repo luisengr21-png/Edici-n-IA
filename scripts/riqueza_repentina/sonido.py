@@ -121,6 +121,11 @@ def eventos(plan, extra=()):
                 for mk in e['marks']: ev.append((mk['at'], 'cinta' if mk.get('src') else 'marcador', -24, 0.35))
             elif k == 'bars':
                 for b in e['bars']: ev.append((b.get('at', t), 'click', -23, None))
+            elif k == 'crash': ev.append((e.get('at', t), 'marcador', -22, min(2.2, e.get('dur', 2.0))))
+            elif k == 'scrap': ev.append((t, 'papel', -24, None))
+            elif k == 'combos':
+                ev += [(t + i * 0.45, 'papel', -25, None) for i in range(int(e.get('dur', 2) / 0.45))]
+                if e.get('win'): ev.append((e['win'] if isinstance(e['win'], (int, float)) else e['win'].get('at', t), 'marcador', -20, 0.5))
             elif k == 'impact' and e.get('hl'): ev.append((t, 'marcador', -25, 0.35))
     ev += list(extra)
     # sin saturar: el mismo efecto no se repite a menos de 0.22 s
@@ -158,9 +163,11 @@ def propios(plan):
         *[(s[61]['start'] + d, 'obturador', -18, None) for d in (0.5, 1.2, 1.5, 2.6, 3.4)],
         (el(62, 'recorte_062') + 0.2, 'vidrio', -27, None),
         (s[67]['start'] + 1.0, 'cierre', -16, None),
-        *[(e['at'], 'chat', -20, None) for e in s[68]['els'] if e.get('name') == 'chat'],
+        *[(q['at'], 'chat', -20, None) for e in s[68]['els'] if e['k'] == 'phone' for q in e['msgs']],
+        (el(26, 'ratonera') + 0.25, 'cierre', -17, None), (el(50, 'ratonera') + 0.25, 'cierre', -17, None),
+        (el(48, 'recorte_034') + 0.3, 'toc', -17, None),
         *[(s[70]['start'] + d, 'obturador', -19, None) for d in (0.4, 0.9, 1.3)],
-        (s[73]['start'] + 0.3, 'maquina', -22, 1.4),
+        *[(s[73]['start'] + d, 'obturador', -20, None) for d in (0.5, 1.4)],
         (el(79, 'recorte_079'), 'caja_fuerte', -19, 1.6),
         (el(81, 'recorte_081'), 'colchon', -18, None),
         *[(w(83, 'cinco') + d, 'click', -22, None) for d in (0.0, 0.18, 0.36)],
@@ -187,10 +194,11 @@ if __name__ == '__main__':
     if que in ('shorts', 'todo'):
         EXTRA = {  # efectos del tema por short (tabla de 03_shorts.md)
             'Short1': lambda sh: [(sh['scenes'][0]['start'] + 0.1, 'tombola', -20, 2.5), (sh['scenes'][4]['start'] + 0.2, 'toc', -16, None)],
-            'Short2': lambda sh: [(sh['scenes'][2]['els'][2]['at'] + 0.1, 'impresora', -22, 2.0), (sh['scenes'][3]['els'][1]['at'], 'caja', -19, 1.4),
+            'Short2': lambda sh: [(sh['scenes'][2]['els'][2]['at'] + 0.1, 'impresora', -22, 2.0), (sh['scenes'][3]['els'][0]['at'], 'caja', -19, 1.4),
                                   (sh['scenes'][4]['els'][0]['at'] + 0.15, 'mazo', -13, None)],
             'Short3': lambda sh: [(sh['scenes'][0]['start'] + d, 'obturador', -19, None) for d in (0.3, 0.9, 1.4, 2.6)] +
-                                 [(sh['scenes'][2]['start'] + 0.2, 'toc', -15, None), (sh['scenes'][4]['start'] + 1.0, 'cierre', -16, None)],
+                                 [(sh['scenes'][2]['start'] + 0.2, 'toc', -15, None), (sh['scenes'][4]['start'] + 1.0, 'cierre', -16, None)] +
+                                 [(q['at'], 'chat', -20, None) for q in sh['scenes'][3]['els'][0]['msgs']],
         }
         for sh in json.load(open(os.path.join(ROOT, 'src', 'editorial', 'rico8_shorts.json'))):
             n = sh['id'][-1]; voz = os.path.join(AUD, f'short_0{n}_narracion.wav'); T = sh['duration']

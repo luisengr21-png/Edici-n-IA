@@ -668,7 +668,7 @@ R('Yo no creo que a Bud le sobrara el dinero', 'papel negro',
   ['tachón'], [('el dinero', 'nota'), ('el instructivo', 'impacto')],
   comp='personaje en el tercio derecho; los textos a la izquierda, el tachado arriba',
   son=['marcador al tachar', 'papel'])
-R('La suerte te puede dar millones', 'tinta',
+R('La suerte te puede dar millones', 'papel negro arrugado',
   'Una luna recortada baja y sube un sol dibujado. La frase en serif.',
   [('recorte', 'Luna llena, foto recortada', 'full moon cutout')],
   ['sol dibujado'], [('Conservarlos se hace a la luz del día.', 'poético')],

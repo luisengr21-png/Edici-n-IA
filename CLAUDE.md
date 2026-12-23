@@ -9,7 +9,8 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 > - el personaje principal es diseño del creador; yo hago sus poses y animaciones con ElevenLabs a partir de sus dibujos de referencia;
 > - los recursos de Envato (fotos, clips, recortes, texturas y letras) los busco y los descargo yo con el conector;
 > - la música y los efectos de Epidemic Sound siguen la estructura del video, con niveles de referencia (sección 2);
-> - no se generan imágenes con ElevenLabs, salvo las del personaje.
+> - no se generan imágenes con ElevenLabs, salvo las del personaje;
+> - **antes de entregar, el video pasa la «Lista de errores que no se repiten»** (72 observaciones del creador en el largo del 8.º video).
 >
 > Los videos 1 a 7 se hicieron con reglas anteriores (resumidas al final, solo como historial). No se rehacen.
 
@@ -226,7 +227,7 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 ### Fondos y texturas
 - **Siempre una textura**: todas las escenas tienen un fondo con textura (papel negro, cartón, fotocopia, papel envejecido, periódico, pintura, fieltro…), nunca un color plano.
 - **Nunca la misma textura en dos escenas seguidas.**
-- **Una capa sutil de grano o polvo encima de todo el video.**
+- **Casi nada de grano** (decisión del creador, diciembre 2026: «abusas del grano de película»): una capa fija y casi invisible (opacidad 0.06 como máximo), sin polvo ni rayones encima del video.
 - Sobre las texturas muy cargadas va una capa oscura o clara para que el texto se lea.
 - Las texturas son paquetes de Envato que busco y descargo yo para cada video (lista en `08_fuentes_y_texturas.md`).
 - **Prohibidos:** los degradados morados, los fondos lisos sin textura y los degradados genéricos de «presentación».
@@ -242,7 +243,8 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 - **Notas de papel:** lisas y de color (amarillo post-it, kraft, papel envejecido) para que resalten. Nunca nota blanca sobre fondo claro, ni renglones que no dejen leer lo escrito.
 
 ### Composición
-- **Prohibido todo centrado.** Composiciones asimétricas, regla de tercios y espacio negativo.
+- **Composición equilibrada.** Con tres o más elementos, asimétrica y con regla de tercios. **Con uno o dos elementos, van al centro y grandes** (actualizado por el creador, diciembre 2026): nada arrinconado ni medio cuadro vacío «porque sí».
+- Nada en el borde: manos, sellos y textos quedan hacia adentro, y el personaje sale completo aunque brinque.
 - En el guion técnico, cada escena dice dónde va el elemento principal (tercio izquierdo, tercio derecho, abajo…).
 
 ### Recortes, fotos y clips
@@ -265,17 +267,40 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 
 ### Ritmo
 - **Cada escena se arma por capas:** los elementos entran y salen sobre el mismo fondo.
+  - **Nunca se ve el fondo solo más de 1 segundo**, ni al empezar la escena ni entre un elemento y otro.
   - Dentro de la escena cambia algo cada 2 a 4 segundos (entra un recorte, cae un sello, se escribe una nota o se mueve la cámara con motivo).
   - El fondo cambia cada 5 a 12 segundos.
 - **El ritmo sigue a la voz:** rápido en enumeraciones, datos y momentos irónicos; lento en revelaciones y momentos reflexivos o tristes, con escenas que se arman despacio.
 
+### Personas, empresas y hechos reales (decisión del creador, diciembre 2026)
+- **Si la narración nombra a una persona real, se pone su foto real**, la primera vez y cada vez que se le vuelve a mencionar. Nunca un ícono, una credencial gris ni un objeto que la «represente».
+- Lo mismo con cosas y hechos reales (el avión presidencial, el ganador disfrazado): se busca la imagen de ese hecho.
+- **Empresas y películas muy conocidas** (Apple, Disney, Pixar): logo o imagen reconocible, **menos de 3 segundos** en pantalla.
+- La foto se busca en fuentes serias, se revisa que sea esa persona y se anota en `06_recursos.md` (sección «Fotos reales») de dónde salió. Se prefiere Wikimedia Commons u otra licencia libre, con su crédito en la descripción.
+- En la entrega se le avisa al creador que las fotos de prensa tienen dueño y que durar menos de 3 segundos ayuda, pero no garantiza que no haya reclamos.
+
 ### Derechos
-- Nada de logos ni marcas reales.
-- Nada de personajes de películas o caricaturas con derechos.
-- Nada de caras de famosos.
+- Fuera de los casos de arriba: nada de logos ni marcas reales, personajes de películas o caricaturas con derechos ni caras de famosos.
 - Pinturas solo de dominio público (de autores que murieron hace más de 70 años) o con licencia.
 
+### Lista de errores que no se repiten (72 observaciones del creador, diciembre 2026)
+Se revisa **escena por escena, viendo los cuadros**, antes de entregar cualquier video o short.
+- **Pantalla vacía:** ningún tramo con solo el fondo.
+- **Texto que no aporta:** si la voz ya lo dijo, no se escribe. Solo va en pantalla un dato (cifra, año, nombre, lugar), el título de una sección o una frase para recordar.
+- **Imagen que no explica:** lo que se ve tiene que contar exactamente lo que dice la voz. Ejemplo malo: un sobre y un sello de «PELIGRO» para «contrató a alguien para matarlo». Si hay que explicar qué significa el dibujo, se cambia.
+- **Elementos simples:** nada de íconos de línea, siluetas, recuadros grises, credenciales o periódicos de mentira con rayas. Se usan fotos, recortes reales o un gráfico elaborado (con escala, detalle y color).
+- **Escenas pobres:** un signo de interrogación y una palabra no son una escena. Si faltan elementos, se agregan los que cuenten algo.
+- **Encimados:** ningún texto, sello o nota tapa una foto, un recorte, otro texto o la línea de una gráfica. El círculo a mano rodea el dato completo, sin pisarlo.
+- **Letras cortadas:** ningún texto pierde la orilla de la última letra (pasaba con la letra manuscrita y con los años).
+- **Sellos apagados:** tinta sólida, sobre una placa y grandes. Se leen a la primera.
+- **Colores:** la cifra importante lleva un color que resalte, no blanco sobre un fondo cargado. Nada de fondos con manchas detrás de una frase.
+- **Los datos van donde les toca:** el saldo va dentro del estado de cuenta, el año aparece cuando se dice y la persona, cuando se le nombra (no tres segundos después).
+- **Un mismo estilo por escena:** si la luna es una foto real, el sol también.
+- **El instructivo** es una hoja blanca con el título «Instructivo».
+
 ### Revisión automática
+- **`python3 scripts/estilo/revisar_escenas.py <plan.json>`** (desde el 8.º video) mide cada escena ya armada y se detiene si hay fondo solo más de 1 s, un texto pegado a la orilla o cortado, un texto encimado o el personaje fuera de la pantalla. También avisa si un tercio de la pantalla queda vacío. Se corre antes de generar el video, **y además se ven cuadros de todas las escenas**: el programa no juzga si la imagen explica bien la idea.
+
 `scripts/estilo/fase1_editorial.py` genera el guion técnico y la lista de recursos, y se detiene si:
 - dos escenas seguidas tienen la misma textura;
 - una escena repite un texto o un número;

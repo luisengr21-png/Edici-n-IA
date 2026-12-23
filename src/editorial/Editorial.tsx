@@ -2,7 +2,8 @@
 // fondo negro con textura en cada escena, recortes con contorno blanco y sombra dura y corta, fotos con esquinas rectas
 // (orilla rasgada, fotocopia o cinta), tipografía con intención (Anton para impactos, Hespera para lo poético,
 // Caveat para notas), doodles a mano en blanco/amarillo/naranja, gráficas, mapas y un marcador mecánico.
-// Corte directo por defecto; la cámara solo se mueve para seguir algo. Encima de todo, polvo y grano.
+// Corte directo por defecto; la cámara solo se mueve para seguir algo. El grano es apenas perceptible y va quieto
+// (decisión del creador, 8.º video: nada de polvo ni rayones de película encima).
 import React from 'react';
 import {AbsoluteFill, Freeze, Img, Loop, OffthreadVideo, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {clamp, eio, eo, hash, lerp, spr} from './kit';
@@ -16,7 +17,7 @@ const HARD = 'drop-shadow(9px 11px 0 rgba(0,0,0,0.5))';
 export type El = {k: string; at: number; out?: number; [key: string]: any};
 export type Bg = {tex?: string; light?: boolean; video?: string; off?: number; img?: string; dim?: number; blur?: number; fade?: number};
 export type Scene = {n: number; start: number; end: number; bg: Bg; tr?: {type: string; dur: number}; cam?: number[]; els: El[]};
-export type Plan = {duration: number; audioEnd: number; scenes: Scene[]; fonts?: Record<string, string>; grain?: string[]};
+export type Plan = {duration: number; audioEnd: number; scenes: Scene[]; fonts?: Record<string, string>; grainOp?: number};
 
 const useWH = () => { const {width, height} = useVideoConfig(); return [width, height] as const; };
 const col = (c: string | undefined, light: boolean, dflt?: string) => {
@@ -71,6 +72,10 @@ const ellipse = (cx: number, cy: number, rx: number, ry: number, seed: number) =
   }
   return 'M ' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(' L ');
 };
+
+// Texto que se escribe de izquierda a derecha. Al terminar NO queda ningún recorte: la letra manuscrita sobresale de su caja
+// y un recorte al ras le come el último trazo (error del 8.º video).
+const escribe = (wp: number, izq = 5) => (wp >= 1 ? undefined : `inset(-40% ${(1 - wp) * 112 - 12}% -40% -${izq}%)`);
 
 // Entrada y salida de un elemento: devuelve opacidad y transformación.
 const motion = (e: El, T: number, seed: number) => {
@@ -143,7 +148,7 @@ const Photo: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, T
       <div style={{position: 'absolute', inset: e.torn ? -10 : -9, background: e.border ?? P.paper, clipPath: clip}} />
       <div style={{position: 'absolute', inset: 0, overflow: 'hidden', clipPath: clip, background: '#222'}}>
         <div style={{width: '100%', height: '100%', transform: `scale(${zoom})`, filter: e.copy ? 'grayscale(0.15) contrast(1.35) brightness(1.02)' : undefined}}>{inner}</div>
-        {e.copy && <AbsoluteFill style={{backgroundImage: `url(${staticFile('rico8/texturas/grano.png')})`, backgroundSize: '700px', mixBlendMode: 'multiply', opacity: 0.55}} />}
+        {e.copy && <AbsoluteFill style={{backgroundImage: `url(${staticFile('rico8/texturas/grano.png')})`, backgroundSize: '700px', mixBlendMode: 'multiply', opacity: 0.14}} />}
       </div>
       {e.tape !== false && !e.torn && <><Tape x={w * 0.18} y={-4} rot={-14} seed={seed} op={clamp((T - e.at - 0.15) / 0.08)} /><Tape x={w * 0.84} y={h + 2} rot={-12} seed={seed + 2} op={clamp((T - e.at - 0.22) / 0.08)} /></>}
       {e.cover && e.cover.map((c: number[], i: number) => <Tape key={i} x={c[0] * w} y={c[1] * h} w={c[2] * w} rot={c[3] ?? -8} seed={seed + 5 + i} />)}
@@ -229,27 +234,27 @@ const Note: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, T,
       {paperC && <div style={{position: 'absolute', inset: `-${size * 0.32}px -${size * 0.45}px`, background: paperC, filter: HARD, clipPath: e.torn ? torn(seed, 2.2, 14) : undefined}} />}
       {paperC && <Tape x={size * 0.9} y={-size * 0.4} w={size * 2} rot={-10} seed={seed} />}
       <div style={{position: 'relative', fontFamily: F.hand, fontSize: size, lineHeight: 1.05, color: ink, whiteSpace: e.maxW ? 'normal' : 'pre', width: e.maxW, textAlign: align as any,
-        clipPath: `inset(-30% ${(1 - wp) * 100}% -30% -5%)`, textShadow: paperC || light ? undefined : '3px 3px 0 rgba(0,0,0,0.5)'}}>{e.text}</div>
+        clipPath: escribe(wp), textShadow: paperC || light ? undefined : '3px 3px 0 rgba(0,0,0,0.5)'}}>{e.text}</div>
     </div>
   );
 };
 
-// Sello de goma: cae de golpe, girado, con tinta gastada.
-const Stamp: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, T, seed, light}) => {
+// Sello de goma: cae de golpe, girado. Tinta firme sobre una placa del color contrario, para que siempre se lea.
+const Stamp: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, T, light}) => {
   const t = T - e.at; if (t < 0) return null;
   if (e.out != null && T > e.out + 0.3) return null;
   const outO = e.out != null && T > e.out ? 1 - eio(T, e.out, 0.3) : 1;
   const s = spr(T, e.at, 3.2, 0.6);
   const c = col(e.color ?? 'orange', light);
   const size = e.size ?? 96;
-  const id = `st${seed.toString().replace('.', '')}`;
+  const placa = e.plate ?? (light ? '#fbf6ea' : '#141414');
   return (
-    <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%, -50%) rotate(${e.rot ?? -8}deg) scale(${lerp(1.7, 1, s)})`, opacity: clamp(t / 0.05) * outO * 0.94}}>
-      <svg width={0} height={0} style={{position: 'absolute'}}>
-        <filter id={id}><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={(seed * 97) | 0} /><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.75" /><feComposite in="SourceGraphic" operator="in" /></filter>
-      </svg>
-      <div style={{filter: `url(#${id})`, border: `${size * 0.07}px solid ${c}`, padding: `${size * 0.06}px ${size * 0.22}px`, fontFamily: F.anton, fontSize: size, lineHeight: 1.05, color: c, whiteSpace: 'pre', letterSpacing: 2,
-        outline: `${size * 0.03}px solid ${c}`, outlineOffset: size * 0.06}}>{e.text}</div>
+    <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%, -50%) rotate(${e.rot ?? -8}deg) scale(${lerp(1.7, 1, s)})`, opacity: clamp(t / 0.05) * outO}}>
+      <div style={{background: placa, padding: size * 0.1, boxShadow: '10px 12px 0 rgba(0,0,0,0.5)'}}>
+        <div style={{border: `${size * 0.085}px solid ${c}`, padding: size * 0.05}}>
+          <div style={{border: `${size * 0.028}px solid ${c}`, padding: `${size * 0.03}px ${size * 0.2}px`, fontFamily: F.anton, fontSize: size, lineHeight: 1.12, color: c, whiteSpace: 'pre', letterSpacing: 2}}>{e.text}</div>
+        </div>
+      </div>
     </div>
   );
 };
@@ -281,7 +286,7 @@ const Stroke: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, 
     <svg width={VW} height={VH} style={{position: 'absolute', inset: 0, overflow: 'visible', opacity: outO, filter: light ? undefined : 'drop-shadow(3px 4px 0 rgba(0,0,0,0.45))'}}>
       {paths.map((d, i) => {
         const pi = clamp(p * n - i);
-        return <path key={i} d={d} fill={e.fill && pi >= 1 ? e.fill : 'none'} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - pi} opacity={e.op ?? 1} />;
+        return <path key={i} d={d} fill={e.fill ?? 'none'} fillOpacity={(e.fillOp ?? 1) * clamp((pi - 0.55) / 0.45)} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - pi} opacity={e.op ?? 1} />;
       })}
     </svg>
   );
@@ -303,7 +308,7 @@ const Chart: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, T
           <g key={i}>
             <path d={rough(s.pts, seed + i * 9, 2)} stroke={col(s.color, light)} strokeWidth={s.w ?? 10} fill="none" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
             {p >= 1 && <circle cx={last[0]} cy={last[1]} r={13} fill={col(s.color, light)} />}
-            {s.label && <text x={last[0] + (s.lx ?? 24)} y={last[1] + (s.ly ?? 10)} fontFamily={F.hand} fontSize={s.size ?? 54} fill={col(s.color, light)} opacity={eo(T, t0 + (s.dur ?? 1.4), 0.3)}>{s.label}</text>}
+            {s.label && <text x={s.tx ?? last[0] + (s.lx ?? 24)} y={s.ty ?? last[1] + (s.ly ?? 10)} fontFamily={F.hand} fontSize={s.size ?? 54} fill={col(s.color, light)} opacity={eo(T, t0 + (s.dur ?? 1.4), 0.3)}>{s.label}</text>}
           </g>
         );
       })}
@@ -347,9 +352,9 @@ const Counter: React.FC<{e: El; T: number; seed: number}> = ({e, T, seed}) => {
         <div style={{display: 'flex', gap: 6}}>
           {s.split('').map((c, i) => {
             const flip = e.to != null && p > 0 && p < 1 ? Math.abs(Math.sin((v / Math.pow(10, Math.max(0, s.length - i - 1))) * Math.PI)) : 1;
-            const isD = /\d/.test(c);
+            const isD = /\d/.test(c), plaza = /\d/.test(fmtMoney(e.from)[i] ?? '');
             return (
-              <div key={i} style={{width: isD ? cw : cw * 0.55, height: ch, background: isD ? '#262626' : 'transparent', position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center',
+              <div key={i} style={{width: isD || plaza ? cw : cw * 0.55, height: ch, background: isD ? '#262626' : 'transparent', position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontFamily: F.anton, fontSize: e.size ?? 90, color: hot ? P.orange : P.yellow, transform: `scaleY(${isD ? 0.55 + 0.45 * flip : 1})`}}>
                 {c}
                 {isD && <div style={{position: 'absolute', left: 0, right: 0, top: '50%', height: 3, background: '#0b0b0b'}} />}
@@ -370,7 +375,7 @@ const Paper: React.FC<{e: El; T: number; seed: number}> = ({e, T, seed}) => {
   return (
     <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, transform: `${m.tr} rotate(${e.rot ?? 0}deg)`, opacity: m.op, filter: HARD}}>
       <div style={{position: 'absolute', inset: 0, background: bg, clipPath: e.torn ? torn(seed, 1.5) : undefined}}>
-        <AbsoluteFill style={{backgroundImage: `url(${staticFile('rico8/texturas/grano.png')})`, backgroundSize: '600px', mixBlendMode: 'multiply', opacity: 0.35}} />
+        <AbsoluteFill style={{backgroundImage: `url(${staticFile('rico8/texturas/grano.png')})`, backgroundSize: '600px', mixBlendMode: 'multiply', opacity: 0.1}} />
         {e.rule && <div style={{position: 'absolute', left: 0, right: 0, top: e.rule, height: 4, background: P.orange, opacity: 0.8}} />}
         {(e.lines ?? []).map((l: any, i: number) => {
           const t0 = l.at ?? e.at + 0.2 + i * 0.25;
@@ -380,7 +385,7 @@ const Paper: React.FC<{e: El; T: number; seed: number}> = ({e, T, seed}) => {
           if (l.bar) return <div key={i} style={{position: 'absolute', left: l.x, top: l.y, width: l.w * wp, height: l.h ?? 14, background: l.color ?? 'rgba(17,17,17,0.28)'}} />;
           return (
             <div key={i} style={{position: 'absolute', left: l.x, top: l.y, width: l.maxW, fontFamily: (F as any)[l.font ?? 'anton'], fontSize: l.size ?? 48, lineHeight: 1.05, color: (P as any)[l.color] ?? l.color ?? P.ink,
-              whiteSpace: l.maxW ? 'normal' : 'pre', clipPath: `inset(-20% ${(1 - wp) * 100}% -20% -2%)`, letterSpacing: l.font === 'anton' || !l.font ? 1 : 0}}>
+              whiteSpace: l.maxW ? 'normal' : 'pre', clipPath: escribe(wp, 2), letterSpacing: l.font === 'anton' || !l.font ? 1 : 0}}>
               {l.hl && <span style={{position: 'absolute', left: -6, right: -6, top: '20%', bottom: '8%', background: P.yellow, opacity: 0.85, transformOrigin: 'left', transform: `scaleX(${eo(T, l.hl, 0.35)})`, zIndex: -1}} />}
               {l.text}
             </div>
@@ -496,6 +501,121 @@ const Doodle: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, 
   );
 };
 
+// Caída: gráfica trabajada (cuadrícula, escala, área rellena, línea quebrada, punto que avanza y flecha al final).
+const Crash: React.FC<{e: El; T: number; light: boolean}> = ({e, T}) => {
+  const [VW, VH] = useWH();
+  if (T < e.at) return null;
+  const [x0, y0, x1, y1] = e.box as number[];
+  const pts = (e.pts as number[][]).map(([a, b]) => [lerp(x0, x1, a), lerp(y0, y1, b)]);
+  const g = eo(T, e.at, 0.5), p = eio(T, e.at + 0.25, e.dur ?? 2.2) * (pts.length - 1);
+  const k = Math.min(pts.length - 2, Math.floor(p)), fr = p - k;
+  const tip = [lerp(pts[k][0], pts[k + 1][0], fr), lerp(pts[k][1], pts[k + 1][1], fr)];
+  const vis = [...pts.slice(0, k + 1), tip];
+  const d = 'M ' + vis.map((q) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(' L ');
+  const c = P.orange, zero = lerp(y0, y1, e.zero ?? 0.8);
+  const ang = (Math.atan2(pts[k + 1][1] - pts[k][1], pts[k + 1][0] - pts[k][0]) * 180) / Math.PI;
+  return (
+    <svg width={VW} height={VH} style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
+      <defs><linearGradient id="caida" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c} stopOpacity="0.55" /><stop offset="1" stopColor={c} stopOpacity="0.06" /></linearGradient></defs>
+      {Array.from({length: 13}).map((_, i) => <line key={'v' + i} x1={lerp(x0, x1, i / 12)} x2={lerp(x0, x1, i / 12)} y1={y1} y2={lerp(y1, y0, g)} stroke="#fff" strokeOpacity={0.13} strokeWidth={2} />)}
+      {(e.ticks as [number, string][]).map(([v, txt], i) => (
+        <g key={'h' + i} opacity={g}>
+          <line x1={x0} x2={lerp(x0, x1, g)} y1={lerp(y0, y1, v)} y2={lerp(y0, y1, v)} stroke="#fff" strokeOpacity={v === (e.zero ?? 0.8) ? 0.75 : 0.22} strokeWidth={v === (e.zero ?? 0.8) ? 5 : 2} />
+          <text x={x0 - 18} y={lerp(y0, y1, v) + 13} textAnchor="end" fontFamily={F.anton} fontSize={36} fill="#cfcfcf">{txt}</text>
+        </g>
+      ))}
+      <path d={`${d} L ${tip[0]} ${zero} L ${pts[0][0]} ${zero} Z`} fill="url(#caida)" />
+      <path d={d} fill="none" stroke="#000" strokeOpacity={0.5} strokeWidth={20} strokeLinejoin="round" strokeLinecap="round" transform="translate(6 8)" />
+      <path d={d} fill="none" stroke={c} strokeWidth={16} strokeLinejoin="round" strokeLinecap="round" />
+      {vis.slice(0, -1).map((q, i) => <circle key={i} cx={q[0]} cy={q[1]} r={11} fill="#111" stroke={c} strokeWidth={6} />)}
+      <g transform={`translate(${tip[0]} ${tip[1]}) rotate(${ang})`}><path d="M -30 -42 L 46 0 L -30 42 L -14 0 Z" fill={c} stroke="#111" strokeWidth={5} strokeLinejoin="round" /></g>
+    </svg>
+  );
+};
+
+// Celular con un chat de verdad: barra de estado, grupo, globos con remitente y «escribiendo…».
+const AV = ['#e65b25', '#244a3a', '#8a6d3b', '#5b6f8f', '#a33f3f'];
+const Phone: React.FC<{e: El; T: number; seed: number}> = ({e, T, seed}) => {
+  const m = motion({...e, enter: e.enter ?? 'slide-b'}, T, seed); if (!m) return null;
+  const h = e.h ?? 940, w = h * (e.wr ?? 0.5), u = h / 940, tz = (e.tz ?? 1) * u; // tz: tamaño del texto de los mensajes
+  const msgs = (e.msgs as {who: string; msg: string; at: number}[]).filter((q) => T >= q.at);
+  const last = e.msgs[e.msgs.length - 1];
+  return (
+    <div style={{position: 'absolute', left: e.x - w / 2, top: e.y - h / 2, width: w, height: h, transform: `${m.tr} rotate(${e.rot ?? 0}deg)`, opacity: m.op, fontFamily: F.hand}}>
+      <div style={{position: 'absolute', inset: 0, borderRadius: 62 * u, background: 'linear-gradient(135deg, #4a4a4a, #151515 30%, #0c0c0c 70%, #3c3c3c)', boxShadow: '16px 18px 0 rgba(0,0,0,0.5)'}} />
+      <div style={{position: 'absolute', right: -5 * u, top: 210 * u, width: 6 * u, height: 100 * u, background: '#2b2b2b', borderRadius: 3}} />
+      <div style={{position: 'absolute', inset: 15 * u, borderRadius: 48 * u, overflow: 'hidden', background: '#e9dfcf', display: 'flex', flexDirection: 'column'}}>
+        <div style={{background: P.green, color: '#fff', padding: `${16 * u}px ${22 * u}px ${16 * u}px`}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.anton, fontSize: 19 * u, opacity: 0.85, padding: `0 ${10 * u}px`}}><span>11:47</span><span style={{letterSpacing: 2}}>▮▮▮▯</span></div>
+          <div style={{position: 'absolute', left: '50%', top: 14 * u, width: 26 * u, height: 26 * u, borderRadius: '50%', background: '#0a0a0a', transform: 'translateX(-50%)'}} />
+          <div style={{display: 'flex', alignItems: 'center', gap: 14 * u, marginTop: 16 * u}}>
+            <div style={{width: 66 * u, height: 66 * u, position: 'relative'}}>{[0, 1, 2].map((i) => <div key={i} style={{position: 'absolute', left: [0, 28, 14][i] * u, top: [22, 22, 0][i] * u, width: 40 * u, height: 40 * u, borderRadius: '50%', background: AV[i], border: `3px solid ${P.green}`}} />)}</div>
+            <div><div style={{fontFamily: F.anton, fontSize: 34 * tz, letterSpacing: 0.5}}>{e.title}</div><div style={{fontSize: 26 * tz, opacity: 0.85, lineHeight: 1}}>{e.sub}</div></div>
+          </div>
+        </div>
+        <div style={{flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', gap: 16 * u, padding: `${18 * u}px ${16 * u}px`}}>
+          {msgs.map((q, i) => {
+            const s = spr(T, q.at, 2.6, 0.6), c = AV[(q.who.charCodeAt(0) + q.who.length) % AV.length];
+            return (
+              <div key={i} style={{display: 'flex', alignItems: 'flex-end', gap: 10 * u, transform: `scale(${lerp(0.6, 1, s)})`, transformOrigin: 'left bottom', opacity: clamp((T - q.at) / 0.12)}}>
+                <div style={{flex: 'none', width: 50 * u, height: 50 * u, borderRadius: '50%', background: c, color: '#fff', fontFamily: F.anton, fontSize: 26 * u, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{q.who[0]}</div>
+                <div style={{background: '#fffdf8', borderRadius: `${20 * u}px ${20 * u}px ${20 * u}px ${4 * u}px`, padding: `${10 * u}px ${18 * u}px ${12 * u}px`, boxShadow: '0 3px 0 rgba(0,0,0,0.16)', maxWidth: w - 130 * u}}>
+                  <div style={{fontFamily: F.anton, fontSize: 20 * tz, color: c, letterSpacing: 0.5}}>{q.who}</div>
+                  <div style={{fontSize: 36 * tz, lineHeight: 1, color: '#171717'}}>{q.msg}</div>
+                </div>
+              </div>
+            );
+          })}
+          <div style={{height: 34 * u, display: 'flex', gap: 9 * u, alignItems: 'center', paddingLeft: 64 * u, opacity: T > last.at + 0.6 ? 1 : 0}}>
+            {[0, 1, 2].map((i) => <div key={i} style={{width: 14 * u, height: 14 * u, borderRadius: '50%', background: '#7d7365', transform: `translateY(${Math.sin(T * 9 - i * 0.9) * 5 * u}px)`}} />)}
+          </div>
+        </div>
+        <div style={{margin: `0 ${16 * u}px ${20 * u}px`, height: 58 * u, borderRadius: 30 * u, background: '#fffdf8', display: 'flex', alignItems: 'center', paddingLeft: 24 * u, color: '#8d8577', fontSize: 30 * u}}>Escribe un mensaje</div>
+      </div>
+    </div>
+  );
+};
+
+// Pedacito de papel con un signo: cada uno con su letra, color, tamaño y giro.
+const Scrap: React.FC<{e: El; T: number; seed: number}> = ({e, T, seed}) => {
+  const m = motion({...e, enter: e.enter ?? 'drop'}, T, seed); if (!m) return null;
+  const s = e.size ?? 200;
+  return (
+    <div style={{position: 'absolute', left: e.x, top: e.y, transform: `translate(-50%, -50%) ${m.tr} rotate(${e.rot ?? 0}deg)`, opacity: m.op, filter: HARD}}>
+      <div style={{background: (P as any)[e.paper] ?? e.paper, clipPath: torn(seed, 4, 12), width: s * (e.wr ?? 0.95), height: s * 1.2, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        fontFamily: (F as any)[e.font ?? 'anton'], fontSize: s, lineHeight: 1, color: e.ink ?? P.ink}}>{e.ch ?? '?'}</div>
+    </div>
+  );
+};
+
+// Pared de boletos con combinaciones: salen uno tras otro hasta llenar el área; uno es el ganador.
+const Combos: React.FC<{e: El; T: number; seed: number}> = ({e, T, seed}) => {
+  if (T < e.at || (e.out != null && T > e.out + 0.3)) return null;
+  const outO = e.out != null && T > e.out ? 1 - eio(T, e.out, 0.3) : 1;
+  const [x0, y0, x1, y1] = e.area as number[];
+  const {cols = 4, rows = 8, max = 44} = e;
+  const cw = (x1 - x0) / cols, ch = (y1 - y0) / rows, n = cols * rows, fs = ch * 0.5;
+  return (
+    <div style={{opacity: outO}}>
+      {Array.from({length: n}).map((_, i) => {
+        const t0 = e.at + (i / n) * (e.dur ?? 2.2);
+        if (T < t0) return null;
+        const nums = new Set<number>();
+        for (let k = 0; nums.size < 6; k++) nums.add(1 + Math.floor(hash(seed + i * 17.3 + k * 5.1) * max));
+        const win = e.win && i === e.win.i && T >= e.win.at;
+        const s = spr(T, t0, 2.8, 0.55) * (win ? 1 + 0.34 * spr(T, e.win.at, 2.2, 0.45) : 1);
+        return (
+          <div key={i} style={{position: 'absolute', left: x0 + (i % cols) * cw, top: y0 + Math.floor(i / cols) * ch, width: cw - 14, height: ch - 12, zIndex: win ? 5 : 1,
+            transform: `rotate(${(hash(seed + i) - 0.5) * 5}deg) scale(${s})`, background: win ? P.yellow : i % 3 ? '#f4ecd9' : '#e6d7b6', boxShadow: '5px 6px 0 rgba(0,0,0,0.4)', borderLeft: `10px solid ${win ? '#111' : P.orange}`,
+            display: 'flex', alignItems: 'center', justifyContent: 'space-around', padding: '0 8px', fontFamily: F.anton, fontSize: fs, color: P.ink}}>
+            {[...nums].sort((a, b) => a - b).map((v) => <span key={v}>{String(v).padStart(2, '0')}</span>)}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 // ───────────── fondo y escena ─────────────
 const Background: React.FC<{bg: Bg; T: number; start: number}> = ({bg, T, start}) => {
   if (bg.video) return (
@@ -540,6 +660,10 @@ const Element: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e,
     case 'paper': return <Paper e={e} T={T} seed={seed} />;
     case 'dots': return <Dots e={e} T={T} seed={seed} />;
     case 'calendar': return <Calendar e={e} T={T} seed={seed} light={light} />;
+    case 'crash': return <Crash e={e} T={T} light={light} />;
+    case 'phone': return <Phone e={e} T={T} seed={seed} />;
+    case 'scrap': return <Scrap e={e} T={T} seed={seed} />;
+    case 'combos': return <Combos e={e} T={T} seed={seed} />;
     case 'doodle': return <Doodle e={e} T={T} seed={seed} light={light} />;
     default: return null;
   }
@@ -573,7 +697,6 @@ export const EditorialTrack: React.FC<{plan: Plan}> = ({plan}) => {
   const frame = useCurrentFrame();
   const {fps, width: VW} = useVideoConfig();
   const T = frame / fps;
-  const g = plan.grain ?? ['rico8/texturas/polvo_0.jpg', 'rico8/texturas/polvo_1.jpg', 'rico8/texturas/polvo_2.jpg'];
   return (
     <AbsoluteFill style={{background: '#000'}}>
       {plan.scenes.map((sc, i) => {
@@ -591,11 +714,8 @@ export const EditorialTrack: React.FC<{plan: Plan}> = ({plan}) => {
           </AbsoluteFill>
         );
       })}
-      {/* polvo y rayones de película + grano fino, encima de todo */}
-      <AbsoluteFill style={{pointerEvents: 'none', backgroundImage: `url(${staticFile(g[Math.floor(frame / 4) % g.length])})`, backgroundSize: 'cover',
-        backgroundPosition: `${Math.round(hash(Math.floor(frame / 4)) * 40)}px ${Math.round(hash(Math.floor(frame / 4) + 0.3) * 30)}px`, mixBlendMode: 'screen', opacity: 0.22}} />
-      <AbsoluteFill style={{pointerEvents: 'none', backgroundImage: `url(${staticFile('rico8/texturas/grano.png')})`, backgroundSize: '512px',
-        backgroundPosition: `${Math.round(hash(frame) * 300)}px ${Math.round(hash(frame + 0.5) * 300)}px`, mixBlendMode: 'overlay', opacity: 0.32}} />
+      {/* grano muy sutil y quieto: da textura sin parecer película vieja */}
+      <AbsoluteFill style={{pointerEvents: 'none', backgroundImage: `url(${staticFile('rico8/texturas/grano.png')})`, backgroundSize: '512px', mixBlendMode: 'overlay', opacity: plan.grainOp ?? 0.06}} />
     </AbsoluteFill>
   );
 };

@@ -8,7 +8,7 @@ import difflib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import plan as P  # atajos de elementos y mapas del largo
-from plan import R, FO, V, BOLETO, cut, photo, pers, imp, serif, note, stamp, arrow, circ, xm, chk, line, path, doodle, paper, L, BAR, strike
+from plan import R, FO, V, BOLETO, cut, photo, pers, imp, serif, note, stamp, arrow, circ, xm, chk, line, path, doodle, paper, L, BAR, strike, REAL
 AUD = P.AUD
 nz = P.nz
 
@@ -48,73 +48,67 @@ TX = lambda k, i=0: f'rico8/texturas/{k}_{i}.jpg'
 SH = {
  1: dict(music=('m_small_suggestion', 0.0), cut_before='suerte', scenes=[
      ('en', TX('fotocopia', 1), [
-         photo(V('008'), 0.05, 560, 470, 940, 600, rot=-2, torn=True, copy=True, enter='none'),
-         cut(BOLETO, '@lotería', 690, 900, h=250, rot=8, enter='tape', tape=True),
-         stamp('LA PRIMERA', '@mujer', 300, 960, size=100, rot=-10)]),
+         cut(R('n_bolas'), 0.0, 560, 560, w=1040, enter='none', out='@mujer', exit='fade'),
+         photo(REAL('adams'), '@mujer', 540, 500, 960, 680, rot=-2),
+         cut(BOLETO, '@lotería', 770, 960, h=260, rot=8, enter='drop'),
+         stamp('LA PRIMERA', '@lotería+0.35', 310, 970, size=100, rot=-8)]),
      ('y', TX('papel_negro', 2), [
-         cut(BOLETO, 0.0, 340, 430, h=260, rot=-6, enter='none'),
-         cut(BOLETO, '@volvió', 420, 520, h=260, rot=11, enter='drop'),
-         circ('@ganar', 420, 520, 300, 190),
-         stamp('OTRA VEZ', '@ganar+0.3', 380, 850, color='yellow', size=96),
-         pers('008', '@evelyn', 700, 1560, 600)]),
+         cut(BOLETO, 0.0, 480, 330, h=380, rot=-6, enter='none', out='@evelyn', exit='fade'),
+         cut(BOLETO, '@volvió', 600, 720, h=380, rot=9, enter='drop', out='@evelyn', exit='fade'),
+         photo(REAL('adams'), '@evelyn', 540, 430, 940, 640, rot=2),
+         cut(R('n_billetes'), '@cinco', 800, 900, h=440, rot=20, enter='drop'),
+         stamp('OTRA VEZ', '@dos', 310, 970, color='yellow', size=110)]),
      ('pero', TX('fieltro_verde', 0), [
-         imp('5 MILLONES', 0.05, 80, 220, 140, hl='yellow'),
-         cut(R('028_a'), 0.2, 320, 620, h=380),
-         cut(R('028_b'), '@apostar', 560, 800, w=300, rot=-8),
-         line('@viajaba', [[640, 380], [760, 560], [700, 640], [880, 860], [820, 940], [990, 1110]], color='orange', w=12),
-         strike('@horas', 60, 230, 620, 210)]),
+         cut(R('028_a'), 0.05, 360, 420, h=680, out='@viajaba', exit='fade'),
+         cut(R('028_b'), '@apostar', 750, 900, w=520, rot=-8, out='@viajaba', exit='fade'),
+         photo(V('033'), '@viajaba', 540, 430, 980, 640, rot=2, off=3),
+         cut(R('005'), '@quedaba', 800, 860, h=560, enter='drop')]),
      ('años', TX('tinta', 2), [
-         photo(V('033'), 0.05, 540, 440, 940, 560, rot=2, copy=True, off=3),
-         cut(R('006'), '@casa', 700, 900, h=330, enter='tape', tape=True),
-         arrow('@casa+0.4', 240, 820, 470, 900, bend=-0.3)]),
+         cut(R('n_billetes'), 0.05, 540, 580, h=960, rot=6, enter='drop', moveAt='@había-0.1', move=[700, -1700], moveDur=1.6, out='@terminó'),
+         cut(R('006'), '@terminó', 540, 640, w=960, enter='tape', tape=True)]),
      ('la', TX('papel_envejecido', 1), [
-         cut(R('034'), 0.0, 800, 640, h=900, enter='fade'),
-         dict(serif('La suerte le tocó la puerta dos veces.', 0.25, 60, 560, 88, 440), caption_off=True, out='@ella')]),
+         cut(R('034'), 0.0, 790, 640, h=900, enter='fade'),
+         dict(serif('La suerte le tocó la puerta dos veces.', 0.25, 60, 560, 92, 440), caption_off=True, out='@ella'),
+         cut(BOLETO, '@apostando', 290, 640, h=260, rot=-7, enter='drop')]),
  ]),
  2: dict(music=('m_mindscape', 0.0), cut_before=None, scenes=[
      ('un', TX('pizarron_verde', 1), [
-         imp('14', '@veces+0.5', 60, 560, 560, color='yellow'),
-         *[cut(BOLETO, f'@catorce+{i * 0.09:.2f}', 700 + (i % 3) * 110, 200 + i * 62, h=130, rot=(i % 3 - 1) * 10, enter='drop') for i in range(14)]]),
+         photo(REAL('mandel'), 0.0, 540, 420, 960, 680, rot=-2, enter='none'),
+         *[cut(BOLETO, f'@catorce+{i * 0.1:.2f}', 126 + (i % 7) * 138, 880 + (i // 7) * 130, h=96, rot=(i % 3 - 1) * 7, enter='drop', sobre=True) for i in range(14)]]),
      ('stefan', TX('papel_negro_arrugado', 1), [
-         cut(R('083'), 0.1, 330, 880, h=420),
-         note('compra todo = ganas', '@cuenta', 90, 260, 70, color='white', out='@si'),
-         note('∑ combinaciones', '@sencilla', 560, 520, 62, color='#cfd8cf', out='@si'),
-         chk('@seguro', 820, 760, 180)]),
+         photo(REAL('mandel_periodico'), 0.05, 540, 380, 900, 640, rot=2, out='@si', exit='fade'),
+         cut(R('083'), '@cuenta', 540, 900, h=440, out='@si', exit='fade'),
+         dict(k='combos', at='@si+0.2', area=[70, 90, 1010, 1100], cols=2, rows=9, dur=2.0, win=dict(i=9, at='@ganas'))]),
      ('en', TX('carton', 0), [
-         path(0.1, P.contorno(P.VA_R, P.proyecta(P.VA_R, (90, 160, 990, 560))), color='ink', w=6, dur=1.0),
-         cut(R('043_a'), '@socios', 330, 860, h=380),
-         cut(R('043_b'), '@imprimió', 730, 930, h=320, rot=3)]),
+         path(0.05, P.contorno(P.VA_R, P.proyecta(P.VA_R, (90, 90, 990, 470))), color='#111111', w=5, dur=0.9, fill='#3a5f8a', fillOp=0.95),
+         cut(R('n_socios'), '@juntó', 540, 690, w=880, enter='slide-l'),
+         cut(R('043_b'), '@imprimió', 270, 990, h=270, enter='slide-l'),
+         cut(R('043_a'), '@millones', 800, 980, h=300, enter='slide-r'),
+         *[cut(BOLETO, f'@mandó+{i * 0.18:.2f}', x, y, h=92, rot=r, enter='drop', sobre=True) for i, (x, y, r) in enumerate([(420, 380, -8), (600, 260, 6), (760, 370, -5), (260, 420, 9), (860, 250, 4), (600, 420, -10)])]]),
      ('el', TX('periodico', 2), [
-         paper(0.05, 540, 460, 900, 420, [BAR(0.05, 40, 30, 820, 40, color='#111111'), L('PREMIO MAYOR', 0.25, 40, 100, 120, hl='@fue'),
-               *[BAR(0.4 + i * 0.05, 40 + (i % 2) * 420, 270 + (i // 2) * 26, 380, 10) for i in range(6)]], paper='#e6dfcf', rot=-2, torn=True),
-         cut(R('058'), '@veintisiete', 790, 900, h=300, enter='drop')]),
+         cut(R('n_billetes'), 0.05, 540, 470, h=860, rot=8, enter='drop'),
+         stamp('PREMIO MAYOR', '@premio', 540, 990, color='yellow', size=130, rot=-5)]),
      ('y', TX('tinta', 0), [
-         cut(R('051'), 0.05, 760, 420, h=420, enter='drop'),
-         stamp('SE ACABÓ', '@reglas', 470, 820, size=120)]),
+         cut(R('051'), 0.05, 600, 340, h=440, enter='drop'),
+         cut(BOLETO, '@loterías', 540, 860, h=460, rot=-5, enter='drop'),
+         stamp('SE ACABÓ', '@reglas', 540, 860, size=170, sobre=True)]),
  ]),
  3: dict(music=('m_not_that_serious', 4.0), cut_before='cerrar', scenes=[
      ('en', TX('periodico', 3), [
-         photo(V('061'), 0.05, 540, 470, 960, 600, rot=-2, copy=True, off=1),
-         stamp('2019', '@película', 300, 920, color='yellow', size=110)]),
+         photo(REAL('campbell_cheque'), 0.0, 540, 360, 980, 560, rot=-2, enter='none'),
+         photo(REAL('campbell_mesa'), '@premio', 540, 870, 860, 500, rot=2)]),
      ('y', TX('papel_negro', 3), [
-         cut(R('007'), 0.0, 340, 330, w=460, enter='drop'),
-         doodle('cape', '@capa', 380, 780, 440, color='white'),
-         doodle('glove', '@guantes', 780, 680, 220, color='white'),
-         doodle('glove', '@guantes+0.2', 900, 760, 220, color='white', rot=10)]),
+         photo(REAL('campbell_mesa'), 0.0, 540, 590, 980, 960, rot=-1, pos='38% 50%', kb=0.4),
+         circ('@guantes', 540, 880, 250, 120, w=14)]),
      ('parece', TX('papel_verde', 2), [
-         cut(R('034'), 0.0, 820, 620, h=880, enter='none'),
-         pers('047', 0.3, 470, 720, 760),
-         note('primo', '@primos+0.9', 80, 230, 80),
-         note('otro primo', '@conocías+0.4', 120, 370, 72),
-         note('¿y este?', '@conocías+1.0', 90, 1040, 72, color='yellow')]),
+         pers('047', 0.05, 310, 680, 860),
+         cut(R('n_billetes'), '@tenía', 810, 620, h=820, rot=6, enter='drop', out='@repente', exit='fade'),
+         cut(R('n_chisme'), '@salen', 760, 720, h=780, enter='slide-r')]),
      ('llaman', TX('fotocopia', 3), [
-         cut(R('003'), 0.0, 260, 330, w=560, rot=20, enter='slide-l'),
-         note('$$$', 0.3, 420, 150, 72, paper='postit', rot=-4),
-         cut(R('003'), '@préstamo', 820, 640, w=560, rot=-160, enter='slide-r'),
-         note('te lo pago el lunes', '@préstamo+0.3', 470, 470, 58, paper='kraft', rot=3),
-         cut(R('003'), '@emergencia', 340, 960, w=560, rot=30, enter='slide-b'),
-         note('es urgente', '@emergencia+0.3', 560, 800, 64, paper='postit', rot=-3)]),
-     ('por', TX('tinta', 1), [pers('067', 0.1, 420, 760, 760, once=True, len=4)]),
+         dict(k='phone', at=0.0, x=540, y=620, h=1040, wr=0.72, tz=1.45, rot=-2, enter='none', title='Primos y tíos', sub='37 participantes', msgs=[
+             dict(who='Primo Beto', msg='¿Le entras conmigo?', at='@negocio'), dict(who='Cuñado', msg='Te lo pago el lunes', at='@préstamo'),
+             dict(who='Tía Lety', msg='Es urgente, mijo', at='@emergencia'), dict(who='Tía Lety', msg='Otra vez yo…', at='@acaba-0.3')])]),
+     ('por', TX('tinta', 1), [pers('067', 0.1, 540, 640, 900, once=True, len=4)]),
  ]),
 }
 
@@ -145,12 +139,13 @@ def build(n):
         out = []
         for e in els:
             e = json.loads(json.dumps(e))
-            for f in ('at', 'out', 'grow'):
+            for f in ('at', 'out', 'grow', 'moveAt'):
                 if f in e and not isinstance(e[f], bool): e[f] = when(e[f])
             if e['k'] == 'paper':
                 for l in e['lines']:
                     l['at'] = when(l.get('at', 0))
                     if 'hl' in l: l['hl'] = when(l['hl'])
+            for q in e.get('msgs', []) + ([e['win']] if e['k'] == 'combos' else []): q['at'] = when(q['at'])
             if e['k'] == 'serif' and e.pop('sync', False):
                 e['times'] = [round(e['at'] + j * 0.3, 2) for j in range(len(e['text'].split()))]
             out.append(e)
@@ -182,21 +177,20 @@ def mini(bg, els):
 MINIS = {
  # título: «Ganó la lotería DOS veces seguidas… y terminó en una casa rodante»
  'Short1': mini(TX('tinta', 3), [
-     cut(BOLETO, 0, 600, 520, h=380, rot=-9, enter='none'), cut(BOLETO, 0, 690, 700, h=380, rot=12, enter='none', tape=True),
-     cut(R('028_b'), 0, 300, 1020, w=360, rot=-12, enter='none'),
-     imp('¿Y LA', 0, 70, 1260, 190, color='white'), imp('TERCERA?', 0, 70, 1460, 210, hl='yellow'),
-     circ(0, 690, 700, 330, 230, color='orange', dur=0.01)]),
+     photo(REAL('adams'), 0, 540, 420, 980, 680, rot=-2, enter='none'),
+     cut(BOLETO, 0, 330, 930, h=330, rot=-9, enter='none'), cut(BOLETO, 0, 750, 960, h=330, rot=8, enter='none'),
+     imp('¿Y LA', 0, 70, 1290, 200, color='white'), imp('TERCERA?', 0, 70, 1510, 230, hl='yellow')]),
  # título: «Este hombre se ganó la lotería 14 veces… con matemáticas»
  'Short2': mini(TX('pizarron_verde', 2), [
-     *[cut(BOLETO, 0, 560 + (i % 3) * 140, 240 + i * 70, h=150, rot=(i % 3 - 1) * 11, enter='none') for i in range(8)],
-     cut(R('083'), 0, 330, 640, h=560, rot=-6, enter='none'),
-     imp('CERO', 0, 70, 1180, 230, color='white'), imp('SUERTE', 0, 70, 1420, 250, hl='orange', hlInk='#111111'),
-     strike(0, 60, 1440, 760, 1400, color='yellow', w=16, dur=0.01)]),
+     photo(REAL('mandel'), 0, 540, 430, 980, 700, rot=-2, enter='none'),
+     *[cut(BOLETO, 0, 640 + (i % 2) * 230, 860 + (i // 2) * 130, h=150, rot=(i % 3 - 1) * 8, enter='none') for i in range(6)],
+     cut(R('083'), 0, 300, 960, h=460, rot=-6, enter='none'),
+     imp('CERO', 0, 70, 1330, 230, color='white'), imp('SUERTE', 0, 70, 1570, 250, hl='orange', hlInk='#111111')]),
  # título: «Fue a cobrar la lotería disfrazado… y tenía razón»
  'Short3': mini(TX('fotocopia', 0), [
-     cut(R('007'), 0, 560, 560, w=820, rot=-6, enter='none'),
-     doodle('question', 0, 900, 300, 200, color='yellow', dur=0.01),
-     imp('NADIE', 0, 70, 1160, 200, color='white'), imp('DEBE SABER', 0, 70, 1390, 170, hl='yellow')]),
+     photo(REAL('campbell_mesa'), 0, 540, 600, 1000, 1040, rot=-2, pos='38% 50%', enter='none'),
+     circ(0, 560, 545, 190, 230, w=18, dur=0.01),
+     imp('NADIE', 0, 70, 1290, 220, color='white'), imp('DEBE SABER', 0, 70, 1520, 200, hl='yellow')]),
 }
 
 

@@ -10,7 +10,7 @@
 - Texto blanco con contorno negro. La palabra que se dice va en amarillo `#f6d208`.
 - Van entre el 61 % y el 68 % de la altura, fuera de los botones de YouTube.
 
-**Estilo:** el mismo del largo (editorial). Fondo negro con textura en cada escena y nunca la misma dos veces seguidas, grano encima de todo, recortes con contorno blanco pegados con cinta, composición asimétrica y corte directo. Los recursos se reutilizan del largo, con los mismos nombres de `06_recursos.md`. Los textos, sellos y doodles los hago yo.
+**Estilo:** el mismo del largo (editorial). Fondo negro con textura en cada escena y nunca la misma dos veces seguidas, grano casi invisible, recortes con contorno blanco pegados con cinta, elementos grandes y bien acomodados, y corte directo. Los recursos se reutilizan del largo, con los mismos nombres de `06_recursos.md`. Los textos, sellos y doodles los hago yo.
 
 **Miniatura:** una portada diseñada por short, con el estilo del video. Se entrega en la Fase 2.
 
@@ -38,11 +38,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Fondo | Qué se ve (vertical) | Recursos (del largo) | Lo hago yo | Sonido |
 |---|---|---|---|---|---|
-| 0:00–0:05 | fotocopia | Arriba a la izquierda, la tómbola en un recorte de papel rasgado. Cae el boleto pegado con cinta | `escena_008.mp4`, `recorte_001.png` | sello «1985» en naranja | tómbola, cinta adhesiva |
-| 0:05–0:10 | papel negro | Un segundo boleto cae encima del primero, un poco chueco. Abajo a la derecha, el personaje brinca | `recorte_001.png`, `personaje_008.gif` | sello «OTRA VEZ» y un círculo amarillo a mano | sello de goma |
-| 0:10–0:16 | fieltro verde | Tercio izquierdo: fichas apiladas y dados que ruedan. Una línea de marcador baja en zigzag hacia la derecha | `recorte_028_a.png`, `recorte_028_b.png` | la línea en zigzag y la cifra «5 MILLONES» que se va tachando | fichas, marcador |
-| 0:16–0:23 | tinta | El malecón de noche como fotocopia, pegado con cinta. Luego entra la casa rodante abajo a la derecha | `escena_033.mp4`, `recorte_006.png` | nota en Caveat «casa rodante» con flecha | ambiente de malecón, papel |
-| 0:23–0:32 | papel envejecido (color: papel envejecido, para el tono de recuerdo triste) | La puerta vieja entreabierta en el tercio derecho, sola, con mucho espacio negativo | `recorte_034.png` | la frase final en serif editorial, palabra por palabra al lado de la puerta | tres golpes suaves en madera; silencio al final |
+| 0:00–0:05 | fotocopia | Las bolas de lotería y luego la foto real de Evelyn Adams. Cae el boleto | `recorte_n_bolas.png`, `adams.jpg`, `recorte_001.png` | sello «LA PRIMERA» | tómbola, sello |
+| 0:05–0:13 | papel negro | Un segundo boleto cae sobre el primero. Vuelve la foto de Evelyn y entran los billetes | `recorte_001.png`, `adams.jpg`, `recorte_n_billetes.png` | sello «OTRA VEZ» | papel, sello |
+| 0:13–0:20 | fieltro verde | Fichas y dados grandes. Luego, el malecón de Atlantic City y un reloj de arena por las horas de juego | `recorte_028_a.png`, `recorte_028_b.png`, `escena_033.mp4`, `recorte_005.png` | — | papel, cinta |
+| 0:20–0:26 | tinta | Los billetes salen volando y entra la casa rodante, grande y al centro | `recorte_n_billetes.png`, `recorte_006.png` | — | papel, cinta |
+| 0:26–0:32 | papel envejecido | La puerta vieja, sola. Al final, un boleto más | `recorte_034.png`, `recorte_001.png` | la frase final en serif, al ritmo de la voz | tres golpes en madera; silencio al final |
 
 ---
 
@@ -66,11 +66,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Fondo | Qué se ve (vertical) | Recursos (del largo) | Lo hago yo | Sonido |
 |---|---|---|---|---|---|
-| 0:00–0:05 | pizarrón verde | Catorce boletos pequeños caen uno tras otro en el tercio derecho | `recorte_001.png` | la cifra «14» enorme en Anton, a la izquierda | papel que cae, en ráfaga |
-| 0:05–0:11 | papel negro arrugado | La calculadora vieja abajo a la izquierda. Fórmulas a mano que se escriben alrededor | `recorte_083.png` | fórmulas en Caveat con gis blanco; nota «todas las combinaciones» | gis, teclas de calculadora |
-| 0:11–0:18 | cartón (color: cartón, por las cajas de boletos) | Las cajas de cartón llenas de boletos y la impresora vieja que escupe papel | `recorte_043_a.png`, `recorte_043_b.png` | un mapa de Virginia dibujado con puntos que se encienden | impresora de matriz de puntos |
-| 0:18–0:22 | periódico | Titular de periódico inventado con el premio. La moneda dorada cae en el tercio derecho | `recorte_058.png` | titular «27 MILLONES» resaltado con marcador amarillo | caja registradora |
-| 0:22–0:28 | tinta | El mazo de juez golpea arriba a la derecha | `recorte_051.png` | sello «REGLAS NUEVAS» en naranja, en el golpe del mazo | mazo y sello, juntos |
+| 0:00–0:06 | pizarrón verde | La foto real de Stefan Mandel y catorce boletos que caen uno tras otro | `mandel.jpg`, `recorte_001.png` | — | papel en ráfaga |
+| 0:06–0:14 | papel negro arrugado | Mandel y su calculadora. Luego, una pared de combinaciones que se llena hasta la ganadora | `mandel_periodico.jpg`, `recorte_083.png` | la pared de combinaciones | papel, marcador |
+| 0:14–0:21 | cartón | El mapa de Virginia, los socios, la impresora y las cajas. Los boletos caen sobre el estado | `recorte_n_socios.png`, `recorte_043_a.png`, `recorte_043_b.png` | el mapa | impresora |
+| 0:21–0:24 | periódico | Los billetes del premio, al centro | `recorte_n_billetes.png` | sello «PREMIO MAYOR» | caja registradora, sello |
+| 0:24–0:31 | tinta | El mazo de juez, un boleto grande y el sello encima | `recorte_051.png`, `recorte_001.png` | sello «SE ACABÓ» | mazo, sello |
 
 ---
 
@@ -94,11 +94,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Fondo | Qué se ve (vertical) | Recursos (del largo) | Lo hago yo | Sonido |
 |---|---|---|---|---|---|
-| 0:00–0:06 | periódico | Fotógrafos de prensa con flash, como fotocopia pegada con cinta en la mitad de arriba | `escena_061.mp4` | sello «2019 · JAMAICA» | sala de prensa, cámaras |
-| 0:06–0:11 | papel negro | El antifaz negro cae en el tercio izquierdo. Se dibujan a mano una capa y unos guantes | `recorte_007.png` | doodles blancos de la capa y los guantes | lápiz sobre papel |
-| 0:11–0:18 | papel verde | El personaje se asoma por la puerta entreabierta, a la derecha | `personaje_047.png`, `recorte_034.png` | notas en Caveat que van apareciendo: «primo», «otro primo» | golpes en la puerta |
-| 0:18–0:24 | fotocopia | Manos que piden dinero entran desde los bordes, cada una con su etiqueta | `recorte_003.png` | etiquetas en Caveat: «negocio seguro», «préstamo», «emergencia» | papel, cinta adhesiva |
-| 0:24–0:31 | tinta | El personaje se cierra la boca con un cierre y guiña un ojo, abajo a la izquierda | `personaje_067.gif` | nada más: la escena se queda casi vacía | cierre de chamarra; silencio |
+| 0:00–0:07 | periódico | Las fotos reales de A. Campbell: con su cheque y firmando, con la máscara puesta | `campbell_cheque.jpg`, `campbell_mesa.jpg` | — | cámaras |
+| 0:07–0:10 | papel negro | La foto de cerca y un círculo amarillo en los guantes | `campbell_mesa.jpg` | círculo a mano | marcador |
+| 0:10–0:19 | papel verde | El personaje se asoma por la puerta. Llega el dinero y, luego, dos conocidas muy sorprendidas | `personaje_047.png`, `recorte_n_billetes.png`, `recorte_n_chisme.png` | — | golpes en la puerta |
+| 0:19–0:26 | fotocopia | Un celular con el grupo de la familia: llega un favor tras otro | — | el celular y sus mensajes | avisos de mensaje |
+| 0:26–0:32 | tinta | El personaje, grande y al centro, se cierra la boca con un cierre y guiña un ojo | `personaje_067.webm` | — | cierre de chamarra; silencio |
 
 ---
 
@@ -106,5 +106,5 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 - Los textos de los shorts salen del guion largo, contados de nuevo para que funcionen solos.
 - Los nombres de archivo coinciden con los de `06_recursos.md`.
 - El texto de las escenas no repite lo que dicen los subtítulos en ese momento.
-- En el short 3 no se muestra la máscara de la película (tiene derechos): uso un antifaz genérico.
+- En el short 3 salen las fotos reales del ganador disfrazado (cambio de diciembre 2026, igual que en el largo). De dónde salió cada foto: `06_recursos.md`, «Fotos reales».
 - Los tres guiones pasan la revisión automática (`scripts/estilo/revisar_guion.py`).

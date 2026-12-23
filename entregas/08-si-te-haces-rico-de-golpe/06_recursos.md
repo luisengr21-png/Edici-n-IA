@@ -15,7 +15,7 @@ La mayoría de las cosas son **recortes en PNG sin fondo**; los videos son pocos
 - **Recortes:** PNG **sin fondo**, de buena calidad (1000 px o más del lado largo). Si solo lo encuentras con fondo, mándalo así y yo se lo quito. El contorno blanco se lo pongo yo.
 - **Pinturas:** antiguas y de **dominio público** (de autores que murieron hace más de 70 años). Horizontales, 1920 px o más.
 - **Fotos y videos:** horizontales, 1920×1080 o más; los videos de 5 a 15 s. Nada de tomas genéricas de relleno: cada una dice algo de la narración.
-- **Sin logos ni marcas** reales, sin personajes de películas o caricaturas y sin caras de famosos. Personas comunes sí.
+- **Sin logos ni marcas** reales, sin personajes de películas o caricaturas, salvo las fotos reales que pidió el creador (sección «Fotos reales»).
 
 **Total:** 11 apariciones del personaje · 42 recortes · 3 pinturas · 5 fotos · 5 videos. Las fuentes y texturas están en `08_fuentes_y_texturas.md`.
 
@@ -128,5 +128,61 @@ Pocos y con intención: cada uno muestra algo que la narración necesita.
 - Todos los textos en pantalla, con las tres letras del video.
 - Los sellos, las flechas, los círculos, los subrayados, los tachones, las X y los doodles con línea blanca o amarilla.
 - Las gráficas, los mapas, las líneas de tiempo y el marcador del Melate, en estilo motion graphics.
-- El contorno blanco de los recortes, la cinta adhesiva, las orillas rasgadas y la capa de grano y polvo.
+- El contorno blanco de los recortes, la cinta adhesiva y las orillas rasgadas.
 - La voz, la música, los efectos y los subtítulos de los shorts.
+
+## Fotos reales (versión corregida)
+
+Las pediste para que se vea a la persona, la empresa o el avión de verdad. No son de Envato: cada una tiene dueño, y aquí queda de dónde salió.
+
+| Archivo | Qué es | De dónde salió | Escena(s) |
+|---|---|---|---|
+| `bud.png` | William «Bud» Post | cuadro de un video de YouTube (rSCAqnMejWw / cWGLEAjQimE). El dueño original de la foto de prensa no está confirmado y la versión a color parece retocada | 4, 5, 6, 50, 53, 94, 95 |
+| `adams.jpg` | Evelyn Adams | bnldata.com.br («Reprodução») | 6, 31 |
+| `mandel.jpg` | Stefan Mandel en su oficina | allthatsinteresting.com / thehustle.co | 41, 44 |
+| `mandel_periodico.jpg` | Stefan Mandel, foto de periódico | mymodernmet.com / thehustle.co | 42 |
+| `jack.jpg` | Jack Whittaker | NBC News (foto de AP) | 60, 61, 63 |
+| `campbell_cheque.jpg` | A. Campbell con su cheque, Jamaica | CBS News / Global News (foto de Supreme Ventures) | 7, 73 |
+| `campbell_mesa.jpg` | A. Campbell firmando, Jamaica | CBS News / Global News (foto de Supreme Ventures) | 7, 73, 74 |
+| `castro.jpg` | Edwin Castro | miniatura de un video de YouTube (nrIZh9ilJZc) | 69 |
+| `castro_pesca.jpg` | Edwin Castro pescando | cuadro de un video de YouTube (gE9jXifPYig) | 70 |
+| `avion.jpg` | Avión presidencial de México | Wikimedia Commons, Presidencia de la República Mexicana, licencia CC BY 2.0 | 71 |
+| `luxo.jpg` | La lamparita de Pixar (escultura en Hong Kong) | Wikimedia Commons, «Luxo Jr in Pixar Fest Hong Kong 2021», licencia CC BY-SA 4.0 | 91 |
+| `jobs.jpg` | Steve Jobs, 1984 | Wikimedia Commons, foto de Bernard Gotfryd | 90, 92 |
+| `apple.png` | Logo de Apple | Wikimedia Commons (marca registrada) | 90, 92 |
+| `disney.png` | Logo de Disney | Wikimedia Commons (marca registrada) | 92 |
+
+## Recursos nuevos de Envato (versión corregida)
+
+Descargados por mí con el conector, con la licencia del proyecto «¿Y si te haces rico de golpe?».
+
+| ✓ | Archivo | Qué es | En Envato | Escena(s) |
+|---|---|---|---|---|
+| ☑ | `recorte_n_sicario.png` | Hombre encapuchado con un arma | [abrir](https://app.envato.com/photos/a3d588ed-f15f-4361-89e2-f6199de4b48a) | 4, 52, 53, 63 |
+| ☑ | `recorte_n_renuncia.png` | Hombre que renuncia, con sus cosas en una caja | [abrir](https://app.envato.com/photos/f75e51af-dfa9-4a1d-b290-f28c4f6760da) | 9 |
+| ☑ | `foto_n_llaves.jpg` | Pareja que recibe las llaves de su casa | [abrir](https://app.envato.com/photos/943975e8-ff3a-48d6-82e0-02e48a9395c9) | 9 |
+| ☑ | `foto_n_privado.jpg` | Sala privada de un casino | [abrir](https://app.envato.com/photos/7281f6a7-6edf-4df4-8726-470ce7619671) | 39 |
+| ☑ | `recorte_n_pesos.png` | Billetes mexicanos | [abrir](https://app.envato.com/photos/4841b8ab-4640-49af-aedb-46d2f3f7b742) | 12, 21 |
+| ☑ | `recorte_n_tia.png` | Señora mayor con los brazos abiertos (la tía) | [abrir](https://app.envato.com/photos/19a5fd06-d075-4f45-b60b-2bd3ad72795d) | 47 |
+| ☑ | `recorte_n_diana.png` | Tiro al blanco de verdad | [abrir](https://app.envato.com/photos/842e29ed-d138-4d95-8a00-49fbe3ce43ed) | 49 |
+| ☑ | `recorte_n_dolar.png` | Billete de un dólar | [abrir](https://app.envato.com/photos/72c207ba-5679-4dcc-ba8a-c75555d2a7a8) | 11, 50, 65 |
+| ☑ | `foto_n_quema.jpg` | Dinero que se quema | [abrir](https://app.envato.com/photos/d9caf081-e9c2-4539-999e-944115857f1f) | 23, 53 |
+| ☑ | `recorte_n_regalo.png` | Caja de regalo real | [abrir](https://app.envato.com/photos/8ef6c69e-3a4d-4974-9a01-3b4b246a057f) | 59 |
+| ☑ | `recorte_n_arbol.png` | Árbol de Navidad | [abrir](https://app.envato.com/photos/5ff7fee9-40b4-4caa-a7ce-7f15010ac890) | 60 |
+| ☑ | `recorte_n_celular.png` | Mano con celular (no se usó: el celular del video lo hice yo) | [abrir](https://app.envato.com/photos/e222d42b-45c6-413d-87f5-b13742f13736) | — |
+| ☑ | `recorte_n_billetes.png` | Billetes de cien dólares cayendo | [abrir](https://app.envato.com/photos/cfcdf0b2-8c58-4dff-94ff-10430bfc7f8f) | 4, 11, 13, 17, 26, 43, 52, 59, 61, 65, 81, 94, 95, 96 |
+| ☑ | `recorte_n_bolas.png` | Bolas doradas de lotería | [abrir](https://app.envato.com/photos/44d9d7ca-2e16-42e7-a527-09a713bc3dfa) | 11, 12, 14, 16, 41 |
+| ☑ | `recorte_n_socios.png` | Seis socios de pie | [abrir](https://app.envato.com/photos/f771a08d-4507-4f8d-b2db-948806a84adc) | 23, 43 |
+| ☑ | `foto_n_casa_sola.jpg` | Casa de adobe abandonada | [abrir](https://app.envato.com/photos/8eec8909-2168-4bcf-813f-56510d89256b) | 72 |
+| ☑ | `recorte_n_familia.png` | Familia de espaldas con maletas | [abrir](https://app.envato.com/photos/8dc7a775-135a-4682-a463-9039570112af) | 72 |
+| ☑ | `foto_n_armados.jpg` | Siluetas de un grupo armado | [abrir](https://app.envato.com/photos/4c03da7c-0fb2-4049-ae8e-fe9807062d2d) | 72 |
+| ☑ | `recorte_n_uno.png` | Globo dorado con forma de 1 | [abrir](https://app.envato.com/photos/fa52291b-2c01-463d-a3b4-a1343a3a6eae) | 89 |
+| ☑ | `recorte_n_chisme.png` | Dos amigas sorprendidas viendo un celular | [abrir](https://app.envato.com/photos/220b0d9a-4f6a-4e16-9f70-9fb4225f57d4) | 20, 68 |
+| ☑ | `recorte_n_sol.png` | Sol con llamaradas | [abrir](https://app.envato.com/photos/6db4d80d-e820-44c3-807e-7a4f70dcfd50) | 96 |
+| ☑ | `recorte_n_sol (primera opción, no se usó)` | Sol liso | [abrir](https://app.envato.com/photos/a39a179a-7c39-4033-9ac8-0ba43ed7c8f7) | — |
+| ☑ | `recorte_n_tio.png` | Señor de rancho (el tío) | [abrir](https://app.envato.com/photos/8aef88e3-c99d-4268-9ba7-37de3316d8b1) | 12 |
+| ☑ | `recorte_n_ratonera.png` | Ratonera con dinero | [abrir](https://app.envato.com/photos/5df9817d-104a-4d63-8581-25967b0272a6) | 26, 50 |
+| ☑ | `foto_n_boletos.jpg` | Boletos de lotería | [abrir](https://app.envato.com/photos/8a8091ba-6256-4c43-8a55-3cfbe52702a4) | — |
+| ☑ | `foto_n_patrulla.jpg` | Patrulla de noche | [abrir](https://app.envato.com/photos/dec541a3-be49-4915-9b5d-cc1baef9b595) | 62, 63 |
+
+**Ya no se usan en el largo:** `recorte_010.png`, `recorte_011.png`, `recorte_012.png`, `recorte_026.png`, `recorte_068.png`, `recorte_090.png`.

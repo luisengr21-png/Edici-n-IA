@@ -40,16 +40,16 @@ Cuéntame en los comentarios: si mañana te toca a ti, ¿a quién se lo contarí
 
 #Melate #GanarLaLoteria #Dinero #FinanzasPersonales #Curiosidades
 
-⏱️ Capítulos (aproximados; se ajustan al grabar la voz)
+⏱️ Capítulos
 0:00 Dos dólares con cuarenta y seis centavos
-1:15 Lo que nadie te dice del premio
-3:28 Trampa 1: la mesa de juego
-5:43 Trampa 2: la fila afuera de tu casa
-6:47 Trampa 3: presumir
-8:11 El instructivo que no viene en el boleto
-11:08 Nadie le dio el instructivo
+1:11 Lo que nadie te dice del premio
+3:15 Trampa 1: la mesa de juego
+5:27 Trampa 2: la fila afuera de tu casa
+6:26 Trampa 3: presumir
+7:46 El instructivo que no viene en el boleto
+10:27 Nadie le dio el instructivo
 
-> Narración generada con IA (ElevenLabs). Música y efectos de sonido: Epidemic Sound. Imágenes y clips: material con licencia del creador.
+> Narración generada con IA (ElevenLabs). Música y efectos de sonido: Epidemic Sound. Imágenes y clips: Envato, con licencia del creador. Fotos de prensa: de sus respectivos dueños, usadas con fines informativos. Avión presidencial: Presidencia de la República Mexicana (CC BY 2.0). Luxo Jr. en Hong Kong: Wikimedia Commons (CC BY-SA 4.0). Steve Jobs: Bernard Gotfryd.
 
 ---
 
