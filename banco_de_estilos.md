@@ -170,7 +170,7 @@ Son solo para estudiar: nunca se usan como material ni se repite su escena, text
 
 ## Lo que he aprendido de sus decisiones
 
-_Todavía no hay miniaturas elegidas._
+El dueño pidió **no** sacar conclusiones de lo que le gusta. Aquí no se anotan gustos ni motivos, y no se le preguntan. En `historial.md` solo se marca qué opción eligió, para cumplir las reglas de variedad.
 
 ## Índice de archivos
 
