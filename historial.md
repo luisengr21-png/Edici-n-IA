@@ -6,6 +6,9 @@ Una fila por opción entregada, de la más reciente a la más antigua. Las regla
 
 | Fecha | Canal | Video y opción | Familia de estilo | Composición | Dominante y acento | Elemento principal | Encuadre | Luz | Tipografía | Texturas y efectos | Emoción | Foto o recorte protagonista | Elegida |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | Canal principal | La riqueza de otros · opción 4, mismo sueldo | Comparación y niveles | Persona al centro partida por una línea; objetos a los lados | Verde; gris y amarillo | Persona mitad en blanco y negro, mitad a color | Casi cuerpo completo, de frente | Pareja de estudio | Passion One | Cemento, pared lisa | Alivio, sorpresa | Hombre de polo a rayas en sillón gris |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · opción 5, tus mayordomos (arriesgada, sin texto) | Escena surrealista (collage) | Sofá al centro, cuatro bandejas desde las orillas | Coral; amarillo | Manos con guante que sirven bandejas | General, de frente | Suave, desde arriba | Sin texto | Pared descarapelada, metal | Humor, comodidad | Mujer acostada en sofá amarillo |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · opción 6, la cartera sillón | Creador con utilería (escala imposible) | Texto arriba, cartera en diagonal que llena el ancho | Amarillo; café rojizo | Cartera gigante usada como sillón | Cuerpo completo | De estudio | Bagel Fat One | Cuero, costuras | Relajo, humor | Hombre recostado con celular |  |
 | 2026-12-26 | Canal principal | La riqueza de otros · opción 1, la rueda de reconocimiento | Retrato cinematográfico con contexto | Cuatro personas en fila, letrero abajo a la izquierda | Gris verdoso; negro y blanco | Fila de sospechosos trajeados | Plano medio, de frente | Dura, desde arriba | Barlow Condensed | Bloque pintado, letrero de ranuras | Sospecha, humor | Cuatro hombres de traje con maletín |  |
 | 2026-12-26 | Canal principal | La riqueza de otros · opción 2, el mosquito de oro (arriesgada, sin texto) | Escena surrealista (macro) | Mosquito al centro-izquierda, aire a la derecha | Durazno; dorado | Mosquito con la panza llena de monedas | Macro | Natural, desde arriba a la izquierda | Sin texto | Piel, vidrio, metal | Asco, enojo | Mosquito picando |  |
 | 2026-12-26 | Canal principal | La riqueza de otros · opción 3, el libro baleado | Objeto-símbolo dramático | Libro inclinado que llena el alto del cuadro | Rojo; verde botella y dorado | Libro con dedicatoria y agujero de bala | Cenital de producto | De estudio, desde arriba a la izquierda | Abril Fatface grabada en dorado | Tela vieja, papel roto | Ironía, tensión | Libro verde antiguo |  |
@@ -28,6 +31,15 @@ Tres por miniatura: A búsqueda, B curiosidad, C atrevido. Antes de escribir nue
 
 | Fecha | Canal | Video y opción | Título | Estructura | Recomendado | Elegido |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Canal principal | La riqueza de otros · 4A | Por qué vives con más comodidades que en 1990 | Por qué |  |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 4B | Algo subió tu nivel de vida y no fue tu jefe | Causa descartada | Sí |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 4C | Eres más rico que en 1990, aunque tu cuenta diga que no | Afirmación con pero |  |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 5A | Cómo la competencia entre empresas te hace la vida más fácil | Cómo |  |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 5B | Hay gente peleándose por atenderte y ni te enteras | Situación que no ves | Sí |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 5C | Tienes lujos que un millonario de 1983 no podía comprar | Comparación con el pasado |  |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 6A | Qué es el nivel de vida y por qué no es solo dinero | Definición |  |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 6B | Casi 4,000 dólares costaba en 1983 lo que traes en la mano | Dato histórico | Sí |  |
+| 2026-12-26 | Canal principal | La riqueza de otros · 6C | Tu saldo no cuenta toda la historia de tu riqueza | Corrección |  |  |
 | 2026-12-26 | Canal principal | La riqueza de otros · 1A | Ricos que aportan o se aprovechan: cómo distinguirlos | Cómo distinguir |  |  |
 | 2026-12-26 | Canal principal | La riqueza de otros · 1B | La pregunta que delata de dónde salió una fortuna | Pieza que revela | Sí |  |
 | 2026-12-26 | Canal principal | La riqueza de otros · 1C | Ni todos los ricos son villanos ni todos merecen aplauso | Doble negación |  |  |
