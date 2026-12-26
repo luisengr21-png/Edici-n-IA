@@ -30,10 +30,35 @@ Las fotos de Envato están licenciadas para el proyecto "No es pereza, es burnou
 | Papelitos amarillos y ojos dibujados, puestos sobre los de la foto | Hechos con código | Propio |
 | Pared de notas, sombras, grano | Hechos con código | Propio |
 
+## Opción 4: la palabra que aplasta
+
+| Elemento | De dónde sale | Licencia |
+|---|---|---|
+| Hombre boca abajo en el sofá | [Envato](https://app.envato.com/photos/609ff8a7-fe23-4ec7-a0d2-73e8e50fe28d) | Envato, proyecto |
+| Tipografía Anton (convertida en letras 3D) | [Google Fonts](https://fonts.google.com/specimen/Anton) | SIL Open Font License |
+| Letras de metal, óxido, sombras, hundimiento del sofá, grano | Hechos con código | Propio |
+
+## Opción 5: la cama quemada
+
+| Elemento | De dónde sale | Licencia |
+|---|---|---|
+| Colchón visto desde arriba | [Envato](https://app.envato.com/photos/a09d6746-3d8f-43cc-a0b0-4c196649f7ee) | Envato, proyecto |
+| Silueta, calcada de un hombre acostado (la foto no aparece) | [Envato](https://app.envato.com/photos/1fb0022c-4b71-4fc0-b8e8-b7496cbdb9e7) | Envato, proyecto |
+| Quemadura, ceniza, brasas, grano | Hechos con código | Propio |
+
+## Opción 6: sin cuerda
+
+| Elemento | De dónde sale | Licencia |
+|---|---|---|
+| Hombre de espaldas | [Envato](https://app.envato.com/photos/a07d1f35-0613-438f-a874-f5401e3e4e6e) | Envato, proyecto |
+| Llave de cuerda | [Envato](https://app.envato.com/photos/a5127c26-c80a-4aac-bf9c-18900b57aa72) | Envato, proyecto |
+| Tipografía Anton | [Google Fonts](https://fonts.google.com/specimen/Anton) | SIL Open Font License |
+| Fondo, orificio de latón, sombras, grano | Hechos con código | Propio |
+
 ## Créditos
 
 **Ninguno es obligatorio.**
 
 ## Inteligencia artificial
 
-**Ningún elemento fue generado con IA** y no se gastaron créditos. Un programa de recorte automático separó el pan y al hombre de los papelitos del fondo. Los rostros y los cuerpos no se modificaron: solo cambian el tamaño, la luz y el color.
+**Ningún elemento fue generado con IA** y no se gastaron créditos. Un programa de recorte automático separó el pan y al hombre de los papelitos del fondo. Los rostros no se modificaron. En la opción 4, el sofá y la persona se hunden un poco por el peso y el pie levantado queda tapado; es un ajuste hecho a mano, sin IA.

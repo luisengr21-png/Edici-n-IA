@@ -70,3 +70,65 @@ Video: **No es pereza, es burnout** · 2026-12-26
 | Si antes tenías ganas y ahora no, esto no es flojera | Sin usar: es un contraste, igual que el último título elegido |
 | Las 5 etapas del burnout (la 2 casi nadie la nota) | Sin usar: ninguna de las tres imágenes habla de etapas |
 | El burnout no llega de golpe: avanza así | Mejorado como 2B |
+
+---
+
+# Segunda ronda
+
+## Opción 4 – La palabra que aplasta
+
+- La miniatura dice: el insulto pesa más que el propio cansancio.
+- Al título le toca decir: qué se saltaron quienes juzgaron.
+
+| | Título | Estructura | Caracteres |
+|---|---|---|---|
+| A | 6 señales de burnout que pasan por falta de voluntad | Número real | 52 |
+| B | Lo que nadie te preguntó antes de juzgarte | Omisión | 42 |
+| C | Estar agotado no es un defecto de carácter | Afirmación que contradice | 42 |
+
+**El mejor para esta miniatura:** B, "Lo que nadie te preguntó antes de juzgarte": la imagen muestra la etiqueta y el título, la pregunta que faltó.
+
+## Opción 5 – La cama quemada (arriesgada, sin texto)
+
+- La miniatura dice: alguien se quemó justo donde debía descansar. Intriga, pero no explica.
+- Al título le toca decir: qué problema es, en palabras claras.
+
+| | Título | Estructura | Caracteres |
+|---|---|---|---|
+| A | Por qué el burnout no se quita con dormir | Explicación | 41 |
+| B | ¿Desde cuándo despertar te cuesta tanto? | Pregunta concreta | 40 |
+| C | Descansas todo el día y sigues igual de agotado | Situación reconocible | 47 |
+
+**El mejor para esta miniatura:** A, "Por qué el burnout no se quita con dormir": le pone nombre a la imagen y tiene la palabra que la gente busca.
+
+## Opción 6 – Sin cuerda
+
+- La miniatura dice: una persona se detuvo como un juguete que ya nadie gira.
+- Al título le toca decir: en qué se le fue la energía.
+
+| | Título | Estructura | Caracteres |
+|---|---|---|---|
+| A | Despersonalización: cuando vives en piloto automático | Definición | 53 |
+| B | La etapa del burnout que pasa y no te das cuenta | Pieza escondida | 48 |
+| C | Cumples con todo el mundo, menos contigo | Excepción | 40 |
+
+**El mejor para esta miniatura:** C, "Cumples con todo el mundo, menos contigo": explica por qué se detuvo, sin nombrar el juguete.
+
+## Qué pareja subir (segunda ronda)
+
+1. **Primera:** opción 5 con "Por qué el burnout no se quita con dormir"
+2. **Para probar después:** opción 4 con "Lo que nadie te preguntó antes de juzgarte"
+
+## Dónde lo cumple el video (segunda ronda)
+
+| Título | Parte del guion |
+|---|---|
+| 4A | Las seis señales y la sección 3: "al celular no le falta voluntad, le falta carga" |
+| 4B | Sección 5: "¿Siempre fuiste así?" y preguntar "cómo está de verdad" |
+| 4C | Sección 1: "no es que te falte carácter" |
+| 5A | Sección 4, etapa cinco: la fatiga "no se va, aunque descanses" |
+| 5B | Gancho y sección 5: cuándo dejaste de tener ganas |
+| 5C | Gancho y sección 4: seguir en la cama sin recuperarse |
+| 6A | Sección 1: despersonalización y piloto automático |
+| 6B | Sección 4, etapa dos: "mucha gente ya tiene síntomas en esta etapa… y no se da cuenta" |
+| 6C | Sección 1 (cumples y te acuestas) y sección 3 (descuidas tu autocuidado) |
