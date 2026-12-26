@@ -21,7 +21,15 @@ norm() { # norm <entrada> <duración> <salida.m4a>: −14 LUFS integrados y pico
   local I G
   I=$(ffmpeg -hide_banner -i "$1" -af "apad,atrim=0:$2,loudnorm=I=-14:TP=-1:LRA=9:print_format=json" -f null - 2>&1 | sed -n '/^{/,/^}/p' | python3 -c "import sys,json;print(json.load(sys.stdin)['input_i'])")
   G=$(python3 -c "print(round(-14.0 - float('$I'), 2))")
-  ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,volume=${G}dB,aresample=192000,alimiter=limit=0.72:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 256k -ar 48000 "$3"
+  # Después de comprimir se vuelve a medir: si algún pico pasa de −1.5 dB, se baja el techo y se repite.
+  local TECHO PICO
+  for TECHO in 0.72 0.67 0.62 0.57; do
+    ffmpeg -y -hide_banner -loglevel error -i "$1" -af "apad,atrim=0:$2,aresample=48000,aformat=channel_layouts=stereo,volume=${G}dB,aresample=192000,alimiter=limit=$TECHO:level=false:attack=1:release=60,aresample=48000" -c:a aac -b:a 256k -ar 48000 "$3"
+    PICO=$(ffmpeg -hide_banner -nostats -i "$3" -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | awk '/Peak:/{print $2}')
+    echo "  techo $TECHO: pico real $PICO dB"
+    python3 -c "import sys; sys.exit(0 if float('$PICO') <= -1.5 else 1)" && return 0
+  done
+  echo "el pico real no bajó de −1.5 dB: revisar la mezcla"; return 1
 }
 
 mezcla() { # mezcla <voz.wav> <music.wav> <sfx.wav> <duración> <salida.m4a>

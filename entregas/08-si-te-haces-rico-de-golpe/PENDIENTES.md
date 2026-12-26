@@ -31,8 +31,8 @@
   - en «Bud se salvó. Su dinero, no.»;
   - antes de «nadie sabe»;
   - antes de la frase final de Bud.
-- **Efectos:** 360, sincronizados con lo que entra a la pantalla (cinta, papel, sello, marcador, lápiz, gis) y los del tema (tómbola, fichas, dados, caja registradora, mazo, avisos de mensaje, obturadores, impresora, caja fuerte). El más fuerte queda 8 dB por debajo de la voz. Sin whooshes ni golpes de manual.
-- **Niveles medidos:** −14 LUFS en el largo y en los shorts. El pico más alto queda en −2.4 dB en el largo y en −2.8 dB en los shorts (la regla pide −1 dB como máximo).
+- **Efectos:** 363, sincronizados con lo que entra a la pantalla (cinta, papel, sello, marcador, lápiz, gis) y los del tema (tómbola, fichas, dados, caja registradora, mazo, avisos de mensaje, obturadores, impresora, caja fuerte). El más fuerte queda 8 dB por debajo de la voz. Sin whooshes ni golpes de manual.
+- **Niveles medidos:** −14 LUFS en el largo y en los shorts. El pico más alto queda en −2.9 dB en el largo y en −2.8 dB en los shorts (la regla pide −1 dB como máximo).
 - **Shorts:** subtítulos palabra por palabra en Anton (la palabra que se dice va en amarillo) y una sola pista de música cada uno. En el 1 y el 3 la música se corta en silencio antes de la última frase.
 
 ## Notas

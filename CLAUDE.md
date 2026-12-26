@@ -100,7 +100,7 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 - **Voz siempre clara al frente.** Se comprime un poco antes de mezclarla, para que las partes suaves no se pierdan.
 - **Ducking:** la música baja sola cuando hay voz y sube un poco en las pausas y en los cortes importantes.
 - **Niveles de referencia (desde el 8.º video):**
-  - la voz, alrededor de **−14 LUFS integrados** en la mezcla final (pico real −1 dB);
+  - la voz, alrededor de **−14 LUFS integrados** en la mezcla final (pico real −1 dB, medido en el archivo final ya comprimido);
   - la música, **de 18 a 22 dB por debajo de la voz**;
   - los efectos se sienten pero no tapan: el programa (`scripts/dedicas/sonido.py`) los limita a 6 dB por debajo de la voz normal y avisa si algo se pasa.
 - **Créditos:** en la descripción, «Música y efectos de sonido: Epidemic Sound». Epidemic Sound está vinculado al canal, sin reclamos de Content ID.
