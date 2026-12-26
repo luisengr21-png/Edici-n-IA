@@ -38,11 +38,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Fondo | Qué se ve (vertical) | Recursos (del largo) | Lo hago yo | Sonido |
 |---|---|---|---|---|---|
-| 0:00–0:05 | fotocopia | Las bolas de lotería y luego la foto real de Evelyn Adams. Cae el boleto | `recorte_n_bolas.png`, `adams.jpg`, `recorte_001.png` | sello «LA PRIMERA» | tómbola, sello |
+| 0:00–0:05 | papel verde | Las bolas de lotería y luego la foto real de Evelyn Adams. Cae el boleto | `recorte_n_bolas.png`, `adams.jpg`, `recorte_001.png` | sello «LA PRIMERA» | tómbola, sello |
 | 0:05–0:13 | papel negro | Un segundo boleto cae sobre el primero. Vuelve la foto de Evelyn y entran los billetes | `recorte_001.png`, `adams.jpg`, `recorte_n_billetes.png` | sello «OTRA VEZ» | papel, sello |
-| 0:13–0:20 | fieltro verde | Fichas y dados grandes. Luego, el malecón de Atlantic City y un reloj de arena por las horas de juego | `recorte_028_a.png`, `recorte_028_b.png`, `escena_033.mp4`, `recorte_005.png` | — | papel, cinta |
-| 0:20–0:26 | tinta | Los billetes salen volando y entra la casa rodante, grande y al centro | `recorte_n_billetes.png`, `recorte_006.png` | — | papel, cinta |
-| 0:26–0:32 | papel envejecido | La puerta vieja, sola. Al final, un boleto más | `recorte_034.png`, `recorte_001.png` | la frase final en serif, al ritmo de la voz | tres golpes en madera; silencio al final |
+| 0:13–0:20 | fieltro verde | Fichas y dados grandes. Luego, el malecón de Atlantic City y una mujer de espaldas, jugando en las máquinas | `recorte_028_a.png`, `recorte_028_b.png`, `escena_033.mp4`, `foto_n_tragamonedas.jpg` | — | papel, cinta |
+| 0:20–0:26 | papel negro arrugado | Los billetes salen volando y entra la casa rodante, grande y al centro | `recorte_n_billetes.png`, `recorte_006.png` | — | papel, cinta |
+| 0:26–0:32 | papel envejecido | La puerta vieja, sola. Al final, un boleto más | `recorte_034.png`, `recorte_001.png` | la frase final en letra gruesa, al ritmo de la voz | tres golpes en madera; silencio al final |
 
 ---
 
@@ -66,11 +66,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Fondo | Qué se ve (vertical) | Recursos (del largo) | Lo hago yo | Sonido |
 |---|---|---|---|---|---|
-| 0:00–0:06 | pizarrón verde | La foto real de Stefan Mandel y catorce boletos que caen uno tras otro | `mandel.jpg`, `recorte_001.png` | — | papel en ráfaga |
+| 0:00–0:06 | pizarrón verde | La foto real de Stefan Mandel y catorce boletos que caen uno tras otro | `mandel.jpg`, `recorte_n_boleta_0.png` a `_2.png` | — | papel en ráfaga |
 | 0:06–0:14 | papel negro arrugado | Mandel y su calculadora. Luego, una pared de combinaciones que se llena hasta la ganadora | `mandel_periodico.jpg`, `recorte_083.png` | la pared de combinaciones | papel, marcador |
-| 0:14–0:21 | cartón | El mapa de Virginia, los socios, la impresora y las cajas. Los boletos caen sobre el estado | `recorte_n_socios.png`, `recorte_043_a.png`, `recorte_043_b.png` | el mapa | impresora |
-| 0:21–0:24 | periódico | Los billetes del premio, al centro | `recorte_n_billetes.png` | sello «PREMIO MAYOR» | caja registradora, sello |
-| 0:24–0:31 | tinta | El mazo de juez, un boleto grande y el sello encima | `recorte_051.png`, `recorte_001.png` | sello «SE ACABÓ» | mazo, sello |
+| 0:14–0:21 | cartón | El mapa de Virginia, los socios, la impresora y las boletas que salen de ella. Las boletas caen sobre el estado | `recorte_n_socios.png`, `recorte_043_b.png`, `recorte_n_boleta_0.png` a `_2.png` | el mapa | impresora |
+| 0:21–0:24 | papel verde | Los billetes del premio, al centro | `recorte_n_billetes.png` | sello «PREMIO MAYOR» | caja registradora, sello |
+| 0:24–0:31 | papel negro | El mazo de juez, una boleta grande y el sello encima | `recorte_051.png`, `recorte_n_boleta_0.png` | sello «SE ACABÓ» | mazo, sello |
 
 ---
 
@@ -94,11 +94,11 @@ Cada short funciona solo, sin haber visto el video largo, y cierra con una frase
 
 | Tiempo | Fondo | Qué se ve (vertical) | Recursos (del largo) | Lo hago yo | Sonido |
 |---|---|---|---|---|---|
-| 0:00–0:07 | periódico | Las fotos reales de A. Campbell: con su cheque y firmando, con la máscara puesta | `campbell_cheque.jpg`, `campbell_mesa.jpg` | — | cámaras |
+| 0:00–0:07 | pizarrón verde | Las fotos reales de A. Campbell: con su cheque y firmando, con la máscara puesta | `campbell_cheque.jpg`, `campbell_mesa.jpg` | — | cámaras |
 | 0:07–0:10 | papel negro | La foto de cerca y un círculo amarillo en los guantes | `campbell_mesa.jpg` | círculo a mano | marcador |
 | 0:10–0:19 | papel verde | El personaje se asoma por la puerta. Llega el dinero y, luego, dos conocidas muy sorprendidas | `personaje_047.png`, `recorte_n_billetes.png`, `recorte_n_chisme.png` | — | golpes en la puerta |
 | 0:19–0:26 | fotocopia | Un celular con el grupo de la familia: llega un favor tras otro | — | el celular y sus mensajes | avisos de mensaje |
-| 0:26–0:32 | tinta | El personaje, grande y al centro, se cierra la boca con un cierre y guiña un ojo | `personaje_067.webm` | — | cierre de chamarra; silencio |
+| 0:26–0:32 | papel negro arrugado | El personaje, grande y al centro, se cierra la boca con un cierre y guiña un ojo | `personaje_067.webm` | — | cierre de chamarra; silencio |
 
 ---
 

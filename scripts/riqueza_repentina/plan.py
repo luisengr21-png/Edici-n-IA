@@ -21,6 +21,7 @@ PE = lambda n: f'rico8/personaje/personaje_{n}'
 REAL = lambda n: f'rico8/reales/{n}.jpg'   # fotos reales de las personas, empresas y sucesos que se nombran
 BUD = 'rico8/reales/bud.png'
 BOLETO = R('001')
+BOLETA = lambda i: R(f'n_boleta_{i % 3}')   # boletas con números, en tres tintas (no repetir siempre el boleto rojo)
 
 def ar(src):
     """Proporción ancho/alto de una imagen o video de public/."""
@@ -150,6 +151,8 @@ VIDEO_BG = {8: ('008', 1, 0.55), 33: ('033', 2, 0.6), 37: ('037', 1, 0.6), 61: (
 PINTURA_BG = {39: 'foto_n_privado', 46: 'pintura_046', 56: 'pintura_056', 78: 'pintura_046'}
 TRANS = {5: ('fade', 1.2), 28: ('hoja', 0.6), 46: ('pagina', 0.7), 56: ('hoja', 0.6), 65: ('pagina', 0.7), 89: ('fade', 1.0)}
 
+FONDO = {6: 'papel_verde_3', 30: 'papel_negro_1', 31: 'papel_verde_1', 49: 'pizarron_verde_3', 60: 'pizarron_verde_0', 69: 'papel_verde_1'}  # textura fija de una escena: lisa detrás de letras a mano y de fotos en blanco y negro
+
 Y, O, W = 'yellow', 'orange', 'white'
 S = {
  # ── 0 · Gancho ──
@@ -180,7 +183,8 @@ S = {
  5: dict(cam=[0.04, 0.75, 0.5], els=[
      cut(BUD, 0.05, 1440, 640, h=880, enter='slide-r'),
      imp('William «Bud» Post', '@william', 150, 230, 112, sobre=True),
-     serif('Ganar le tomó un segundo. Perderlo, apenas un año.', '@ganar', 150, 600, 86, 860)]),
+     serif('Ganar le tomó un segundo.', '@ganar', 130, 540, 76, 1010),
+     serif('Perderlo, apenas un año.', '@perderlo', 130, 670, 76, 1010)]),
  6: dict(els=[
      cut(BUD, 0.05, 960, 700, h=760, enter='slide-l', moveAt='@mujer-0.6', move=[-630, 0], moveDur=0.7),
      photo(REAL('adams'), '@mujer', 960, 330, 640, 430, rot=-2),
@@ -211,7 +215,7 @@ S = {
  # ── 1 · Lo que nadie te dice del premio ──
  12: dict(els=[
      cut(R('n_bolas'), 0.05, 960, 440, w=1240, out='@le', exit='fade'),
-     xm('@falta', 1000, 540, 560, out='@le', w=30),
+     xm('@falta', 960, 540, 600, out='@le', w=40),
      cut(R('n_tio'), '@pasa', 520, 610, h=960, enter='slide-l'),
      cut(R('036_a'), '@hereda', 1290, 330, w=1080, enter='tape'),
      cut(R('n_pesos'), '@tío', 1475, 800, w=890, enter='slide-r')]),
@@ -229,7 +233,7 @@ S = {
      dict(k='calendar', at=0.05, x=960, y=540, cols=7, rows=4, cw=170, ch=150, out='@tardarías', exit='fade', marks=[dict(i=w * 7 + d, at=f'@tres+{(w * 3 + j) * 0.09:.2f}', src=BOLETO) for w in range(4) for j, d in enumerate((0, 2, 4))]),
      line('@tardarías', [[1800, 540], [120, 540]], color=W, w=8, dur=2.4),
      *[line(f'@tardarías+{0.25 + i * 0.22:.2f}', [[1720 - i * 170, 515], [1720 - i * 170, 565]], color=W, w=6) for i in range(10)],
-     note('hoy', '@tardarías+0.2', 1690, 470, 70, align='center'),
+     note('Hoy', '@tardarías+0.2', 1690, 470, 70, align='center'),
      cut(R('015_a'), '@tardarías+0.15', 1240, 760, h=340, enter='pop'),
      photo(FO('recorte_015_b'), '@promedio', 600, 790, 520, 340, rot=3, torn=True, enter='drop'),
      imp('200 mil años', '@doscientos', 960, 250, 200, align='center', color=Y)]),
@@ -245,7 +249,7 @@ S = {
  18: dict(cam=[0.05, 0.5, 0.5], els=[
      paper(0.05, 960, 540, 1300, 520, [L('EXPEDIENTE · PSICOLOGÍA', 0.05, 60, 36, 48, color='#777777'),
            *[BAR(0.5 + i * 0.35, 60, 150 + i * 44, 1160 - (i % 3) * 160, 16) for i in range(3)],
-           L('síndrome de la riqueza repentina', '@síndrome', 60, 300, 82, maxW=1220)], paper='aged', rot=-3, rule=108)]),
+           L('Síndrome de la riqueza repentina', '@síndrome', 60, 300, 82, maxW=1220)], paper='aged', rot=-3, rule=108)]),
  19: dict(els=[
      photo(FO('foto_019'), 0.1, 1270, 480, 1060, 700, rot=2, out='@hicieron-0.2', exit='r'),
      cut(R('n_socios'), '@hicieron', 1270, 760, w=1000, enter='slide-r'),
@@ -274,23 +278,23 @@ S = {
      imp('35 mil ganadores', '@treinta', 130, 240, 128)]),
  24: dict(els=[
      dict(k='chart', at=0.05, axis=[760, 180, 1800, 880], series=[
-         dict(pts=[[780, 300], [1000, 480], [1270, 830]], at=0.3, color='#bdbdbd', dur=1.2, label='premios chicos', size=76, tx=795, ty=770),
-         dict(pts=[[780, 240], [1150, 285], [1480, 450], [1750, 830]], color=Y, at='@grandes', dur=2.0, label='premios grandes', size=76, tx=1330, ty=270)]),
+         dict(pts=[[780, 300], [1000, 480], [1270, 830]], at=0.3, color='#bdbdbd', dur=1.2, label='Premios chicos', size=76, tx=795, ty=770),
+         dict(pts=[[780, 240], [1150, 285], [1480, 450], [1750, 830]], color=Y, at='@grandes', dur=2.0, label='Premios grandes', size=76, tx=1330, ty=270)]),
      imp('BANCARROTA', '@bancarrota', 110, 400, 118, color=O),
-     note('solo la retrasaron', '@retrasaron', 110, 600, 92)]),
+     note('Solo la retrasaron', '@retrasaron', 110, 600, 92)]),
  25: dict(els=[
      photo(FO('foto_025'), 0.05, 960, 440, 1500, 760, rot=1, torn=True, out='@siguieron', exit='fade'),
      cut(R('n_socios'), '@siguieron', 960, 690, w=1240, enter='slide-b', out='@premios', exit='fade'),
      imp('+10 AÑOS', '@durante', 960, 200, 170, align='center', color=Y, out='@premios', exit='fade'),
      photo(FO('foto_n_llaves'), '@premios', 960, 440, 1080, 760, rot=-2),
-     note('más contentos', '@contentos', 960, 955, 130, align='center')]),
+     note('Más contentos', '@contentos', 960, 955, 130, align='center')]),
  26: dict(els=[
      pers('017', 0.05, 520, 580, 880),
      cut(R('n_billetes'), 0.4, 1380, 540, h=860, rot=6, enter='drop', out='@caigas', exit='fade'),
      cut(R('n_ratonera'), '@caigas', 1360, 560, h=900, enter='drop')]),
  27: dict(els=[
      counter(0.1, 960, 440, size=170),
-     note('¿qué tan rápido se van?', '@rápido', 960, 850, 110, align='center')]),
+     note('¿Qué tan rápido se van?', '@rápido', 960, 850, 110, align='center')]),
  # ── 2 · Trampa 1: la mesa de juego ──
  28: dict(els=[
      imp('TRAMPA 1: APOSTAR', 0.3, 1800, 170, 140, align='right', hl=Y, enter='wipe'),
@@ -299,11 +303,11 @@ S = {
      cut(R('028_b'), '@casino', 1360, 720, w=760, rot=-6)]),
  29: dict(els=[
      dict(k='calendar', at=0.1, x=1220, y=470, cols=7, rows=4, cw=160, ch=160, marks=[dict(i=7 * k, at=f'@boletos+{0.2 + k * 0.4:.2f}', src=BOLETO) for k in range(4)]),
-     note('cada semana', '@semana', 110, 950, 130)]),
+     note('Cada semana', '@semana', 110, 950, 130)]),
  30: dict(els=[
      cut(BOLETO, 0.1, 520, 520, h=320, rot=-4, out='@confirma', exit='fade'),
      cut(R('028_b'), '@confirma', 520, 540, w=420, enter='pop'),
-     note('la suerte está de su lado', '@suerte', 980, 560, 130, maxW=760)]),
+     note('La suerte está de su lado', '@suerte', 980, 560, 130, maxW=760)]),
  31: dict(els=[
      photo(REAL('adams'), 0.05, 1290, 520, 1040, 700, rot=2),
      imp('Evelyn Adams', '@evelyn', 130, 330, 104),
@@ -316,28 +320,27 @@ S = {
      imp('+5 millones de dólares', '@cinco', 150, 690, 130, maxW=760, lh=1.08)]),
  33: dict(els=[
      photo(V('033'), 0.1, 1180, 430, 1040, 585, rot=-2, off=3, out='@casa', exit='fade'),
-     note('malos negocios', '@malos', 90, 250, 100, color='orange'),
-     note('años después…', '@años', 90, 480, 100),
+     note('Malos negocios', '@malos', 90, 330, 96, color='orange', out='@años-0.15'),
+     note('Años después…', '@años', 90, 330, 96),
      cut(R('006'), '@casa', 1180, 760, h=360, enter='tape', tape=True)]),
  34: dict(cam=[0.04, 0.3, 0.5], els=[
      cut(R('034'), 0.1, 1420, 560, h=880, enter='fade'),
      serif('La suerte le tocó la puerta dos veces.', '@suerte', 130, 500, 124, 920)]),
  35: dict(els=[
-     cut(R('028_a'), 0.1, 520, 760, h=460, grow='@techo+0.5', growTo=2),
-     doodle('roof', '@techo', 520, 460, 420, out='@techo+0.9', exit='t', float=False),
+     cut(R('028_a'), 0.1, 470, 540, h=520, grow='@tiene#2', growTo=2.1, growDur=1.6),
      imp('NO TIENE TECHO', '@techo', 1800, 300, 140, align='right')]),
  36: dict(els=[
      cut(R('036_a'), 0.05, 560, 400, w=940),
-     note('trámites', '@trámites-0.2', 420, 800, 120, paper='postit', rot=-5),
+     note('Trámites', '@trámites-0.2', 420, 800, 120, paper='postit', rot=-5),
      cut(R('036_b'), '@coche', 1400, 700, w=760),
-     note('se revende', '@volver-0.1', 1300, 250, 120, paper='postit', rot=4)]),
+     note('Se revende', '@volver-0.1', 1300, 250, 120, paper='postit', rot=4)]),
  37: dict(els=[
-     photo(V('037'), 0.1, 1180, 560, 1100, 620, rot=2, off=1),
-     note('un pedacito de cada apuesta', '@pedacito', 90, 330, 100, maxW=480),
-     arrow('@pedacito+0.6', 330, 470, 840, 700)]),
+     photo(V('037'), 0.1, 960, 540, 1360, 800, rot=1, off=1, out='@casino', exit='fade'),
+     photo(FO('foto_n_crupier'), '@casino-0.1', 960, 540, 1480, 900, rot=-1, pos='50% 40%'),
+     circ('@pedacito', 1345, 485, 175, 150, w=14)]),
  38: dict(els=[
      cut(R('028_a'), 0.05, 1480, 420, h=620, enter='drop'),
-     note('medio millón por mano', '@medio', 140, 260, 100, color=W),
+     note('Medio millón por mano', '@medio', 140, 260, 100, color=W),
      note('× 50 manos por hora', '@mano+0.3', 140, 420, 84, color='#cfd8cf'),
      imp('+2 millones de pesos cada hora', '@dos', 140, 780, 120, maxW=1100, lh=1.08),
      und('@hora', 140, 930, 600, 930)]),
@@ -358,13 +361,13 @@ S = {
      imp('1992', '@1992', 130, 140, 190, color=Y),
      cut(R('n_socios'), '@juntó', 510, 500, w=860, enter='slide-l'),
      cut(R('043_b'), '@imprimió', 290, 890, h=340, rot=0, enter='slide-b'),
-     cut(R('043_a'), '@millones', 720, 880, h=360, enter='slide-b'),
-     *[cut(BOLETO, f'@mandó+{i * 0.22:.2f}', x, y, h=104, rot=r, enter='drop', sobre=True) for i, (x, y, r) in enumerate([(1330, 440, -8), (1480, 330, 6), (1610, 420, -5), (1200, 480, 9), (1690, 300, 4), (1500, 470, -10), (1760, 470, 7)])],
+     *[cut(BOLETA(i), f'@millones+{i * 0.13:.2f}', 510 + i * 62, 900 - (i % 2) * 14, h=290, rot=-12 + i * 5, enter='slide-l') for i in range(6)],
+     *[cut(BOLETA(i), f'@mandó+{i * 0.22:.2f}', x, y, h=150, rot=r, enter='drop', sobre=True) for i, (x, y, r) in enumerate([(1330, 440, -8), (1480, 330, 6), (1610, 420, -5), (1200, 480, 9), (1690, 300, 4), (1500, 470, -10), (1760, 470, 7)])],
      cut(R('n_billetes'), '@llevó', 1090, 800, h=460, rot=10, enter='drop'),
      imp('$27 millones de dólares', '@veintisiete', 1240, 800, 128, maxW=640, lh=1.1, color=Y)]),
  44: dict(els=[
      photo(REAL('mandel'), 0.05, 470, 400, 740, 540, rot=-2),
-     *[cut(BOLETO, f'@catorce+{i * 0.12:.2f}', 1000 + i * 54, 150 + i * 34, h=170, rot=(i % 3 - 1) * 9) for i in range(14)],
+     *[cut(BOLETA(i), f'@catorce+{i * 0.12:.2f}', 1000 + i * 54, 170 + i * 34, h=250, rot=(i % 3 - 1) * 9) for i in range(14)],
      imp('14 veces', '@catorce', 130, 850, 170),
      stamp('REGLAS NUEVAS', '@reglas', 1240, 900, size=130, rot=-5)]),
  45: dict(els=[pers('045', 0.05, 960, 560, 960)]),
@@ -384,15 +387,16 @@ S = {
      cut(R('n_diana'), 0.05, 1250, 540, h=940, enter='pop'),
      cut(R('049'), '@blanco', 440, 330, w=800, rot=12, flip=True, enter='slide-l'),
      cut(R('049'), '@demandarte', 440, 640, w=800, rot=-6, flip=True, enter='slide-l'),
-     note('tus ex', '@empezando+0.3', 250, 900, 150, color=O)]),
+     note('Tus ex', '@empezando+0.3', 250, 900, 150, color=O)]),
  50: dict(els=[
      cut(BUD, 0.05, 960, 640, h=880, enter='slide-r', moveAt='@los', move=[480, 0], moveDur=0.7),
      cut(R('n_dolar'), '@dos', 560, 330, w=720, rot=-6, enter='drop'),
      cut(R('n_dolar'), '@dólares', 680, 620, w=720, rot=7, enter='drop'),
      cut(R('n_ratonera'), '@trampa', 560, 610, h=820, enter='drop', sobre=True)]),
  51: dict(els=[
-     cut(R('051'), '@demandó', 1400, 760, h=440, enter='drop'),
-     paper(0.1, 560, 500, 720, 520, [L('una demanda', '@demandó', 60, 80, 116, 'hand'), L('negocios que tronaron', '@negocios-0.3', 60, 230, 116, 'hand', maxW=620, lh=1)], paper='postit', rot=-3)]),
+     cut(R('051'), 0.3, 1430, 540, h=430, enter='drop'),
+     paper('@demandó', 480, 290, 780, 270, [L('1.', '@demandó', 50, 52, 130, 'anton', color='#c23f12'), L('Una demanda', '@demandó', 190, 64, 116, 'hand')], paper='postit', rot=-3),
+     paper('@familiares', 500, 750, 820, 380, [L('2.', '@familiares', 50, 60, 130, 'anton', color='#c23f12'), L('Negocios que tronaron', '@negocios-0.3', 190, 72, 116, 'hand', maxW=600, lh=1)], paper='kraft', rot=2)]),
  52: dict(els=[
      cut(R('003'), 0.05, 470, 850, w=860, rot=-4, enter='slide-l'),
      cut(R('004'), '@contrató', 640, 650, w=560, rot=-6, enter='drop', sobre=True),
@@ -405,15 +409,14 @@ S = {
      chk('@salvó', 780, 220, 180, w=26),
      photo(FO('foto_n_quema'), '@su', 1420, 560, 880, 760, rot=2, pos='45% 50%')]),
  54: dict(els=[
-     pers('054', 0.05, 1230, 580, 900),
-     cut(R('048'), '@mejores', 1610, 580, h=900, enter='slide-r'),
-     imp('$2,500 dólares la hora', '@dos', 130, 300, 140, maxW=880, lh=1.08, color=Y),
-     cut(R('005'), '@pagar', 540, 750, h=580, enter='drop')]),
+     pers('054', 0.05, 330, 580, 900),
+     photo(FO('foto_n_honorarios'), '@puedes-0.2', 1210, 420, 1240, 720, rot=1, pos='50% 60%'),
+     imp('$2,500 dólares la hora', '@dos', 1210, 950, 130, align='center', color=Y)]),
  55: dict(els=[
      cut(R('043_a'), 0.05, 330, 700, h=600, enter='slide-b'),
      cut(R('048'), '@abogados', 1620, 560, h=880, enter='slide-r'),
      dict(k='bars', at=0.05, x=690, base=890, bw=240, gap=130, bars=[
-         dict(h=250, color='#bdbdbd', label='te pedían', at='@pleito', size=70), dict(h=690, color=O, label='abogados', at='@pagando', size=70, dur=1.8)])]),
+         dict(h=250, color='#bdbdbd', label='Te pedían', at='@pleito', size=70), dict(h=690, color=O, label='Abogados', at='@pagando', size=70, dur=1.8)])]),
  # ── 4 · Trampa 3: presumir ──
  56: dict(els=[imp('TRAMPA 3: PRESUMIR', 0.5, 140, 930, 130, hl=Y, enter='wipe'),
      cut(R('n_billetes'), '@gastarlo', 1440, 250, h=640, rot=66, enter='drop')]),
@@ -423,14 +426,14 @@ S = {
      arrow('@sube', 640, 430, 720, 150, color=O, bend=0.1),
      cut(R('036_b'), '@coche-0.3', 1490, 720, w=720, enter='slide-r'),
      arrow('@vale', 1640, 440, 1720, 150, color=O, bend=-0.1),
-     note('vale más', '@vale', 1180, 300, 130)]),
+     note('Vale más', '@vale', 1180, 300, 130)]),
  58: dict(els=[
-     cut(R('058'), 0.05, 520, 560, h=360, enter='pop'),
-     cut(R('058'), '@atrae+0.2', 300, 380, h=200, enter='slide-l'),
-     cut(R('058'), '@atrae+0.4', 760, 800, h=220, enter='slide-b'),
-     cut(R('058'), '@atrae+0.6', 280, 800, h=180, enter='slide-b'),
-     note('el dinero atrae más dinero', '@atrae', 980, 300, 90, maxW=820),
-     stamp('POBRECITOS', '@pobrecitos', 1350, 740, rot=-8, size=140)]),
+     cut(R('n_moneda'), 0.05, 520, 560, h=460, enter='pop'),
+     cut(R('n_moneda2'), '@atrae+0.2', 210, 300, h=270, enter='slide-l'),
+     cut(R('n_moneda2'), '@atrae+0.4', 840, 840, h=300, rot=20, enter='slide-b'),
+     cut(R('n_moneda2'), '@atrae+0.6', 220, 850, h=250, rot=-25, enter='slide-b'),
+     note('El dinero atrae más dinero', '@atrae', 1000, 280, 90, maxW=880),
+     stamp('POBRECITOS', '@pobrecitos', 1440, 680, rot=-8, size=140)]),
  59: dict(els=[
      cut(R('n_billetes'), 0.05, 960, 540, h=900, rot=6, enter='drop', moveAt='@acaba-0.4', move=[700, -1300], moveDur=1.2, out='@las+0.6'),
      cut(R('059_a'), '@fiestas', 480, 540, h=860, out='@sobre', exit='fade'),
@@ -450,7 +453,7 @@ S = {
  62: dict(els=[
      photo(FO('foto_n_patrulla'), 0.05, 1270, 440, 1100, 720, rot=1),
      cut(R('062'), '@maletín', 1330, 800, w=600, enter='drop', sobre=True),
-     imp('medio millón de dólares', '@medio', 130, 420, 120, color=Y, maxW=560, lh=1.1)]),
+     imp('Medio millón de dólares', '@medio', 130, 420, 120, color=Y, maxW=560, lh=1.1)]),
  63: dict(els=[
      photo(REAL('jack'), 0.05, 960, 500, 560, 780, rot=1),
      cut(R('n_sicario'), '@robos', 330, 660, h=840, enter='slide-l'),
@@ -467,7 +470,7 @@ S = {
  66: dict(els=[
      stamp('AVISO', '@aviso', 480, 300, size=200),
      cut(BOLETO, '@melate', 1310, 500, h=330, rot=-8, enter='drop', sobre=True),
-     note('mi comisión es voluntaria', '@comisión', 130, 680, 130, maxW=800),
+     note('Mi comisión es voluntaria', '@comisión', 130, 680, 130, maxW=800),
      cut(R('003'), '@y', 1430, 760, w=1100, rot=6, flip=True, enter='slide-r')]),
  # ── 5 · El instructivo ──
  67: dict(els=[
@@ -495,9 +498,11 @@ S = {
      photo(FO('foto_071'), '@kínder', 1370, 430, 920, 600, rot=2),
      imp('20 millones de pesos', '@veinte', 1810, 890, 110, align='right')]),
  72: dict(els=[
-     photo(FO('foto_n_casa_sola'), 0.05, 1220, 480, 1180, 760, rot=1),
-     photo(FO('foto_n_armados'), '@grupo', 420, 300, 680, 450, rot=-3, enter='drop'),
-     cut(R('n_familia'), '@varias', 380, 770, h=560, enter='slide-l', moveAt='@tuvieron+0.2', move=[620, 0], moveDur=1.2)]),
+     photo(FO('foto_n_casa_oaxaca'), 0.05, 960, 540, 1400, 860, rot=1, out='@grupo', exit='fade'),
+     photo(FO('foto_n_armados'), '@grupo-0.1', 960, 540, 1400, 860, rot=-1, enter='drop', out='@tuvieron', exit='fade'),
+     photo(FO('foto_n_casa_oaxaca'), '@tuvieron-0.1', 1280, 520, 1080, 760, rot=1, enter='fade', pos='70% 50%'),
+     photo(FO('foto_n_camino'), '@tuvieron+0.1', 400, 540, 560, 900, rot=-2, enter='drop'),
+     cut(R('072'), '@casas', 1000, 860, h=380, enter='drop', sobre=True)]),
  73: dict(els=[
      photo(REAL('campbell_cheque'), 0.05, 1340, 520, 1060, 660, rot=2),
      photo(REAL('campbell_mesa'), 0.4, 400, 520, 640, 720, rot=-3, pos='38% 60%', enter='drop', out='@2019-0.1', exit='l'),
@@ -520,41 +525,41 @@ S = {
      xm('@compadre', 960, 600, 560, w=28)]),
  78: dict(els=[
      cut(R('n_billetes'), '@cuidar', 330, 640, h=680, enter='drop'),
-     note('décadas de experiencia', '@décadas', 1800, 920, 84, align='right', paper='postit'),
+     note('Décadas de experiencia', '@décadas', 1800, 920, 84, align='right', paper='postit'),
      arrow('@décadas+0.5', 1350, 840, 980, 560)]),
  79: dict(els=[
      imp('PASO 3: FIDEICOMISO', 0.1, 1800, 160, 130, align='right', enter='wipe'),
      cut(R('n_billetes'), 0.2, 660, 660, h=860, rot=66, enter='pop', out='@funciona', exit='fade'),
      cut(R('079'), '@funciona', 700, 640, h=720, enter='pop'),
      cut(R('n_billetes'), '@legal', 560, 770, h=400, rot=66, enter='pop', sobre=True),
-     note('tu nombre', '@nombre', 400, 480, 120, paper='postit', rot=-6, out='@nombre#2', exit='r', sobre=True)]),
+     note('Tu nombre', '@nombre', 400, 480, 120, paper='postit', rot=-6, out='@nombre#2', exit='r', sobre=True)]),
  80: dict(els=[
      cut(R('079'), 0.05, 1330, 560, h=740, enter='none'),
      cut(R('051'), '@demandarte', 420, 460, h=340, enter='slide-l', out='@trabajo', exit='l'),
-     note('así lo hacen las familias ricas', '@familias', 130, 560, 110, maxW=620)]),
+     note('Así lo hacen las familias ricas', '@familias', 130, 560, 110, maxW=620)]),
  81: dict(els=[
      imp('PASO 4: PONLO A TRABAJAR', 0.05, 960, 180, 130, align='center', enter='wipe'),
      cut(R('081'), 0.3, 1080, 800, w=1080, enter='slide-b'),
      cut(R('n_billetes'), '@dinero', 1050, 660, h=760, rot=66, enter='drop', grow='@encoge', growTo=0.45, sobre=True),
-     note('inflación', '@inflación', 130, 560, 130, color=O)]),
+     note('Inflación', '@inflación', 130, 560, 130, color=O)]),
  82: dict(els=[
      cut(R('084'), 0.05, 960, 540, h=860, out='@emociona', exit='fade'),
      cut(R('028_a'), '@emociona', 600, 560, h=760),
      cut(R('007'), '@casino', 600, 560, w=600, enter='drop', sobre=True),
-     note('el casino disfrazado', '@casino', 1010, 560, 120)]),
+     note('El casino disfrazado', '@casino', 1010, 560, 120)]),
  83: dict(els=[
      imp('PÁGATE UN SUELDO', 0.1, 1800, 200, 120, align='right', enter='wipe'),
      cut(R('083'), 0.2, 480, 600, h=760),
      cut(R('n_billetes'), '@sueldo', 1380, 650, h=760, rot=66, enter='drop', grow='@gastar', growTo=0.5, out='@dos', exit='fade'),
-     note('del 2 al 5 % al año', '@dos', 940, 560, 136, color=W),
+     note('Del 2 al 5 % al año', '@dos', 940, 560, 136, color=W),
      und('@ciento', 940, 650, 1760, 655)]),
  84: dict(els=[
      cut(R('084'), 0.05, 480, 580, h=900, grow=0.05, growFrom=0.75, growTo=1.0, growDur=2.4),
-     note('lo demás sigue creciendo', '@demás', 960, 480, 130, maxW=760, dur=0.6)]),
+     note('Lo demás sigue creciendo', '@demás', 960, 480, 130, maxW=760, dur=0.6)]),
  85: dict(els=[
      pers('085', 0.1, 1380, 600, 860),
-     imp('de 250 mil a 600 mil al mes', '@doscientos', 130, 330, 140, maxW=900, lh=1.08),
-     note('para siempre', '@siempre', 130, 760, 150, color=Y)]),
+     imp('De 250 mil a 600 mil al mes', '@doscientos', 130, 330, 140, maxW=900, lh=1.08),
+     note('Para siempre', '@siempre', 130, 760, 150, color=Y)]),
  86: dict(els=[
      imp('PASO 6: DÓNDE VIVIR', 0.1, 1800, 170, 110, align='right', enter='wipe'),
      cut(R('086'), 0.2, 440, 570, h=860, spin=3),
@@ -568,18 +573,18 @@ S = {
      cut(R('072'), '@mudarte', 900, 760, h=560, enter='drop', sobre=True),
      cut(R('048'), '@regresa', 1380, 580, h=920, enter='slide-r'),
      cut(R('076'), '@regresa+0.2', 1670, 580, h=920, enter='slide-r'),
-     note('paso 2', '@paso', 880, 180, 110, paper='postit', rot=-6)]),
+     note('Paso 2', '@paso', 880, 180, 110, paper='postit', rot=-6)]),
  # ── 6 · Cierre ──
  89: dict(els=[
      cut(R('n_uno'), 0.05, 480, 540, h=960, enter='slide-b'),
-     note('el verdadero paso', '@verdadero', 880, 270, 110),
+     note('El verdadero paso', '@verdadero', 880, 270, 110),
      imp('TENER EL MILLÓN', '@tener', 880, 500, 145),
-     cut(BOLETO, '@no#2', 1330, 810, h=300, rot=-5, enter='slide-b'),
-     xm('@lotería', 1330, 810, 330, w=24)]),
+     cut(BOLETA(1), '@no#2', 1330, 830, h=400, rot=-5, enter='slide-b'),
+     xm('@lotería', 1330, 830, 330, w=30)]),
  90: dict(els=[
      photo(REAL('jobs'), 0.05, 1430, 540, 660, 920, rot=2),
      cut('rico8/reales/apple.png', '@apple', 560, 300, h=380, enter='pop', outline=False, out='@apple+2.6', exit='fade'),
-     imp('la empresa más valiosa', '@valiosa', 130, 720, 88),
+     imp('La empresa más valiosa', '@valiosa', 130, 720, 88),
      strike('@vino-0.2', 110, 728, 990, 718, w=18)]),
  91: dict(els=[
      cut(R('091_a'), 0.05, 480, 620, h=800, rot=-4, enter='drop', out='@llamaba', exit='fade'),
@@ -591,7 +596,7 @@ S = {
      photo(REAL('jobs'), 0.05, 400, 540, 600, 850, rot=-2),
      cut('rico8/reales/disney.png', '@vendió', 1290, 500, w=1000, enter='pop', outline=False, out='@valer', exit='fade'),
      dict(k='bars', at='@valer', x=1010, base=900, bw=290, gap=170, bars=[
-         dict(h=350, color='#bdbdbd', label='las de Apple', at='@valer', size=70), dict(h=700, color=Y, label='las de Disney', at='@valer+0.2', size=70)]),
+         dict(h=350, color='#bdbdbd', label='Las de Apple', at='@valer', size=70), dict(h=700, color=Y, label='Las de Disney', at='@valer+0.2', size=70)]),
      imp('EL DOBLE', '@doble', 790, 330, 170),
      cut('rico8/reales/apple.png', '@apple', 1155, 725, h=190, enter='pop', outline=False, sobre=True)]),
  93: dict(els=[
@@ -599,7 +604,7 @@ S = {
      cut(R('093'), '@herencia', 900, 690, h=340, enter='drop'),
      cut(R('093'), '@construyendo', 1450, 610, h=460, enter='drop'),
      cut(R('084'), '@construyendo+0.6', 1450, 230, h=360, enter='drop', sobre=True),
-     note('algo que se construye', '@algo', 130, 300, 110)]),
+     note('Algo que se construye', '@algo', 130, 300, 110)]),
  94: dict(els=[
      cut(BUD, 0.05, 430, 640, h=880, enter='slide-l'),
      cut(R('n_billetes'), '@bud', 1290, 540, h=860, rot=8, enter='drop', moveAt='@perderlo', move=[650, -1300], moveDur=1.4, out='@dijo'),
@@ -614,12 +619,12 @@ S = {
      cut(R('096'), 0.05, 1480, 420, h=620, enter='none', moveAt='@conservarlos-0.8', move=[0, 1100], moveDur=1.1),
      cut(R('n_billetes'), '@millones', 640, 520, h=780, rot=-8, enter='drop', out='@conservarlos', exit='fade'),
      cut(R('n_sol'), '@conservarlos', 560, 1520, w=1300, enter='none', moveAt='@conservarlos', move=[0, -800], moveDur=2.2, outline=False, float=False),
-     serif('Conservarlos se hace a la luz del día.', '@conservarlos', 1210, 470, 116, 640)]),
+     serif('Conservarlos se hace a la luz del día.', '@conservarlos', 1230, 470, 102, 640)]),
  97: dict(els=[
      pers('097', 0.1, 520, 580, 880, len=8),
-     note('¿a quién se lo contarías primero?', '@quién', 1000, 480, 130, maxW=820)]),
+     note('¿A quién se lo contarías primero?', '@quién', 1000, 480, 130, maxW=820)]),
  98: dict(els=[
-     note('no te deja en bancarrota', '@bancarrota', 960, 250, 130, align='center'),
+     note('No te deja en bancarrota', '@bancarrota', 960, 250, 130, align='center'),
      doodle('button', '@suscribirte', 960, 640, 960, color=W, fill='#e65b25', label='SUSCRÍBETE', labelSize=36, float=False),
      chk('@chiquitas', 1560, 520, 200, w=24)]),
 }
@@ -692,7 +697,8 @@ def build(scenes, audio_end, end_screen=12.0):
         else:
             tex = TEXKEY[s['fondo']]
             i = cnt.get(tex, 0); cnt[tex] = i + 1
-            bg = dict(tex=f'rico8/texturas/{tex}_{i % NTEX[tex]}.jpg', light=tex in LIGHT)
+            fijo = FONDO.get(n); tex = fijo.rsplit('_', 1)[0] if fijo else tex
+            bg = dict(tex=f'rico8/texturas/{fijo or f"{tex}_{i % NTEX[tex]}"}.jpg', light=tex in LIGHT)
         if tex == prev_tex and tex not in ('video', 'pintura'): errs.append(f'escena {n}: misma textura que la anterior ({tex})')
         prev_tex = tex
         sc = dict(n=n, start=round(start, 2), end=round(end, 2), bg=bg, els=els)
@@ -700,8 +706,7 @@ def build(scenes, audio_end, end_screen=12.0):
         if 'cam' in sp: sc['cam'] = sp['cam']
         out.append(sc)
     if errs: sys.exit('Plan con problemas:\n  ' + '\n  '.join(errs))
-    return dict(duration=round(audio_end + end_screen, 2), audioEnd=round(audio_end, 2), scenes=out,
-                fonts={'Hespera': 'rico8/fonts/hespera.otf'})
+    return dict(duration=round(audio_end + end_screen, 2), audioEnd=round(audio_end, 2), scenes=out)
 
 
 if __name__ == '__main__':

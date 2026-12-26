@@ -1,6 +1,6 @@
 # ¿Y si te haces rico de golpe? — Pendientes
 
-> **Versión corregida con tus 72 observaciones.** Qué cambió en cada punto: `09_correcciones.md`.
+> **Versión corregida con tus dos rondas de observaciones (72 y 12).** Qué cambió en cada punto: `09_correcciones.md`.
 
 ## Fase 2: lista para subir
 - **Video largo:** `video/si-te-haces-rico-de-golpe.mp4` (11:52 más 12 s de pantalla final, unos 90 MB). Hay una copia en alta calidad en `out/si-te-haces-rico-de-golpe_alta-calidad.mp4` (no se sube al repositorio).
@@ -37,11 +37,13 @@
 
 ## Notas
 - **Impresora de matriz (`recorte_043_b`):** se le tapó el logo de la marca.
-- **Short 1:** la última frase va en susurro. En pantalla aparece escrita en letra serif junto a la puerta, y por eso esos segundos no llevan subtítulos (para no repetir el mismo texto).
+- **Short 1:** la última frase va en susurro. En pantalla aparece escrita junto a la puerta, y por eso esos segundos no llevan subtítulos (para no repetir el mismo texto).
 - **Short 3:** ahora salen las fotos reales del ganador disfrazado, igual que en el largo.
 - **Tus dibujos del personaje** están en el repositorio, en `personaje_referencia/`. Si prefieres que no estén ahí, dime y los quito.
 
 - **Fotos reales y logos:** las fotos de prensa tienen dueño y los logos de Apple y Disney también. Cada logo dura menos de 3 segundos por aparición, pero eso baja el riesgo de un reclamo, no lo quita. De dónde salió cada imagen está en `06_recursos.md`, «Fotos reales».
+- **La escena de Chiapas (8:21):** en Envato no hay fotos de gente de Chiapas que deja su casa. La casa es de Oaxaca y la señora con la niña va de espaldas por un camino de tierra (la foto no dice de qué país es).
+- **Subtítulos de los shorts:** llevan mayúscula solo cuando empieza una oración, porque son la misma frase que sigue. Los demás textos sí empiezan siempre con mayúscula.
 - **Foto de Bud Post:** sale de un video de YouTube y se ve retocada. No encontré al dueño de la foto original.
 
 ## De tu lado

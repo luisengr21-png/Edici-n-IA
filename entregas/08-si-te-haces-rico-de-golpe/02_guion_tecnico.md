@@ -7,7 +7,7 @@
 
 ## Leyenda
 - **Paleta:** amarillo `#f6d208` (acento y palabra clave) · negro `#111111` (fondo base) · blanco `#ffffff` (texto, contornos, doodles) · gris `#777777` (secundario) · naranja `#e65b25` (alertas, giros, tensión) · verde `#244a3a` (calma, reflexión). Los colores extra llevan su razón en cada escena.
-- **Letras:** **condensada** (Anton) para impactos y sellos · **serif** (Hespera) para los momentos poéticos y las citas · **manuscrita** (Caveat) para notas y doodles.
+- **Letras:** **condensada** (Anton) para impactos y sellos · **serif** (DM Serif Display) para los momentos poéticos y las citas · **manuscrita** (Caveat) para notas y doodles.
 - **Textura:** todas las escenas llevan textura (del paquete de `08_fuentes_y_texturas.md`), nunca la misma dos veces seguidas, con un grano casi imperceptible y sin polvo.
 - **Recursos tuyos:** `recorte_NNN.png` (PNG sin fondo; el contorno blanco se lo pongo yo), `pintura_NNN.jpg`, `foto_NNN.jpg`, `escena_NNN.mp4` y `personaje_NNN` (ver `06_recursos.md`).
 - **Lo hago yo:** textos, sellos, flechas, círculos, subrayados, tachones, doodles, gráficas, mapas y el marcador del Melate.
@@ -54,7 +54,7 @@
 
 - **Qué se ve, en orden:** William «Bud» Post (0.0 s)
 - **Archivos:** `bud.png`
-- **Texto en pantalla:** «William «Bud» Post» (condensada) · «Ganar le tomó un segundo. Perderlo, apenas un año.» (serif)
+- **Texto en pantalla:** «William «Bud» Post» (condensada) · «Ganar le tomó un segundo.» (serif) · «Perderlo, apenas un año.» (serif)
 - **Fondo:** Papel envejecido de archivo · base papel envejecido · **color extra: papel envejecido**, porque es una ficha de archivo y le da a la frase un aire de memoria
 - **Entrada:** fundido lento desde negro, porque después del susurro viene una pausa larga: la escena tiene que respirar
 
@@ -135,7 +135,7 @@
 
 - **Qué se ve, en orden:** calendario (0.1 s) · línea (2.3 s) · Pirámides de Egipto recortadas (2.5 s) · Pintura rupestre de animales (2.9 s)
 - **Archivos:** `recorte_015_a.png`, `recorte_015_b.jpg`
-- **Texto en pantalla:** «hoy» (manuscrita) · «200 mil años» (condensada)
+- **Texto en pantalla:** «Hoy» (manuscrita) · «200 mil años» (condensada)
 - **Fondo:** Papel negro con fibras · base negro
 
 ### 16 · 1:39–1:49 · fotocopia
@@ -159,7 +159,7 @@
 ### 18 · 1:56–2:03 · tinta
 > «Pues a mucha gente le pasa lo contrario, y hasta tiene nombre: el síndrome de la riqueza repentina.»
 
-- **Qué se ve, en orden:** hoja de papel «EXPEDIENTE · PSICOLOGÍA / síndrome de la riqueza repentina» (0.0 s)
+- **Qué se ve, en orden:** hoja de papel «EXPEDIENTE · PSICOLOGÍA / Síndrome de la riqueza repentina» (0.0 s)
 - **Fondo:** Manchas de tinta sobre papel negro · base negro
 
 ### 19 · 2:03–2:13 · fotocopia
@@ -205,7 +205,7 @@
 > «Los de premios grandes no se salvaron de la bancarrota. Nada más la retrasaron unos años.»
 
 - **Qué se ve, en orden:** gráfica de líneas (0.0 s)
-- **Texto en pantalla:** «BANCARROTA» (condensada) · «solo la retrasaron» (manuscrita)
+- **Texto en pantalla:** «BANCARROTA» (condensada) · «Solo la retrasaron» (manuscrita)
 - **Fondo:** Papel negro con fibras · base negro
 
 ### 25 · 2:52–3:01 · papel verde
@@ -213,7 +213,7 @@
 
 - **Qué se ve, en orden:** Casas de colores junto al agua en un pueblo de Suecia (0.0 s) · Seis socios de pie (2.4 s) · Pareja que recibe las llaves de su casa (6.0 s)
 - **Archivos:** `foto_025.jpg`, `recorte_n_socios.png`, `foto_n_llaves.jpg`
-- **Texto en pantalla:** «+10 AÑOS» (condensada) · «más contentos» (manuscrita)
+- **Texto en pantalla:** «+10 AÑOS» (condensada) · «Más contentos» (manuscrita)
 - **Fondo:** Papel verde con textura · base verde
 
 ### 26 · 3:01–3:07 · papel negro arrugado
@@ -227,7 +227,7 @@
 > «Así que vamos a jugar. Tus ciento cincuenta millones están en el marcador. A ver qué tan rápido se van.»
 
 - **Qué se ve, en orden:** marcador del Melate (0.1 s)
-- **Texto en pantalla:** «¿qué tan rápido se van?» (manuscrita)
+- **Texto en pantalla:** «¿Qué tan rápido se van?» (manuscrita)
 - **Fondo:** Papel negro con fibras · base negro
 
 
@@ -248,7 +248,7 @@
 > «Pues tiene su lógica. El que compra boletos cada semana es alguien al que le gusta arriesgarse.»
 
 - **Qué se ve, en orden:** calendario (0.1 s)
-- **Texto en pantalla:** «cada semana» (manuscrita)
+- **Texto en pantalla:** «Cada semana» (manuscrita)
 - **Fondo:** Papel negro arrugado · base negro
 
 ### 30 · 3:30–3:36 · tinta
@@ -256,7 +256,7 @@
 
 - **Qué se ve, en orden:** Boleto de lotería genérico (0.1 s) · Dos dados rojos (2.1 s)
 - **Archivos:** `recorte_001.png`, `recorte_028_b.png`
-- **Texto en pantalla:** «la suerte está de su lado» (manuscrita)
+- **Texto en pantalla:** «La suerte está de su lado» (manuscrita)
 - **Fondo:** Manchas de tinta sobre papel negro · base negro
 
 ### 31 · 3:36–3:42 · periódico
@@ -280,7 +280,7 @@
 
 - **Qué se ve, en orden:** de fondo: Malecón o paseo frente al mar con edificios de casinos iluminados de noche · Malecón o paseo frente al mar con edificios de casinos iluminados de noche (0.1 s) · Casa rodante vieja (7.3 s)
 - **Archivos:** `escena_033.mp4`, `recorte_006.png`
-- **Texto en pantalla:** «malos negocios» (manuscrita) · «años después…» (manuscrita)
+- **Texto en pantalla:** «Malos negocios» (manuscrita) · «Años después…» (manuscrita)
 - **Fondo:** Clip de stock desenfocado, con capa negra encima · base negro
 
 ### 34 · 3:58–4:04 · papel envejecido
@@ -294,7 +294,7 @@
 ### 35 · 4:04–4:13 · fieltro verde
 > «Y el casino tiene algo muy peligroso: no tiene techo. Gastarte ciento cincuenta millones en cosas cuesta trabajo.»
 
-- **Qué se ve, en orden:** Fichas de casino apiladas (0.1 s) · dibujo a mano (3.6 s)
+- **Qué se ve, en orden:** Fichas de casino apiladas (0.1 s)
 - **Archivos:** `recorte_028_a.png`
 - **Texto en pantalla:** «NO TIENE TECHO» (condensada)
 - **Fondo:** Fieltro verde de mesa de juego · base verde
@@ -304,15 +304,14 @@
 
 - **Qué se ve, en orden:** Casa grande y elegante (0.1 s) · Coche clásico de colección (2.4 s)
 - **Archivos:** `recorte_036_a.png`, `recorte_036_b.png`
-- **Texto en pantalla:** «trámites» (manuscrita) · «se revende» (manuscrita)
+- **Texto en pantalla:** «Trámites» (manuscrita) · «Se revende» (manuscrita)
 - **Fondo:** Cartón corrugado · base kraft · **color extra: kraft del cartón**, porque es el papeleo de las compras grandes, como una caja de archivo
 
 ### 37 · 4:17–4:25 · video oscuro
 > «En la mesa de blackjack, en cambio, aunque juegues perfecto, el casino se queda con un pedacito de cada apuesta.»
 
-- **Qué se ve, en orden:** de fondo: Crupier repartiendo cartas en una mesa de blackjack · Crupier repartiendo cartas en una mesa de blackjack (0.1 s) · flecha (6.1 s)
-- **Archivos:** `escena_037.mp4`
-- **Texto en pantalla:** «un pedacito de cada apuesta» (manuscrita)
+- **Qué se ve, en orden:** de fondo: Crupier repartiendo cartas en una mesa de blackjack · Crupier repartiendo cartas en una mesa de blackjack (0.1 s) · foto_n_crupier (4.2 s) · círculo a mano (5.5 s)
+- **Archivos:** `escena_037.mp4`, `foto_n_crupier.jpg`
 - **Fondo:** Clip de stock desenfocado, con capa negra encima · base negro
 
 ### 38 · 4:25–4:32 · pizarrón verde
@@ -320,7 +319,7 @@
 
 - **Qué se ve, en orden:** Fichas de casino apiladas (0.1 s) · subrayado (6.5 s)
 - **Archivos:** `recorte_028_a.png`
-- **Texto en pantalla:** «medio millón por mano» (manuscrita) · «× 50 manos por hora» (manuscrita) · «+2 millones de pesos cada hora» (condensada)
+- **Texto en pantalla:** «Medio millón por mano» (manuscrita) · «× 50 manos por hora» (manuscrita) · «+2 millones de pesos cada hora» (condensada)
 - **Fondo:** Pizarrón verde con restos de gis · base verde
 
 ### 39 · 4:32–4:38 · pintura
@@ -357,16 +356,16 @@
 ### 43 · 4:58–5:11 · fotocopia
 > «En 1992 lo intentó en Virginia, en Estados Unidos. Juntó a cientos de socios, imprimió millones de boletos y los mandó comprar …»
 
-- **Qué se ve, en orden:** mapa o camino (0.1 s) · Seis socios de pie (3.9 s) · Impresora vieja de matriz de puntos (5.6 s) · Cajas de cartón abiertas llenas de papeles o boletos (6.0 s) · Boleto de lotería genérico (7.4 s) · Billetes de cien dólares cayendo (9.9 s)
-- **Archivos:** `recorte_n_socios.png`, `recorte_043_b.png`, `recorte_043_a.png`, `recorte_001.png`, `recorte_n_billetes.png`
+- **Qué se ve, en orden:** mapa o camino (0.1 s) · Seis socios de pie (3.9 s) · Impresora vieja de matriz de puntos (5.6 s) · recorte_n_boleta_0 (6.0 s) · recorte_n_boleta_1 (6.1 s) · recorte_n_boleta_2 (6.2 s) · recorte_n_boleta_0 (6.4 s) · recorte_n_boleta_1 (6.5 s) · recorte_n_boleta_2 (6.6 s) · recorte_n_boleta_0 (7.4 s) · recorte_n_boleta_1 (7.6 s) · recorte_n_boleta_2 (7.9 s) · recorte_n_boleta_0 (8.1 s) · recorte_n_boleta_1 (8.3 s) · recorte_n_boleta_2 (8.5 s) · recorte_n_boleta_0 (8.7 s) · Billetes de cien dólares cayendo (9.9 s)
+- **Archivos:** `recorte_n_socios.png`, `recorte_043_b.png`, `recorte_n_boleta_0.png`, `recorte_n_boleta_1.png`, `recorte_n_boleta_2.png`, `recorte_n_billetes.png`
 - **Texto en pantalla:** «1992» (condensada) · «$27 millones de dólares» (condensada)
 - **Fondo:** Fotocopia gastada: negro con grano y manchas grises · base negro y gris
 
 ### 44 · 5:11–5:20 · cartón
 > «En su vida, Mandel ganó la lotería catorce veces. Y las loterías, muy deportivas, respondieron cambiando las reglas.»
 
-- **Qué se ve, en orden:** Stefan Mandel en su oficina (0.0 s) · Boleto de lotería genérico (2.7 s)
-- **Archivos:** `mandel.jpg`, `recorte_001.png`
+- **Qué se ve, en orden:** Stefan Mandel en su oficina (0.0 s) · recorte_n_boleta_0 (2.7 s) · recorte_n_boleta_1 (2.8 s) · recorte_n_boleta_2 (2.9 s) · recorte_n_boleta_0 (3.1 s) · recorte_n_boleta_1 (3.2 s) · recorte_n_boleta_2 (3.3 s) · recorte_n_boleta_0 (3.4 s) · recorte_n_boleta_1 (3.5 s) · recorte_n_boleta_2 (3.7 s) · recorte_n_boleta_0 (3.8 s) · recorte_n_boleta_1 (3.9 s) · recorte_n_boleta_2 (4.0 s) · recorte_n_boleta_0 (4.1 s) · recorte_n_boleta_1 (4.3 s)
+- **Archivos:** `mandel.jpg`, `recorte_n_boleta_0.png`, `recorte_n_boleta_1.png`, `recorte_n_boleta_2.png`
 - **Texto en pantalla:** «14 veces» (condensada) · «REGLAS NUEVAS» (sello)
 - **Fondo:** Cartón corrugado · base kraft · **color extra: kraft del cartón**, porque son las cajas donde Mandel guardaba los boletos
 
@@ -412,7 +411,7 @@
 
 - **Qué se ve, en orden:** Tiro al blanco de verdad (0.1 s) · Mano señalando con el dedo índice (4.1 s)
 - **Archivos:** `recorte_n_diana.png`, `recorte_049.png`
-- **Texto en pantalla:** «tus ex» (manuscrita)
+- **Texto en pantalla:** «Tus ex» (manuscrita)
 - **Fondo:** Manchas de tinta sobre papel negro · base negro
 
 > **Música → Contrabajo con arco (la del inicio).** Buscar en Epidemic: «bowed double bass, low suspense, slow pulse, noir». Por qué: regresa Bud Post: la misma pista del gancho lo conecta con el principio
@@ -427,7 +426,7 @@
 ### 51 · 5:57–6:04 · periódico
 > «Una exnovia lo demandó y se quedó con una parte del premio. Sus familiares lo convencieron de meterle dinero a negocios que tronaron.»
 
-- **Qué se ve, en orden:** hoja de papel «una demanda / negocios que tronaron» (0.1 s) · Mazo de juez de madera (1.5 s)
+- **Qué se ve, en orden:** Mazo de juez de madera (0.3 s) · hoja de papel «1. / Una demanda» (1.5 s) · hoja de papel «2. / Negocios que tronaron» (4.1 s)
 - **Archivos:** `recorte_051.png`
 - **Fondo:** Periódico viejo con una capa oscura encima · base gris
 
@@ -450,8 +449,8 @@
 ### 54 · 6:13–6:19 · papel verde
 > «Claro, tú puedes pagar a los mejores abogados. Algunos cobran dos mil quinientos dólares la hora.»
 
-- **Qué se ve, en orden:** imagen fija (0.1 s) · Reloj de arena antiguo (1.1 s) · Abogado de traje con portafolio (1.6 s)
-- **Archivos:** `personaje_054.png`, `recorte_005.png`, `recorte_048.png`
+- **Qué se ve, en orden:** imagen fija (0.1 s) · foto_n_honorarios (0.7 s)
+- **Archivos:** `personaje_054.png`, `foto_n_honorarios.jpg`
 - **Texto en pantalla:** «$2,500 dólares la hora» (condensada)
 - **Fondo:** Papel verde con textura · base verde
 - **Personaje:** `personaje_054.png`
@@ -480,15 +479,15 @@
 
 - **Qué se ve, en orden:** Billetes de cien dólares cayendo (0.1 s) · Casa grande y elegante (5.0 s) · flecha (6.6 s) · Coche clásico de colección (7.9 s)
 - **Archivos:** `recorte_n_billetes.png`, `recorte_036_a.png`, `recorte_036_b.png`
-- **Texto en pantalla:** «vale más» (manuscrita)
+- **Texto en pantalla:** «Vale más» (manuscrita)
 - **Fondo:** Cartón corrugado · base kraft · **color extra: kraft del cartón**, porque regresan las compras grandes de la trampa 1
 
 ### 58 · 6:43–6:49 · papel negro arrugado
 > «Los millonarios hasta se quejan de que el dinero atrae más dinero. Pobrecitos.»
 
-- **Qué se ve, en orden:** Moneda dorada (0.1 s)
-- **Archivos:** `recorte_058.png`
-- **Texto en pantalla:** «el dinero atrae más dinero» (manuscrita) · «POBRECITOS» (sello)
+- **Qué se ve, en orden:** recorte_n_moneda (0.1 s) · recorte_n_moneda2 (2.7 s)
+- **Archivos:** `recorte_n_moneda.png`, `recorte_n_moneda2.png`
+- **Texto en pantalla:** «El dinero atrae más dinero» (manuscrita) · «POBRECITOS» (sello)
 - **Fondo:** Papel negro arrugado · base negro
 
 ### 59 · 6:49–6:58 · tinta
@@ -521,7 +520,7 @@
 
 - **Qué se ve, en orden:** Patrulla de noche (0.1 s) · Maletín de piel abierto y vacío (3.6 s)
 - **Archivos:** `foto_n_patrulla.jpg`, `recorte_062.png`
-- **Texto en pantalla:** «medio millón de dólares» (condensada)
+- **Texto en pantalla:** «Medio millón de dólares» (condensada)
 - **Fondo:** Papel negro con fibras · base negro
 
 ### 63 · 7:20–7:25 · fotocopia
@@ -554,7 +553,7 @@
 
 - **Qué se ve, en orden:** Mano abierta pidiendo (3.3 s) · Boleto de lotería genérico (3.9 s)
 - **Archivos:** `recorte_003.png`, `recorte_001.png`
-- **Texto en pantalla:** «AVISO» (sello) · «mi comisión es voluntaria» (manuscrita)
+- **Texto en pantalla:** «AVISO» (sello) · «Mi comisión es voluntaria» (manuscrita)
 - **Fondo:** Papel negro con fibras · base negro
 
 
@@ -605,8 +604,8 @@
 ### 72 · 8:21–8:28 · papel negro
 > «Tiempo después, varias familias denunciaron que un grupo armado les exigía ese dinero, y tuvieron que dejar sus casas.»
 
-- **Qué se ve, en orden:** Casa de adobe abandonada (0.1 s) · Familia de espaldas con maletas (1.2 s) · Siluetas de un grupo armado (3.0 s)
-- **Archivos:** `foto_n_casa_sola.jpg`, `recorte_n_familia.png`, `foto_n_armados.jpg`
+- **Qué se ve, en orden:** foto_n_casa_oaxaca (0.1 s) · Siluetas de un grupo armado (2.9 s) · foto_n_casa_oaxaca (5.4 s) · foto_n_camino (5.6 s) · Maleta vieja de tela o cartón (6.4 s)
+- **Archivos:** `foto_n_casa_oaxaca.jpg`, `foto_n_armados.jpg`, `foto_n_camino.jpg`, `recorte_072.png`
 - **Fondo:** Papel negro con fibras · base negro
 
 > **Música → Marimba y piano (regresa).** Buscar en Epidemic: «marimba, wooden percussion, piano, steady, warm». Por qué: regresa el instructivo después de la pausa triste
@@ -653,7 +652,7 @@
 
 - **Qué se ve, en orden:** de fondo: «El abogado del pueblo» de Pieter Brueghel el Joven · flecha (1.8 s) · Billetes de cien dólares cayendo (3.6 s)
 - **Archivos:** `pintura_046.jpg`, `recorte_n_billetes.png`
-- **Texto en pantalla:** «décadas de experiencia» (manuscrita)
+- **Texto en pantalla:** «Décadas de experiencia» (manuscrita)
 - **Fondo:** Pintura antigua de fondo (con una capa oscura) · base el color de la pintura · **color extra: los ocres de la pintura**, porque regresa el despacho del abogado del pueblo
 
 ### 79 · 9:02–9:13 · fotocopia
@@ -661,7 +660,7 @@
 
 - **Qué se ve, en orden:** Billetes de cien dólares cayendo (0.2 s) · Caja fuerte de metal con la puerta abierta (5.0 s) · Billetes de cien dólares cayendo (6.5 s)
 - **Archivos:** `recorte_n_billetes.png`, `recorte_079.png`
-- **Texto en pantalla:** «PASO 3: FIDEICOMISO» (condensada) · «tu nombre» (manuscrita)
+- **Texto en pantalla:** «PASO 3: FIDEICOMISO» (condensada) · «Tu nombre» (manuscrita)
 - **Fondo:** Fotocopia gastada: negro con grano y manchas grises · base negro y gris
 
 ### 80 · 9:13–9:21 · papel negro
@@ -669,7 +668,7 @@
 
 - **Qué se ve, en orden:** Caja fuerte de metal con la puerta abierta (0.0 s) · Mazo de juez de madera (1.7 s)
 - **Archivos:** `recorte_079.png`, `recorte_051.png`
-- **Texto en pantalla:** «así lo hacen las familias ricas» (manuscrita)
+- **Texto en pantalla:** «Así lo hacen las familias ricas» (manuscrita)
 - **Fondo:** Papel negro con fibras · base negro
 
 ### 81 · 9:21–9:33 · papel verde
@@ -677,7 +676,7 @@
 
 - **Qué se ve, en orden:** Colchón viejo (0.3 s) · Billetes de cien dólares cayendo (3.1 s)
 - **Archivos:** `recorte_081.png`, `recorte_n_billetes.png`
-- **Texto en pantalla:** «PASO 4: PONLO A TRABAJAR» (condensada) · «inflación» (manuscrita)
+- **Texto en pantalla:** «PASO 4: PONLO A TRABAJAR» (condensada) · «Inflación» (manuscrita)
 - **Fondo:** Papel verde con textura · base verde
 
 ### 82 · 9:33–9:41 · video oscuro
@@ -685,7 +684,7 @@
 
 - **Qué se ve, en orden:** de fondo: Pantallas con gráficas y números de la bolsa de valores · Planta pequeña en maceta de barro (0.0 s) · Fichas de casino apiladas (3.6 s) · Antifaz de carnaval negro (6.5 s)
 - **Archivos:** `escena_082.mp4`, `recorte_084.png`, `recorte_028_a.png`, `recorte_007.png`
-- **Texto en pantalla:** «el casino disfrazado» (manuscrita)
+- **Texto en pantalla:** «El casino disfrazado» (manuscrita)
 - **Fondo:** Clip de stock desenfocado, con capa negra encima · base negro
 
 ### 83 · 9:41–9:50 · pizarrón verde
@@ -693,7 +692,7 @@
 
 - **Qué se ve, en orden:** Calculadora de escritorio vieja (0.2 s) · Billetes de cien dólares cayendo (2.0 s) · subrayado (7.6 s)
 - **Archivos:** `recorte_083.png`, `recorte_n_billetes.png`
-- **Texto en pantalla:** «PÁGATE UN SUELDO» (condensada) · «del 2 al 5 % al año» (manuscrita)
+- **Texto en pantalla:** «PÁGATE UN SUELDO» (condensada) · «Del 2 al 5 % al año» (manuscrita)
 - **Fondo:** Pizarrón verde con restos de gis · base verde
 
 ### 84 · 9:50–9:53 · papel verde
@@ -701,7 +700,7 @@
 
 - **Qué se ve, en orden:** Planta pequeña en maceta de barro (0.1 s)
 - **Archivos:** `recorte_084.png`
-- **Texto en pantalla:** «lo demás sigue creciendo» (manuscrita)
+- **Texto en pantalla:** «Lo demás sigue creciendo» (manuscrita)
 - **Fondo:** Papel verde con textura · base verde
 
 ### 85 · 9:53–10:03 · papel negro arrugado
@@ -709,7 +708,7 @@
 
 - **Qué se ve, en orden:** imagen fija (0.1 s)
 - **Archivos:** `personaje_085.png`
-- **Texto en pantalla:** «de 250 mil a 600 mil al mes» (condensada) · «para siempre» (manuscrita)
+- **Texto en pantalla:** «De 250 mil a 600 mil al mes» (condensada) · «Para siempre» (manuscrita)
 - **Fondo:** Papel negro arrugado · base negro
 - **Personaje:** `personaje_085.png`
 
@@ -733,7 +732,7 @@
 
 - **Qué se ve, en orden:** Globo terráqueo antiguo de escritorio (0.0 s) · Maleta vieja de tela o cartón (2.9 s) · Abogado de traje con portafolio (6.4 s) · Asesor financiero con traje y carpeta (6.6 s)
 - **Archivos:** `recorte_086.png`, `recorte_072.png`, `recorte_048.png`, `recorte_076.png`
-- **Texto en pantalla:** «paso 2» (manuscrita)
+- **Texto en pantalla:** «Paso 2» (manuscrita)
 - **Fondo:** Manchas de tinta sobre papel negro · base negro
 
 
@@ -744,9 +743,9 @@
 ### 89 · 10:27–10:38 · papel verde
 > «Claro, para casi todos nosotros el verdadero paso uno es otro: tener el millón. Y la forma más común de llegar ahí …»
 
-- **Qué se ve, en orden:** Globo dorado con forma de 1 (0.0 s) · Boleto de lotería genérico (9.5 s) · X a mano (10.7 s)
-- **Archivos:** `recorte_n_uno.png`, `recorte_001.png`
-- **Texto en pantalla:** «el verdadero paso» (manuscrita) · «TENER EL MILLÓN» (condensada)
+- **Qué se ve, en orden:** Globo dorado con forma de 1 (0.0 s) · recorte_n_boleta_1 (9.5 s) · X a mano (10.7 s)
+- **Archivos:** `recorte_n_uno.png`, `recorte_n_boleta_1.png`
+- **Texto en pantalla:** «El verdadero paso» (manuscrita) · «TENER EL MILLÓN» (condensada)
 - **Fondo:** Papel verde con textura · base verde
 - **Entrada:** fundido lento desde negro, porque empieza el cierre: baja el ritmo
 
@@ -755,7 +754,7 @@
 
 - **Qué se ve, en orden:** Steve Jobs, 1984 (0.0 s) · Logo de Apple (1.1 s) · tachón (6.5 s)
 - **Archivos:** `jobs.jpg`, `apple.png`
-- **Texto en pantalla:** «la empresa más valiosa» (condensada)
+- **Texto en pantalla:** «La empresa más valiosa» (condensada)
 - **Fondo:** Papel negro con fibras · base negro
 
 ### 91 · 10:46–10:55 · cartón
@@ -779,7 +778,7 @@
 
 - **Qué se ve, en orden:** Bloques de madera de construcción apilados (0.0 s) · Planta pequeña en maceta de barro (3.4 s)
 - **Archivos:** `recorte_093.png`, `recorte_084.png`
-- **Texto en pantalla:** «algo que se construye» (manuscrita)
+- **Texto en pantalla:** «Algo que se construye» (manuscrita)
 - **Fondo:** Papel verde con textura · base verde
 
 ### 94 🪝 · 11:08–11:20 · papel envejecido
@@ -811,7 +810,7 @@
 
 - **Qué se ve, en orden:** el personaje (0.1 s)
 - **Archivos:** `personaje_097.webm`
-- **Texto en pantalla:** «¿a quién se lo contarías primero?» (manuscrita)
+- **Texto en pantalla:** «¿A quién se lo contarías primero?» (manuscrita)
 - **Fondo:** Papel verde con textura · base verde
 - **Personaje:** `personaje_097.gif`
 
@@ -819,6 +818,6 @@
 > «Suscribirte es una de esas decisiones chiquitas: no cuesta nada, y de todo lo que vimos, es lo que menos te puede dejar en bancarrota.»
 
 - **Qué se ve, en orden:** dibujo a mano (0.1 s) · palomita (2.0 s)
-- **Texto en pantalla:** «no te deja en bancarrota» (manuscrita)
+- **Texto en pantalla:** «No te deja en bancarrota» (manuscrita)
 - **Fondo:** Papel negro con fibras · base negro
 

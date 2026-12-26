@@ -1,6 +1,6 @@
 // Motor del estilo «editorial» (CLAUDE.md, «Estilo de edición», desde el 8.º video). Tipo Vox:
 // fondo negro con textura en cada escena, recortes con contorno blanco y sombra dura y corta, fotos con esquinas rectas
-// (orilla rasgada, fotocopia o cinta), tipografía con intención (Anton para impactos, Hespera para lo poético,
+// (orilla rasgada, fotocopia o cinta), tipografía con intención (Anton para impactos, DM Serif Display para lo poético,
 // Caveat para notas), doodles a mano en blanco/amarillo/naranja, gráficas, mapas y un marcador mecánico.
 // Corte directo por defecto; la cámara solo se mueve para seguir algo. El grano es apenas perceptible y va quieto
 // (decisión del creador, 8.º video: nada de polvo ni rayones de película encima).
@@ -8,9 +8,9 @@ import React from 'react';
 import {AbsoluteFill, Freeze, Img, Loop, OffthreadVideo, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {clamp, eio, eo, hash, lerp, spr} from './kit';
 
-export const P = {yellow: '#f6d208', black: '#111111', white: '#ffffff', gray: '#777777', orange: '#e65b25', green: '#244a3a', ink: '#111111',
+export const P = {yellow: '#f6d208', red: '#d3121b', black: '#111111', white: '#ffffff', gray: '#777777', orange: '#e65b25', green: '#244a3a', ink: '#111111',
   postit: '#f6d208', kraft: '#c9a46c', aged: '#e9dcc0', paper: '#f2ede2'};
-const F = {anton: 'Anton, Impact, sans-serif', serif: 'Hespera, Georgia, serif', hand: 'Caveat, cursive'};
+const F = {anton: 'Anton, Impact, sans-serif', serif: '"DM Serif Display", Georgia, serif', hand: 'Caveat, cursive'};
 const STICK = 'drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff) drop-shadow(9px 11px 0 rgba(0,0,0,0.55))';
 const HARD = 'drop-shadow(9px 11px 0 rgba(0,0,0,0.5))';
 
@@ -32,6 +32,7 @@ export const useFonts = (extra?: Record<string, string>) => {
     const fs = [
       new FontFace('Anton', `url(${staticFile('canal/fonts/anton-regular.ttf')})`),
       new FontFace('Caveat', `url(${staticFile('canal/fonts/caveat-700.woff2')})`),
+      new FontFace('DM Serif Display', `url(${staticFile('canal/fonts/dm-serif-display-400.woff2')})`),
       ...Object.entries(extra ?? {}).map(([fam, src]) => new FontFace(fam, `url(${staticFile(src)})`)),
     ];
     Promise.all(fs.map((f) => f.load().then((x) => document.fonts.add(x)))).then(() => continueRender(h));
@@ -265,7 +266,7 @@ const Stroke: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, 
   if (T < e.at) return null;
   if (e.out != null && T > e.out + 0.3) return null;
   const outO = e.out != null && T > e.out ? 1 - eio(T, e.out, 0.3) : 1;
-  const c = col(e.color ?? (e.k === 'x' ? 'orange' : 'yellow'), light);
+  const c = col(e.color ?? (e.k === 'x' ? 'red' : 'yellow'), light);
   const w = e.w ?? 9;
   const p = eio(T, e.at, e.dur ?? (e.k === 'circle' ? 0.55 : e.k === 'path' ? 0.9 : 0.35));
   const paths: string[] = [];
@@ -284,6 +285,7 @@ const Stroke: React.FC<{e: El; T: number; seed: number; light: boolean}> = ({e, 
   const n = paths.length;
   return (
     <svg width={VW} height={VH} style={{position: 'absolute', inset: 0, overflow: 'visible', opacity: outO, filter: light ? undefined : 'drop-shadow(3px 4px 0 rgba(0,0,0,0.45))'}}>
+      {e.k === 'x' && paths.map((d, i) => <path key={`b${i}`} d={d} fill="none" stroke="#fff" strokeWidth={w + 12} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - clamp(p * n - i)} opacity={p * n - i > 0 ? 1 : 0} />)}
       {paths.map((d, i) => {
         const pi = clamp(p * n - i);
         return <path key={i} d={d} fill={e.fill ?? 'none'} fillOpacity={(e.fillOp ?? 1) * clamp((pi - 0.55) / 0.45)} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - pi} opacity={e.op ?? 1} />;

@@ -201,7 +201,7 @@ def generar(ent, rows_file, transcript, titulo, nota_recursos='', aprox=False, d
     L.append('**Estilo:** editorial, tipo Vox (ver CLAUDE.md, «Estilo de edición»): recortes, texturas, tipografía y metáforas visuales. Corte directo salvo que se diga otra cosa.\n')
     L.append('## Leyenda')
     L.append('- **Paleta:** amarillo `#f6d208` (acento y palabra clave) · negro `#111111` (fondo base) · blanco `#ffffff` (texto, contornos, doodles) · gris `#777777` (secundario) · naranja `#e65b25` (alertas, giros, tensión) · verde `#244a3a` (calma, reflexión). Los colores extra llevan su razón en cada escena.')
-    L.append('- **Letras:** **condensada** (Anton) para impactos y sellos · **serif** (Hespera) para los momentos poéticos y las citas · **manuscrita** (Caveat) para notas y doodles.')
+    L.append('- **Letras:** **condensada** (Anton) para impactos y sellos · **serif** (DM Serif Display) para los momentos poéticos y las citas · **manuscrita** (Caveat) para notas y doodles.')
     L.append('- **Textura:** todas las escenas llevan textura (del paquete de `08_fuentes_y_texturas.md`), nunca la misma dos veces seguidas, con un grano casi imperceptible y sin polvo.')
     L.append('- **Recursos tuyos:** `recorte_NNN.png` (PNG sin fondo; el contorno blanco se lo pongo yo), `pintura_NNN.jpg`, `foto_NNN.jpg`, `escena_NNN.mp4` y `personaje_NNN` (ver `06_recursos.md`).')
     L.append('- **Lo hago yo:** textos, sellos, flechas, círculos, subrayados, tachones, doodles, gráficas, mapas y el marcador del Melate.')

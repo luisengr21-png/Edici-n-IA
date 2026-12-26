@@ -97,8 +97,7 @@ def personaje():
         if '_original' in b or b.endswith('_base_original.png'): continue
         shutil.copy(f, os.path.join(OUT, 'personaje', b))
     salto()
-    shutil.copy(f'{SRC}/FUENTES/fuente_hespera/Hespera.otf', os.path.join(OUT, 'fonts', 'hespera.otf'))
-    print('personaje y letra listos')
+    print('personaje listo')
 
 
 def salto():
@@ -123,7 +122,7 @@ def salto():
 def recortes(modelo):
     tmp = os.path.join(OUT, 'recortes', '_tmp')
     pend = [f for f in sorted(glob.glob(f'{SRC}/RECORTES/*_original.jpg'))
-            if '015_b' not in f and not os.path.exists(os.path.join(OUT, 'recortes', os.path.basename(f).replace('_original.jpg', '.png')))]
+            if '015_b' not in f and not any(x in f for x in ('n_moneda', 'n_boletas')) and not os.path.exists(os.path.join(OUT, 'recortes', os.path.basename(f).replace('_original.jpg', '.png')))]
     if pend:
         subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'estilo', 'quitar_fondo.py'), modelo, tmp, *pend], check=True)
     for f in glob.glob(os.path.join(tmp, '*.png')):
@@ -192,6 +191,38 @@ def arreglos():
     Image.fromarray(np.dstack([a, al * 255]).astype('uint8'), 'RGBA').save(os.path.join(R, 'recorte_n_sol.png'))
 
 
+def ronda2():
+    """Segunda ronda de observaciones: monedas con relieve y boletos de otro estilo (hechos con una foto real de boletas)."""
+    from PIL import ImageDraw, ImageFont
+    R = os.path.join(OUT, 'recortes'); S = f'{SRC}/RECORTES/recorte_n_'
+    for n, (x0, x1, y0, y1) in {'moneda': (369, 1589, 58, 1272), 'moneda2': (590, 1398, 254, 1050)}.items():
+        im = Image.open(f'{S}{n}_original.jpg').convert('RGB'); im.thumbnail((2000, 2000)); W, H = im.size
+        m = Image.new('L', (W * 2, H * 2)); ImageDraw.Draw(m).ellipse([x0 * 2 + 4, y0 * 2 + 4, x1 * 2 - 4, y1 * 2 - 4], fill=255)
+        im.putalpha(m.resize((W, H), Image.LANCZOS)); im = im.crop((x0, y0, x1, y1)); im.thumbnail((1100, 1100)); im.save(os.path.join(R, f'recorte_n_{n}.png'))
+    im = Image.open(f'{S}boletas_original.jpg').convert('RGB'); k = im.width / 1500
+    im = im.crop(tuple(int(v * k) for v in (820, 80, 1330, 620))).rotate(-0.9, Image.BICUBIC); im.thumbnail((1000, 1000))
+    b = im.transform((760, 850), Image.QUAD, (73, 28, 42, 960, 878, 995, 905, 62), Image.BICUBIC)
+    d = ImageDraw.Draw(b); w, h = 840, 1090
+    d.rectangle([742, 205, 760, 300], fill=(238, 240, 246))
+    for i, tono in enumerate((None, 'azul', 'verde')):
+        t = Image.new('RGB', (w, h), (240, 241, 246)); t.paste(b, (40, 200)); dd = ImageDraw.Draw(t)
+        dd.rectangle([40, 40, w - 40, 175], fill=(214, 62, 42))
+        f = ImageFont.truetype(os.path.join(ROOT, 'public', 'canal', 'fonts', 'anton-regular.ttf'), 100)
+        dd.text((w / 2, 106), 'LOTERÍA', font=f, fill=(255, 226, 60), anchor='mm')
+        if tono:  # la misma boleta en otra tinta
+            a = np.asarray(t.convert('HSV')).copy(); hh = a[..., 0].astype(int); rojo = (hh < 22) | (hh > 235)
+            a[..., 0] = np.where(rojo, {'azul': 150, 'verde': 100}[tono], a[..., 0]); a[..., 2] = np.where(rojo & (a[..., 1] > 90), a[..., 2] * (0.85 if tono == 'azul' else 0.62), a[..., 2])
+            t = Image.fromarray(a, 'HSV').convert('RGB')
+        t = t.convert('RGBA'); m = Image.new('L', (w, h), 255); dm = ImageDraw.Draw(m)
+        for x in range(0, w, 42):  # orilla picada arriba y abajo
+            dm.ellipse([x + 9, -12, x + 33, 12], fill=0); dm.ellipse([x + 9, h - 12, x + 33, h + 12], fill=0)
+        t.putalpha(m); t.save(os.path.join(R, f'recorte_n_boleta_{i}.png'))
+    # la foto de quienes se van: se queda la señora y la niña de espaldas
+    c = Image.open(f'{SRC}/FOTOS/foto_n_camino_original.jpg').convert('RGB'); W, H = c.size
+    c = c.crop((0, int(H * 0.03), int(W * 0.68), int(H * 0.88))); c.thumbnail((1920, 1920)); c.save(os.path.join(OUT, 'fotos', 'foto_n_camino.jpg'), quality=90)
+
+
 if __name__ == '__main__':
     texturas(); fotos(); reales(); personaje(); videos()
     if len(sys.argv) > 1: recortes(sys.argv[1]); arreglos()
+    ronda2()

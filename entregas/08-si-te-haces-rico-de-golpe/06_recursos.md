@@ -173,8 +173,8 @@ Descargados por mí con el conector, con la licencia del proyecto «¿Y si te ha
 | ☑ | `recorte_n_billetes.png` | Billetes de cien dólares cayendo | [abrir](https://app.envato.com/photos/cfcdf0b2-8c58-4dff-94ff-10430bfc7f8f) | 4, 11, 13, 17, 19, 26, 43, 52, 56, 57, 59, 61, 65, 78, 79, 81, 83, 94, 95, 96 |
 | ☑ | `recorte_n_bolas.png` | Bolas doradas de lotería | [abrir](https://app.envato.com/photos/44d9d7ca-2e16-42e7-a527-09a713bc3dfa) | 1, 11, 12, 14, 16, 41 |
 | ☑ | `recorte_n_socios.png` | Seis socios de pie | [abrir](https://app.envato.com/photos/f771a08d-4507-4f8d-b2db-948806a84adc) | 19, 23, 25, 43 |
-| ☑ | `foto_n_casa_sola.jpg` | Casa de adobe abandonada | [abrir](https://app.envato.com/photos/8eec8909-2168-4bcf-813f-56510d89256b) | 72 |
-| ☑ | `recorte_n_familia.png` | Familia de espaldas con maletas | [abrir](https://app.envato.com/photos/8dc7a775-135a-4682-a463-9039570112af) | 72 |
+| ☑ | `foto_n_casa_sola.jpg` | Casa de adobe abandonada | [abrir](https://app.envato.com/photos/8eec8909-2168-4bcf-813f-56510d89256b) | — |
+| ☑ | `recorte_n_familia.png` | Familia de espaldas con maletas | [abrir](https://app.envato.com/photos/8dc7a775-135a-4682-a463-9039570112af) | — |
 | ☑ | `foto_n_armados.jpg` | Siluetas de un grupo armado | [abrir](https://app.envato.com/photos/4c03da7c-0fb2-4049-ae8e-fe9807062d2d) | 72 |
 | ☑ | `recorte_n_uno.png` | Globo dorado con forma de 1 | [abrir](https://app.envato.com/photos/fa52291b-2c01-463d-a3b4-a1343a3a6eae) | 89 |
 | ☑ | `recorte_n_chisme.png` | Dos amigas sorprendidas viendo un celular | [abrir](https://app.envato.com/photos/220b0d9a-4f6a-4e16-9f70-9fb4225f57d4) | 20, 68 |
@@ -185,4 +185,4 @@ Descargados por mí con el conector, con la licencia del proyecto «¿Y si te ha
 | ☑ | `foto_n_boletos.jpg` | Boletos de lotería | [abrir](https://app.envato.com/photos/8a8091ba-6256-4c43-8a55-3cfbe52702a4) | — |
 | ☑ | `foto_n_patrulla.jpg` | Patrulla de noche | [abrir](https://app.envato.com/photos/dec541a3-be49-4915-9b5d-cc1baef9b595) | 62, 63 |
 
-**Ya no se usan en el largo:** `recorte_010.png`, `recorte_011.png`, `recorte_012.png`, `recorte_026.png`, `recorte_068.png`, `recorte_090.png`.
+**Ya no se usan en el largo:** `recorte_005.png`, `recorte_010.png`, `recorte_011.png`, `recorte_012.png`, `recorte_026.png`, `recorte_058.png`, `recorte_068.png`, `recorte_090.png`.

@@ -10,7 +10,7 @@ Estas reglas aplican a **todos** los videos que se produzcan en este repositorio
 > - los recursos de Envato (fotos, clips, recortes, texturas y letras) los busco y los descargo yo con el conector;
 > - la música y los efectos de Epidemic Sound siguen la estructura del video, con niveles de referencia (sección 2);
 > - no se generan imágenes con ElevenLabs, salvo las del personaje;
-> - **antes de entregar, el video pasa la «Lista de errores que no se repiten»** (72 observaciones del creador en el largo del 8.º video).
+> - **antes de entregar, el video pasa la «Lista de errores que no se repiten»** (84 observaciones del creador, en dos rondas, en el largo del 8.º video).
 >
 > Los videos 1 a 7 se hicieron con reglas anteriores (resumidas al final, solo como historial). No se rehacen.
 
@@ -235,9 +235,11 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 ### Tipografía
 - **2 o 3 familias por video, cada una con su intención.** Por defecto:
   - **condensada gruesa** (Anton) para los impactos: cifras, palabras clave, nombres de sección y sellos;
-  - **serif editorial** (Hespera, de Envato, u otra serif con carácter) para los momentos poéticos y las citas;
+  - **serif editorial** (DM Serif Display: gruesa y fácil de leer) para los momentos poéticos y las citas;
   - **manuscrita** (Caveat) para las notas y los doodles.
 - Se puede cambiar una de las tres por otra letra de Envato si va mejor con el tema; se anota en `08_fuentes_y_texturas.md`.
+- **Hespera queda prohibida** (decisión del creador, diciembre 2026), igual que cualquier letra delgada, de fantasía o art déco. La frase se tiene que leer a la primera.
+- **Todo texto en pantalla empieza con mayúscula**, sea frase o una sola palabra: notas, etiquetas de gráficas, sellos y datos (decisión del creador, diciembre 2026). Los subtítulos de los shorts siguen la oración: mayúscula solo donde empieza.
 - **Prohibidas Inter, Roboto y cualquier sans genérica de sistema.**
 - Las letras libres (OFL) están en `public/canal/fonts/`; las de Envato no se suben al repositorio.
 - **Notas de papel:** lisas y de color (amarillo post-it, kraft, papel envejecido) para que resalten. Nunca nota blanca sobre fondo claro, ni renglones que no dejen leer lo escrito.
@@ -283,7 +285,7 @@ Reglas del creador, diciembre 2026. Aplican al video largo y a los shorts. **No 
 - Fuera de los casos de arriba: nada de logos ni marcas reales, personajes de películas o caricaturas con derechos ni caras de famosos.
 - Pinturas solo de dominio público (de autores que murieron hace más de 70 años) o con licencia.
 
-### Lista de errores que no se repiten (72 observaciones del creador, diciembre 2026)
+### Lista de errores que no se repiten (84 observaciones del creador, diciembre 2026)
 Se revisa **escena por escena, viendo los cuadros**, antes de entregar cualquier video o short.
 - **Pantalla vacía:** ningún tramo con solo el fondo.
 - **Texto que no aporta:** si la voz ya lo dijo, no se escribe. Solo va en pantalla un dato (cifra, año, nombre, lugar), el título de una sección o una frase para recordar.
@@ -297,9 +299,18 @@ Se revisa **escena por escena, viendo los cuadros**, antes de entregar cualquier
 - **Los datos van donde les toca:** el saldo va dentro del estado de cuenta, el año aparece cuando se dice y la persona, cuando se le nombra (no tres segundos después).
 - **Un mismo estilo por escena:** si la luna es una foto real, el sol también.
 - **El instructivo** es una hoja blanca con el título «Instructivo».
+- **Fondo que se confunde:** nada de periódico detrás de una foto (menos si es en blanco y negro), ni manchas detrás de letras. Ahí va un fondo liso: papel negro, verde o pizarrón.
+- **La X y las marcas de «no»** van en rojo, gruesas y con orilla blanca, para que resalten sobre cualquier imagen.
+- **Nada de figuras sueltas sin sentido** (un triángulo para decir «techo»). Si la idea es que algo no tiene límite, se muestra creciendo hasta salir de la pantalla.
+- **Mejor una imagen que un texto que repite la voz:** «un pedacito de cada apuesta» es el empleado del casino llevándose fichas.
+- **Dos ideas, dos notas:** si hay más de un punto, cada uno va en su propia nota o con su número. Nunca dos frases seguidas en el mismo papel.
+- **Objetos reales con detalle:** las monedas llevan relieve; nunca un disco liso.
+- **No repetir siempre el mismo recurso:** el boleto rojo es para el boleto ganador. Cuando son muchos boletos, van boletas con números, en varias tintas.
+- **Nada de metáforas de cajón que no dicen lo que se narra** (reloj de arena, montaña de papeles).
+- **La gente y los lugares se parecen a los de la historia:** si pasa en Chiapas, nada de familias con ropa de invierno ni casas en ruinas. Si alguien deja su hogar, se ve la casa entera, la puerta cerrada y a la gente que se va.
 
 ### Revisión automática
-- **`python3 scripts/estilo/revisar_escenas.py <plan.json>`** (desde el 8.º video) mide cada escena ya armada y se detiene si hay fondo solo más de 1 s, un texto pegado a la orilla o cortado, un texto encimado o el personaje fuera de la pantalla. También avisa si un tercio de la pantalla queda vacío o si pasan más de 5 segundos sin que cambie nada. Se corre antes de generar el video, **y además se ven cuadros de todas las escenas**: el programa no juzga si la imagen explica bien la idea.
+- **`python3 scripts/estilo/revisar_escenas.py <plan.json>`** (desde el 8.º video) mide cada escena ya armada y se detiene si hay fondo solo más de 1 s, un texto pegado a la orilla o cortado, un texto encimado, un texto que empieza con minúscula, una letra prohibida, una foto sobre periódico, letras a mano sobre manchas o el personaje fuera de la pantalla. También avisa si un tercio de la pantalla queda vacío o si pasan más de 5 segundos sin que cambie nada. Se corre antes de generar el video, **y además se ven cuadros de todas las escenas**: el programa no juzga si la imagen explica bien la idea.
 
 `scripts/estilo/fase1_editorial.py` genera el guion técnico y la lista de recursos, y se detiene si:
 - dos escenas seguidas tienen la misma textura;

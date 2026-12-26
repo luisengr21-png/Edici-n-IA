@@ -4,6 +4,8 @@ Dibuja en pequeño la silueta de cada elemento del plan (textos con su letra rea
 - un texto o un sello se sale de la pantalla o queda pegado a la orilla;
 - un texto o un sello se encima con otro texto, una foto o un recorte (salvo que el plan diga «sobre=True» a propósito);
 - un personaje no cabe completo en la pantalla;
+- un texto empieza con minúscula, o se usa una letra que el creador ya descartó;
+- hay letras a mano sobre un fondo con manchas, o una foto sobre un fondo de periódico;
 - la escena deja vacío un tercio completo de la pantalla con pocos elementos (aviso, no error).
 Uso: python3 scripts/estilo/revisar_escenas.py src/editorial/rico8.json"""
 import functools, io, json, os, sys
@@ -13,6 +15,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 PUB = os.path.join(ROOT, 'public')
 Q = 4; W, H = 1920 // Q, 1080 // Q
 VACIO = 1.0; MARGEN = 30  # segundos de fondo solo que se permiten; px libres a la orilla para textos
+SERIF = 'canal/fonts/dm-serif-display-400.woff2'
+VETADAS = ('hespera',)  # letras que el creador pidió no volver a usar
 QUIETO = 5.0  # segundos sin que cambie nada (aviso)
 
 
@@ -103,9 +107,21 @@ def forma(e, serif):
 
 TEXTO = ('impact', 'note', 'serif', 'stamp'); BULTO = ('cut', 'pers', 'photo', 'paper', 'phone', 'counter', 'calendar', 'combos', 'bars', 'scrap', 'chart')
 
+def textos(e):
+    """Todo lo que se lee de un elemento."""
+    out = [e[c] for c in ('text', 'label', 'title', 'sub') if isinstance(e.get(c), str)]
+    out += [l['text'] for l in e.get('lines', []) if l.get('text')] + [x['label'] for c in ('series', 'bars') for x in e.get(c, []) if isinstance(x, dict) and x.get('label')]
+    return out + [m[c] for m in e.get('msgs', []) for c in ('who', 'msg')]
+
+def minuscula(t):
+    """¿El texto empieza con minúscula? (se saltan signos como ¿ ¡ « y comillas; un número al inicio no cuenta)"""
+    t = t.lstrip('¿¡«»“”"\'(…. '); return bool(t) and t[0].islower()
+
 def revisar(plan):
-    serif = (plan.get('fonts') or {}).get('Hespera', 'canal/fonts/anton-regular.ttf')
+    serif = SERIF
     err, av = [], []; dentro = np.zeros((H * 3, W * 3), bool); dentro[H:2 * H, W:2 * W] = True
+    for f in (plan.get('fonts') or {}):
+        if f.lower() in VETADAS: err.append(f'letra descartada por el creador: {f}')
     for s in plan['scenes']:
         n, a, b = s['n'], s['start'], s['end']; vivo = bool(s['bg'].get('video') or s['bg'].get('img')); els = []
         for e in s['els']:
@@ -122,6 +138,13 @@ def revisar(plan):
             if t0 - t > VACIO and not vivo: err.append(f'{n}: fondo solo de {t - a:.1f} a {t0 - a:.1f} s')
             t = max(t, t1)
         if min(b, plan['audioEnd']) - t > VACIO and not vivo: err.append(f'{n}: fondo solo al final ({t - a:.1f} s)')
+        for t in (t for e in s['els'] for t in textos(e)):
+            if minuscula(t): err.append(f'{n}: «{t}» empieza con minúscula')
+        # fondo que compite: periódico o tinta detrás de una foto o de letras escritas a mano sin papel
+        if any(x in s['bg'].get('tex', '') for x in ('periodico', 'tinta')):
+            for e in s['els']:
+                if e['k'] == 'note' and not e.get('paper'): err.append(f"{n}: «{e['text']}» va sobre un fondo con manchas o letras; se confunde")
+                if e['k'] == 'photo' and 'periodico' in s['bg']['tex']: err.append(f"{n}: foto sobre fondo de periódico; se confunde ({e['src'].split('/')[-1]})")
         for i, (e, t0, t1, m) in enumerate(els):
             # 2. orillas
             if e['k'] in TEXTO:

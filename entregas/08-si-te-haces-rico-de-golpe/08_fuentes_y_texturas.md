@@ -3,7 +3,7 @@
 Este es el primer video con el estilo editorial nuevo: fondo negro con textura en todas las escenas, recortes pegados con cinta y tipografía con intención. Todo sale de Envato Elements, así que tienes licencia.
 
 ## Ya las descargué yo
-La fuente y los 13 packs los bajé yo de Envato con el conector, con la licencia a tu cuenta para el proyecto «¿Y si te haces rico de golpe?». **No tienes que mandarme nada de esta lista.** Ya están descomprimidos en `recursos/riqueza_repentina/FUENTES/` y `recursos/riqueza_repentina/TEXTURAS/`. No se suben a GitHub, igual que los demás recursos con licencia.
+Los 13 packs de texturas los bajé yo de Envato con el conector, con la licencia a tu cuenta para el proyecto «¿Y si te haces rico de golpe?». **No tienes que mandarme nada de esta lista.** Ya están descomprimidos en `recursos/riqueza_repentina/FUENTES/` y `recursos/riqueza_repentina/TEXTURAS/`. No se suben a GitHub, igual que los demás recursos con licencia.
 
 ---
 
@@ -12,7 +12,7 @@ La fuente y los 13 packs los bajé yo de Envato con el conector, con la licencia
 | # | Fuente | Para qué la uso | ¿La tienes que mandar? |
 |---|---|---|---|
 | 1 | **Anton** (condensada gruesa) | Los impactos: cifras, palabras clave, nombres de las trampas y sellos. También los subtítulos de los shorts | No, ya la tengo (es libre) |
-| 2 | **Hespera** (serif editorial) | Los momentos poéticos, como «Ganar le tomó un segundo. Perderlo, apenas un año», y las frases de los ganadores | ☑ No, ya la descargué yo: [Hespera](https://app.envato.com/fonts/b39c1cba-02f9-469a-bea7-00517c8ca68d) |
+| 2 | **DM Serif Display** (con remates, gruesa y fácil de leer) | Los momentos poéticos, como «Ganar le tomó un segundo. Perderlo, apenas un año», y las frases de los ganadores. Reemplaza a Hespera, que no te gustó | No, ya la tengo (es libre) |
 | 3 | **Caveat** (manuscrita) | Las notas en papel, las flechas con texto y los doodles | No, ya la tengo (es libre) |
 
 Ya no uso Rubbero, Confidend, Chalkboy ni Colada: con tres letras el video se ve más limpio y cada una dice algo distinto.

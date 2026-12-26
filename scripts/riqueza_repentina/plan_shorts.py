@@ -8,7 +8,7 @@ import difflib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import plan as P  # atajos de elementos y mapas del largo
-from plan import R, FO, V, BOLETO, cut, photo, pers, imp, serif, note, stamp, arrow, circ, xm, chk, line, path, doodle, paper, L, BAR, strike, REAL
+from plan import R, FO, V, BOLETO, BOLETA, cut, photo, pers, imp, serif, note, stamp, arrow, circ, xm, chk, line, path, doodle, paper, L, BAR, strike, REAL
 AUD = P.AUD
 nz = P.nz
 
@@ -47,7 +47,7 @@ def alinear(n):
 TX = lambda k, i=0: f'rico8/texturas/{k}_{i}.jpg'
 SH = {
  1: dict(music=('m_small_suggestion', 0.0), cut_before='suerte', scenes=[
-     ('en', TX('fotocopia', 1), [
+     ('en', TX('papel_verde', 1), [
          cut(R('n_bolas'), 0.0, 560, 560, w=1040, enter='none', out='@mujer', exit='fade'),
          photo(REAL('adams'), '@mujer', 540, 500, 960, 680, rot=-2),
          cut(BOLETO, '@lotería', 770, 960, h=260, rot=8, enter='drop'),
@@ -62,8 +62,8 @@ SH = {
          cut(R('028_a'), 0.05, 360, 420, h=680, out='@viajaba', exit='fade'),
          cut(R('028_b'), '@apostar', 750, 900, w=520, rot=-8, out='@viajaba', exit='fade'),
          photo(V('033'), '@viajaba', 540, 430, 980, 640, rot=2, off=3),
-         cut(R('005'), '@quedaba', 800, 860, h=560, enter='drop')]),
-     ('años', TX('tinta', 2), [
+         photo(FO('foto_n_tragamonedas'), '@quedaba-0.1', 540, 900, 980, 560, rot=-2, pos='40% 50%', enter='drop')]),
+     ('años', TX('papel_negro_arrugado', 2), [
          cut(R('n_billetes'), 0.05, 540, 580, h=960, rot=6, enter='drop', moveAt='@había-0.1', move=[700, -1700], moveDur=1.6, out='@terminó'),
          cut(R('006'), '@terminó', 540, 640, w=960, enter='tape', tape=True)]),
      ('la', TX('papel_envejecido', 1), [
@@ -74,7 +74,7 @@ SH = {
  2: dict(music=('m_mindscape', 0.0), cut_before=None, scenes=[
      ('un', TX('pizarron_verde', 1), [
          photo(REAL('mandel'), 0.0, 540, 420, 960, 680, rot=-2, enter='none'),
-         *[cut(BOLETO, f'@catorce+{i * 0.1:.2f}', 126 + (i % 7) * 138, 880 + (i // 7) * 130, h=96, rot=(i % 3 - 1) * 7, enter='drop', sobre=True) for i in range(14)]]),
+         *[cut(BOLETA(i), f'@catorce+{i * 0.1:.2f}', 126 + (i % 7) * 138, 880 + (i // 7) * 170, h=150, rot=(i % 3 - 1) * 5, enter='drop', sobre=True) for i in range(14)]]),
      ('stefan', TX('papel_negro_arrugado', 1), [
          photo(REAL('mandel_periodico'), 0.05, 540, 380, 900, 640, rot=2, out='@si', exit='fade'),
          cut(R('083'), '@cuenta', 540, 900, h=440, out='@si', exit='fade'),
@@ -83,18 +83,18 @@ SH = {
          path(0.05, P.contorno(P.VA_R, P.proyecta(P.VA_R, (90, 90, 990, 470))), color='#111111', w=5, dur=0.9, fill='#3a5f8a', fillOp=0.95),
          cut(R('n_socios'), '@juntó', 540, 690, w=880, enter='slide-l'),
          cut(R('043_b'), '@imprimió', 270, 990, h=270, enter='slide-l'),
-         cut(R('043_a'), '@millones', 800, 980, h=300, enter='slide-r'),
-         *[cut(BOLETO, f'@mandó+{i * 0.18:.2f}', x, y, h=92, rot=r, enter='drop', sobre=True) for i, (x, y, r) in enumerate([(420, 380, -8), (600, 260, 6), (760, 370, -5), (260, 420, 9), (860, 250, 4), (600, 420, -10)])]]),
-     ('el', TX('periodico', 2), [
+         *[cut(BOLETA(i), f'@millones+{i * 0.13:.2f}', 560 + i * 88, 1000 - (i % 2) * 12, h=270, rot=-10 + i * 5, enter='slide-r') for i in range(5)],
+         *[cut(BOLETA(i), f'@mandó+{i * 0.18:.2f}', x, y, h=130, rot=r, enter='drop', sobre=True) for i, (x, y, r) in enumerate([(420, 380, -8), (600, 260, 6), (760, 370, -5), (260, 420, 9), (860, 250, 4), (600, 420, -10)])]]),
+     ('el', TX('papel_verde', 3), [
          cut(R('n_billetes'), 0.05, 540, 470, h=860, rot=8, enter='drop'),
          stamp('PREMIO MAYOR', '@premio', 540, 990, color='yellow', size=130, rot=-5)]),
-     ('y', TX('tinta', 0), [
+     ('y', TX('papel_negro', 1), [
          cut(R('051'), 0.05, 600, 340, h=440, enter='drop'),
-         cut(BOLETO, '@loterías', 540, 860, h=460, rot=-5, enter='drop'),
+         cut(BOLETA(0), '@loterías', 540, 850, h=560, rot=-5, enter='drop'),
          stamp('SE ACABÓ', '@reglas', 540, 860, size=170, sobre=True)]),
  ]),
  3: dict(music=('m_not_that_serious', 4.0), cut_before='cerrar', scenes=[
-     ('en', TX('periodico', 3), [
+     ('en', TX('pizarron_verde', 1), [
          photo(REAL('campbell_cheque'), 0.0, 540, 360, 980, 560, rot=-2, enter='none'),
          photo(REAL('campbell_mesa'), '@premio', 540, 870, 860, 500, rot=2)]),
      ('y', TX('papel_negro', 3), [
@@ -108,7 +108,7 @@ SH = {
          dict(k='phone', at=0.0, x=540, y=620, h=1040, wr=0.72, tz=1.45, rot=-2, enter='none', title='Primos y tíos', sub='37 participantes', msgs=[
              dict(who='Primo Beto', msg='¿Le entras conmigo?', at='@negocio'), dict(who='Cuñado', msg='Te lo pago el lunes', at='@préstamo'),
              dict(who='Tía Lety', msg='Es urgente, mijo', at='@emergencia'), dict(who='Tía Lety', msg='Otra vez yo…', at='@acaba-0.3')])]),
-     ('por', TX('tinta', 1), [pers('067', 0.1, 540, 640, 900, once=True, len=4)]),
+     ('por', TX('papel_negro_arrugado', 3), [pers('067', 0.1, 540, 640, 900, once=True, len=4)]),
  ]),
 }
 
@@ -166,14 +166,13 @@ def build(n):
         hits = [s for t, s in toks if t.startswith(w)]
         cut_t = round(hits[int(occ) - 1] - 0.45, 2)
     return dict(id=f'Short{n}', duration=T, audioEnd=meta['duration'], scenes=scenes, words=caps,
-                fonts={'Hespera': 'rico8/fonts/hespera.otf'}, music=sp['music'], musicCut=cut_t)
+                music=sp['music'], musicCut=cut_t)
 
 
 # ── miniaturas de los shorts (1080×1920): un elemento fuerte y 2 a 4 palabras que complementan el título ──
 def mini(bg, els):
     for e in els: e['at'] = -6.0; e['float'] = False
-    return dict(duration=1, audioEnd=1, scenes=[dict(n=1, start=-6.0, end=10, bg=dict(tex=bg, light='carton' in bg or 'envejecido' in bg), els=els)],
-                fonts={'Hespera': 'rico8/fonts/hespera.otf'})
+    return dict(duration=1, audioEnd=1, scenes=[dict(n=1, start=-6.0, end=10, bg=dict(tex=bg, light='carton' in bg or 'envejecido' in bg), els=els)])
 MINIS = {
  # título: «Ganó la lotería DOS veces seguidas… y terminó en una casa rodante»
  'Short1': mini(TX('tinta', 3), [
@@ -183,7 +182,7 @@ MINIS = {
  # título: «Este hombre se ganó la lotería 14 veces… con matemáticas»
  'Short2': mini(TX('pizarron_verde', 2), [
      photo(REAL('mandel'), 0, 540, 430, 980, 700, rot=-2, enter='none'),
-     *[cut(BOLETO, 0, 640 + (i % 2) * 230, 860 + (i // 2) * 130, h=150, rot=(i % 3 - 1) * 8, enter='none') for i in range(6)],
+     *[cut(BOLETA(i), 0, 660 + (i % 3) * 140, 900 + (i // 3) * 190, h=230, rot=(i % 3 - 1) * 8, enter='none') for i in range(6)],
      cut(R('083'), 0, 300, 960, h=460, rot=-6, enter='none'),
      imp('CERO', 0, 70, 1335, 210, color='white'), imp('SUERTE', 0, 70, 1615, 250, hl='orange', hlInk='#111111')]),
  # título: «Fue a cobrar la lotería disfrazado… y tenía razón»
@@ -198,4 +197,8 @@ if __name__ == '__main__':
     json.dump(MINIS, open(os.path.join(ROOT, 'src', 'editorial', 'rico8_shorts_mini.json'), 'w'), ensure_ascii=False)
     out = [build(n) for n in (1, 2, 3)]
     json.dump(out, open(os.path.join(ROOT, 'src', 'editorial', 'rico8_shorts.json'), 'w'), ensure_ascii=False)
+    from revisar_escenas import minuscula, textos
+    mal = [f"{s['id']}: «{t}» empieza con minúscula" for s in out + [dict(v, id=k) for k, v in MINIS.items()] for sc in s['scenes'] for e in sc['els'] for t in textos(e) if minuscula(t)]
+    mal += [f"{s['id']} escena {sc['n']}: fondo con manchas o periódico detrás de los subtítulos" for s in out for sc in s['scenes'] if any(x in sc['bg']['tex'] for x in ('periodico', 'tinta'))]
+    if mal: sys.exit('\n'.join(mal))
     for s in out: print(s['id'], s['duration'], 's ·', len(s['scenes']), 'escenas ·', len(s['words']), 'palabras con subtítulo · corte de música', s['musicCut'])

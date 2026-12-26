@@ -1,4 +1,30 @@
-# ¿Y si te haces rico de golpe? — Tus 72 observaciones
+# ¿Y si te haces rico de golpe? — Tus observaciones
+
+## Segunda ronda: 12 observaciones
+
+| # | Minuto | Cómo quedó |
+|---|---|---|
+| 1 | 2:02 y todo el video | Todos los textos en pantalla empiezan con mayúscula: «Síndrome de la riqueza repentina», «Malos negocios», «Cada semana» y más de 30 más. |
+| 2 | 3:31 | Fondo nuevo: papel negro liso, sin manchas. «La suerte está de su lado» se lee completo. |
+| 3 | 0:36 y todo el video | Quité esa letra de todos lados. Las frases van ahora en una letra más gruesa y clara (DM Serif Display). También cambió en 3:59, 4:43, 7:25, 8:42, 11:08 y 11:27, y en el short 1. |
+| 4 | 1:12 | La X es roja, más gruesa y con orilla blanca. Cambié igual las otras tres del video. |
+| 5 | 3:40 | Evelyn Adams va sobre papel verde oscuro, sin recortes de periódico. Quité el periódico detrás de las fotos en otras tres escenas (0:36, 6:59 y 7:57). |
+| 6 | 4:09 | Quité el triángulo. La torre de fichas crece hasta pasar de la pantalla: esa es la imagen de «no tiene techo». |
+| 7 | 4:24 | Sin texto. Se ve al empleado del casino llevándose dos fichas, encerradas en un círculo justo cuando se dice «un pedacito». |
+| 8 | 5:05 | Quité la caja y los papeles. La impresora saca boletas de lotería con números, en rojo, azul y verde, y esas mismas llegan por todo Virginia. |
+| 9 | 6:03 | Son dos notas separadas, de distinto color y numeradas: «1. Una demanda» y «2. Negocios que tronaron». |
+| 10 | 6:15 | Escena nueva: tu personaje junto a la foto de alguien que le paga en billetes a su abogada. Debajo, «$2,500 dólares la hora». |
+| 11 | 6:44 y 6:47 | Cuatro monedas de oro reales, con relieve. |
+| 12 | 8:25 | Escena nueva en tres momentos: una casa mexicana de colores, el grupo armado, y una señora con una niña que se van de espaldas por un camino, con la maleta frente a la puerta cerrada. |
+
+**También en los shorts:**
+- Short 1: cambió la letra de la última frase y el reloj de arena ahora es una mujer frente a las máquinas del casino.
+- Short 2: boletas nuevas en lugar de los papeles y del boleto rojo, también en la miniatura.
+- Los tres: sin manchas ni periódico detrás de las fotos y los subtítulos.
+
+---
+
+## Primera ronda: 72 observaciones
 
 Cada punto lleva el número de tu lista. Las reglas para que no se repitan están en `CLAUDE.md`, en «Lista de errores que no se repiten».
 

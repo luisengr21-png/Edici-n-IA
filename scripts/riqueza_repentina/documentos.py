@@ -32,6 +32,16 @@ NUEVOS = {
     'recorte_n_tio.png': ('Señor de rancho (el tío)', '8aef88e3-c99d-4268-9ba7-37de3316d8b1'),
     'recorte_n_ratonera.png': ('Ratonera con dinero', '5df9817d-104a-4d63-8581-25967b0272a6'),
     'foto_n_boletos.jpg': ('Boletos de lotería', '8a8091ba-6256-4c43-8a55-3cfbe52702a4'),
+    'foto_n_crupier.jpg': ('Empleado del casino que se lleva unas fichas', '56fbb5fe-cce5-47a8-98c7-dff6c5742e95'),
+    'recorte_n_moneda.png': ('Moneda de oro con relieve', '7e095f74-146b-4f6e-bf50-3e6f78cd555b'),
+    'recorte_n_moneda2.png': ('Moneda de oro con un águila en relieve', 'f39d686b-0f79-4784-9e25-3db858b70603'),
+    'recorte_n_boleta_0.png': ('Boleta con números, tinta roja y amarilla', '356fbefd-528f-4a38-97b9-55bbeeff32d3'),
+    'recorte_n_boleta_1.png': ('La misma boleta en azul', '356fbefd-528f-4a38-97b9-55bbeeff32d3'),
+    'recorte_n_boleta_2.png': ('La misma boleta en verde', '356fbefd-528f-4a38-97b9-55bbeeff32d3'),
+    'foto_n_honorarios.jpg': ('Pago en billetes en el despacho de un abogado', '7796e7b7-a435-4aea-bd14-418310632f45'),
+    'foto_n_casa_oaxaca.jpg': ('Casa de colores con la puerta cerrada, Oaxaca, México', '07ba211f-b3f3-4b9a-9a15-7d4254780530'),
+    'foto_n_camino.jpg': ('Señora y niña de espaldas que se van por un camino', 'af884845-c938-4378-b103-98c60690fce8'),
+    'foto_n_tragamonedas.jpg (short 1)': ('Mujer de espaldas frente a las máquinas del casino', '88f83848-25c7-493c-8530-ac18d21a1d03'),
     'foto_n_patrulla.jpg': ('Patrulla de noche', 'dec541a3-be49-4915-9b5d-cc1baef9b595'),
 }
 # fotos de personas, empresas y cosas reales: archivo → (qué es, de dónde salió)
@@ -100,7 +110,7 @@ def documentos(plan, ent):
         b = re.sub(r'(?m)^- \*\*(Metáfora|Composición|Recursos tuyos|Lo hago yo|Texto en pantalla|Efectos):\*\*.*\n', '', b)
         nuevo = '- **Qué se ve, en orden:** ' + ' · '.join(ve) + '\n' + ('- **Archivos:** ' + ', '.join(f'`{r}`' for r in rec) + '\n' if rec else '') + ('- **Texto en pantalla:** ' + ' · '.join(tx) + '\n' if tx else '')
         out.append(re.sub(r'(?m)^- \*\*Qué se ve:\*\*.*\n', lambda m: nuevo, b))
-    t = ''.join(out).replace('**Tiempos:**', '**Versión corregida (diciembre 2026):** lo que se ve en cada escena sale del plan final del video, con las 72 observaciones ya aplicadas (lista en `09_correcciones.md`).\n**Tiempos:**', 1)
+    t = ''.join(out).replace('**Tiempos:**', '**Versión corregida (diciembre 2026):** lo que se ve en cada escena sale del plan final del video, con tus dos rondas de observaciones ya aplicadas (lista en `09_correcciones.md`).\n**Tiempos:**', 1)
     t = t.replace(' y encima de todo va una capa suave de grano y polvo', ' con un grano casi imperceptible y sin polvo')
     open(p2, 'w').write(t)
     esc = lambda f: ', '.join(map(str, sorted(usos.get(f, [])))) or '—'
