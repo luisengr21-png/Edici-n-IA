@@ -26,3 +26,9 @@ out/cine-music.wav
 out/cine-sfx.wav
 out/cine-render.log
 out/cine-audio.log
+
+# Miniaturas: material de terceros o con licencia. El repositorio es público y
+# Envato no permite redistribuir los archivos sueltos.
+referencias/
+biblioteca/
+entregas/**/editables/
