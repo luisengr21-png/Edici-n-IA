@@ -6,6 +6,9 @@ Una fila por opción entregada, de la más reciente a la más antigua. Las regla
 
 | Fecha | Canal | Video y opción | Familia de estilo | Composición | Dominante y acento | Elemento principal | Encuadre | Luz | Tipografía | Texturas y efectos | Emoción | Foto o recorte protagonista | Elegida |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | Canal principal | No es pereza, es burnout · opción 1, el pan quemado | Objeto-símbolo dramático | Objeto grande al centro, texto sobre el objeto | Rosa; magenta | Pan carbonizado en una tostadora con una frase de ánimo | Plano medio de producto | De estudio, suave | Shrikhand | Esmalte blanco, pan carbonizado | Risa amarga | Tostadora blanca con pan quemado |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · opción 2, el empleado del mes | Retrato cinematográfico con contexto | Marco al centro, placa con texto abajo | Vino; dorado | Cuadro de honor con alguien rendido en la mesa | Plano medio, de frente, sin rostro | Pared con luz central | Cinzel | Marco tallado, placa de latón | Ironía, tristeza | Hombre de camisa verde con la frente en la mesa |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · opción 3, los ojos de papelito (arriesgada, sin texto) | Creador con utilería | Persona a la izquierda del centro, pared de notas detrás | Verde menta; amarillo | Ojos dibujados en notas adhesivas sobre alguien dormido | Primer plano | Natural, de lado | Sin texto | Papel adhesivo, plumón | Humor, cansancio | Hombre de pelo rizado y camisa azul claro |  |
 | 2026-12-26 | Canal principal | El personaje que fabricas por miedo · opción 1, la etiqueta | Objeto-símbolo dramático | Torso de frente que llena el cuadro, calcomanía al centro | Mostaza; rojo | Calcomanía de presentación con el nombre tachado | Plano medio, sin rostro | De estudio, suave y frontal | Archivo Black y Permanent Marker | Tela, papel adhesivo, plumón | Risa, reconocimiento | Torso con suéter mostaza |  |
 | 2026-12-26 | Canal principal | El personaje que fabricas por miedo · opción 2, el jurado | Collage editorial (repetición) | Persona al centro, tres jueces a cada lado, texto arriba | Verde; amarillo | El mismo hombre como acusado y como jurado | Plano medio | De estudio, dura | Bowlby One | Tinte verde de dos tonos, recorte limpio | Vergüenza, humor | Hombre de gorro amarillo |  |
 | 2026-12-26 | Canal principal | El personaje que fabricas por miedo · opción 3, el oso en la cama (arriesgada, sin texto) | Escena surrealista (cinematográfica) | Oso a la izquierda, hombre al centro-derecha, vistos desde arriba | Gris cálido oscuro; blanco | Oso polar acostado junto a alguien despierto | Cenital | Noche, luz de ventana | Sin texto | Foto nocturna, sábanas | Humor, insomnio | Hombre en la cama y oso polar |  |
@@ -19,6 +22,15 @@ Tres por miniatura: A búsqueda, B curiosidad, C atrevido. Antes de escribir nue
 
 | Fecha | Canal | Video y opción | Título | Estructura | Recomendado | Elegido |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 1A | Cómo ayudar a alguien con burnout sin darle más culpa | Cómo hacer algo |  |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 1B | El consejo que hunde más a quien ya está agotado | Advertencia | Sí |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 1C | Nadie se recupera a base de regaños | Afirmación que contradice |  |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 2A | Señales de burnout en quien nunca dice que no | Lista de señales |  |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 2B | Así se apaga alguien que antes podía con todo | Transformación |  |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 2C | Para quemarte, antes tuviste que darlo todo | Revelación | Sí |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 3A | Burnout o flojera: la pregunta que los separa | Comparación |  |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 3B | ¿Por qué terminas el día sin recordar casi nada? | Pregunta concreta | Sí |  |
+| 2026-12-26 | Canal principal | No es pereza, es burnout · 3C | Tu cuerpo va a trabajar y tú te quedas en otra parte | Imagen mental |  |  |
 | 2026-12-26 | Canal principal | El personaje que fabricas por miedo · 1A | Cómo dejar de fingir para caerle bien a la gente | Cómo hacer algo |  |  |
 | 2026-12-26 | Canal principal | El personaje que fabricas por miedo · 1B | ¿Cuándo empezaste a reírte de chistes que no te dan gracia? | Pregunta concreta |  |  |
 | 2026-12-26 | Canal principal | El personaje que fabricas por miedo · 1C | Agradarles a todos te está alejando de la gente | Consecuencia | Sí |  |
